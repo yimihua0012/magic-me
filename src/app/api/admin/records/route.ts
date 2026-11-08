@@ -1,11 +1,13 @@
 import { NextResponse } from 'next/server'
 import { supabaseAdmin } from '@backend/config/supabase'
 import { isAdminEmail } from '@/lib/admin'
+import { isAdminDashboardPath } from '@/lib/analytics-paths'
 import { getCurrentUser } from '@/lib/auth/server'
+import { isLocale, type Locale } from '@/lib/i18n'
 
 export const dynamic = 'force-dynamic'
 
-const recordTypes = ['generation-logs', 'payment-audit', 'conversion-events', 'page-view-stats', 'payment-button-stats'] as const
+const recordTypes = ['generation-logs', 'payment-audit', 'conversion-events', 'page-view-stats', 'payment-button-stats', 'traffic-analytics'] as const
 type AdminRecordType = (typeof recordTypes)[number]
 
 type TableColumn = {
@@ -77,6 +79,47 @@ type ButtonClickLogRow = {
   metadata: Record<string, unknown> | null
 }
 
+type TrafficBucket = {
+  views: number
+  visitorKeys: Set<string>
+  sessionIds: Set<string>
+  sessionViews: number
+  durationSamples: number
+  totalDurationMs: number
+  sessionDurations: Map<string, number>
+  unidentifiedVisitorViews: number
+  unidentifiedSessionViews: number
+}
+
+type TrafficBreakdownRow = {
+  visitors: number
+  pageViews: number
+  sessions: number
+  averageDepth: number
+  durationSamples: number
+  totalDurationMs: number
+  averagePageDurationMs: number
+  averageSessionDurationMs: number
+  sessionsWithDuration: number
+  unidentifiedVisitorViews: number
+  historicalSessionlessViews: number
+}
+
+type TrafficDateRow = TrafficBreakdownRow & {
+  date: string
+  newUsers: number
+  topLanguage: string
+  topSource: string
+}
+
+type TrafficLanguageRow = TrafficBreakdownRow & {
+  language: string
+}
+
+type TrafficSourceRow = TrafficBreakdownRow & {
+  source: string
+}
+
 export async function GET(request: Request) {
   try {
     const user = await getCurrentUser(request)
@@ -119,11 +162,360 @@ export async function GET(request: Request) {
       return NextResponse.json(await paymentButtonStats(page, pageSize, query || ''))
     }
 
+    if (type === 'traffic-analytics') {
+      return NextResponse.json(await trafficAnalytics(url))
+    }
+
     return NextResponse.json(await conversionEventRecords(page, pageSize, query || '', limit))
   } catch (error) {
     console.error('[Admin Records] Error:', error)
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 })
   }
+}
+
+async function trafficAnalytics(url: URL) {
+  const range = trafficRange(url)
+  const [pageViewResult, durationResult, newUsers] = await Promise.all([
+    loadTrafficEventsForRange('page_view', range.fromIso, range.toIso),
+    loadTrafficEventsForRange('page_duration', range.fromIso, range.toIso),
+    loadNewUsersForRange(range.fromIso, range.toIso),
+  ])
+  const newUsersByDate = new Map<string, number>()
+  for (const user of newUsers) {
+    const date = trafficDateKey(user.created_at)
+    newUsersByDate.set(date, (newUsersByDate.get(date) || 0) + 1)
+  }
+  const profiles = await profilesByUserId(
+    [...pageViewResult.rows, ...durationResult.rows]
+      .map((row) => row.user_id)
+      .filter((userId): userId is string => Boolean(userId))
+  )
+  const rowIsPublic = (row: ButtonClickLogRow) => {
+    if (isInternalTrafficRecord(row)) return false
+    if (!row.user_id) return true
+    return !isAdminEmail(profiles.get(row.user_id))
+  }
+  const rows = pageViewResult.rows.filter(rowIsPublic)
+  const durationRows = durationResult.rows.filter(rowIsPublic)
+
+  const overall = createTrafficBucket()
+  const byDate = new Map<string, TrafficBucket>()
+  const byLanguage = new Map<string, TrafficBucket>()
+  const bySource = new Map<string, TrafficBucket>()
+  const byDateLanguage = new Map<string, TrafficBucket>()
+  const dateLanguageViews = new Map<string, Map<string, number>>()
+  const dateSourceViews = new Map<string, Map<string, number>>()
+
+  for (const row of rows) {
+    const metadata = row.metadata || {}
+    const date = trafficDateKey(row.clicked_at)
+    const language = trafficLanguage(metadata, row.source)
+    const source = trafficSource(metadata)
+    const visitorKey = trafficVisitorKey(row, metadata)
+    const sessionId = metadataString(metadata, 'sessionId')
+
+    addTrafficView(overall, visitorKey, sessionId)
+    addTrafficView(byDateBucket(byDate, date), visitorKey, sessionId)
+    addTrafficView(byDateBucket(byLanguage, language), visitorKey, sessionId)
+    addTrafficView(byDateBucket(bySource, source), visitorKey, sessionId)
+    addTrafficView(byDateBucket(byDateLanguage, `${date}|${language}`), visitorKey, sessionId)
+    incrementTrafficMap(dateLanguageViews, date, language)
+    incrementTrafficMap(dateSourceViews, date, source)
+  }
+
+  for (const row of durationRows) {
+    const metadata = row.metadata || {}
+    const date = trafficDateKey(row.clicked_at)
+    const language = trafficLanguage(metadata, row.source)
+    const source = trafficSource(metadata)
+    const sessionId = metadataString(metadata, 'sessionId')
+    const durationMs = trafficDurationMs(metadata)
+
+    addTrafficDuration(overall, sessionId, durationMs)
+    addTrafficDuration(byDateBucket(byDate, date), sessionId, durationMs)
+    addTrafficDuration(byDateBucket(byLanguage, language), sessionId, durationMs)
+    addTrafficDuration(byDateBucket(bySource, source), sessionId, durationMs)
+    addTrafficDuration(byDateBucket(byDateLanguage, `${date}|${language}`), sessionId, durationMs)
+  }
+
+  const dates = trafficDateKeys(range.from, range.to)
+  const daily = dates.map((date) => ({
+    date,
+    newUsers: newUsersByDate.get(date) || 0,
+    ...trafficBreakdown(byDate.get(date)),
+    topLanguage: topTrafficValue(dateLanguageViews.get(date)),
+    topSource: topTrafficValue(dateSourceViews.get(date)),
+  }))
+  const dailyByLanguage = dates.flatMap((date) => (
+    Array.from(byLanguage.keys()).map((language) => ({
+      date,
+      language,
+      ...trafficBreakdown(byDateLanguage.get(`${date}|${language}`)),
+    })).filter((row) => row.pageViews > 0)
+  ))
+  const allTrafficRows = [...rows, ...durationRows]
+  const languages = [...new Set(allTrafficRows.map((row) => trafficLanguage(row.metadata || {}, row.source)))]
+    .map((language) => ({ language, ...trafficBreakdown(byLanguage.get(language)) }))
+    .sort((left, right) => right.pageViews - left.pageViews || left.language.localeCompare(right.language))
+  const sources = [...new Set(allTrafficRows.map((row) => trafficSource(row.metadata || {})))]
+    .map((source) => ({ source, ...trafficBreakdown(bySource.get(source)) }))
+    .sort((left, right) => right.pageViews - left.pageViews || left.source.localeCompare(right.source))
+
+  return {
+    type: 'traffic-analytics' as const,
+    title: 'Traffic Analytics',
+    subtitle: 'Review unique visitors, page views, session depth, language, and acquisition source for a selected date range.',
+    range: {
+      from: range.from,
+      to: range.to,
+      days: dates.length,
+    },
+    summary: {
+      ...trafficBreakdown(overall),
+      newUsers: newUsers.length,
+    },
+    daily,
+    dailyByLanguage,
+    languages,
+    sources,
+    notes: [
+      'Admin users and browsers marked as internal are excluded from this report.',
+      'Unique visitors use the local visitor ID captured from this release onward. Historical anonymous events without a visitor ID are counted only as page views and flagged as unidentified.',
+      'Average depth is page views with a session ID divided by known sessions. Historical events without a session ID are excluded from the depth calculation.',
+      'Duration measures foreground active time only. Historical page views without duration events are excluded from page and session duration averages.',
+      'New users are profiles created in the selected date range and exclude the configured admin account.',
+      ...(pageViewResult.truncated || durationResult.truncated ? [`The report reached the ${MAX_TRAFFIC_ROWS} row safety limit; narrow the date range for complete results.`] : []),
+    ],
+  }
+}
+
+const TRAFFIC_PAGE_SIZE = 1000
+const MAX_TRAFFIC_ROWS = 50_000
+
+async function loadNewUsersForRange(fromIso: string, toIso: string) {
+  const users: { id: string; email: string | null; created_at: string }[] = []
+
+  for (let from = 0; from < MAX_TRAFFIC_ROWS; from += TRAFFIC_PAGE_SIZE) {
+    const { data, error } = await supabaseAdmin
+      .from('profiles')
+      .select('id,email,created_at')
+      .gte('created_at', fromIso)
+      .lt('created_at', toIso)
+      .order('created_at', { ascending: true })
+      .range(from, from + TRAFFIC_PAGE_SIZE - 1)
+
+    if (error) throw error
+
+    const batch = (data || []) as { id: string; email: string | null; created_at: string }[]
+    users.push(...batch.filter((user) => !isAdminEmail(user.email)))
+    if (batch.length < TRAFFIC_PAGE_SIZE) break
+  }
+
+  return users
+}
+
+async function loadTrafficEventsForRange(eventType: 'page_view' | 'page_duration', fromIso: string, toIso: string) {
+  const rows: ButtonClickLogRow[] = []
+
+  for (let from = 0; from < MAX_TRAFFIC_ROWS; from += TRAFFIC_PAGE_SIZE) {
+    const { data, error } = await supabaseAdmin
+      .from('button_click_logs')
+      .select('id,clicked_at,button_type,source,user_id,metadata')
+      .eq('button_type', eventType)
+      .gte('clicked_at', fromIso)
+      .lt('clicked_at', toIso)
+      .order('clicked_at', { ascending: true })
+      .range(from, from + TRAFFIC_PAGE_SIZE - 1)
+
+    if (error) throw error
+
+    const batch = (data || []) as ButtonClickLogRow[]
+    rows.push(...batch)
+    if (batch.length < TRAFFIC_PAGE_SIZE) {
+      return { rows, truncated: false }
+    }
+  }
+
+  return { rows, truncated: true }
+}
+
+function trafficRange(url: URL) {
+  const today = trafficDateKey(new Date())
+  const defaultFrom = trafficShiftDate(today, -29)
+  const from = url.searchParams.get('from') || defaultFrom
+  const to = url.searchParams.get('to') || today
+
+  if (!isTrafficDateKey(from) || !isTrafficDateKey(to)) {
+    throw new Error('Invalid traffic date range.')
+  }
+
+  const fromDate = new Date(`${from}T00:00:00+08:00`)
+  const toDate = new Date(`${to}T00:00:00+08:00`)
+  const toExclusive = new Date(toDate.getTime() + 24 * 60 * 60 * 1000)
+  if (fromDate > toDate) {
+    throw new Error('Traffic start date must not be after the end date.')
+  }
+
+  const days = Math.round((toExclusive.getTime() - fromDate.getTime()) / (24 * 60 * 60 * 1000))
+  if (days > 366) {
+    throw new Error('Traffic date range cannot exceed 366 days.')
+  }
+
+  return {
+    from,
+    to,
+    fromIso: fromDate.toISOString(),
+    toIso: toExclusive.toISOString(),
+  }
+}
+
+function isTrafficDateKey(value: string) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return false
+  const date = new Date(`${value}T00:00:00+08:00`)
+  return !Number.isNaN(date.getTime()) && trafficDateKey(date) === value
+}
+
+function trafficDateKey(value: string | Date) {
+  const date = typeof value === 'string' ? new Date(value) : value
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'Asia/Shanghai',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(date)
+}
+
+function trafficShiftDate(value: string, days: number) {
+  return trafficDateKey(new Date(new Date(`${value}T00:00:00+08:00`).getTime() + days * 24 * 60 * 60 * 1000))
+}
+
+function trafficDateKeys(from: string, to: string) {
+  const dates: string[] = []
+  let current = from
+  while (current <= to) {
+    dates.push(current)
+    current = trafficShiftDate(current, 1)
+  }
+  return dates
+}
+
+function createTrafficBucket(): TrafficBucket {
+  return {
+    views: 0,
+    visitorKeys: new Set<string>(),
+    sessionIds: new Set<string>(),
+    sessionViews: 0,
+    durationSamples: 0,
+    totalDurationMs: 0,
+    sessionDurations: new Map<string, number>(),
+    unidentifiedVisitorViews: 0,
+    unidentifiedSessionViews: 0,
+  }
+}
+
+function addTrafficView(bucket: TrafficBucket, visitorKey: string | null, sessionId: string) {
+  bucket.views += 1
+  if (visitorKey) {
+    bucket.visitorKeys.add(visitorKey)
+  } else {
+    bucket.unidentifiedVisitorViews += 1
+  }
+
+  if (sessionId) {
+    bucket.sessionIds.add(sessionId)
+    bucket.sessionViews += 1
+  } else {
+    bucket.unidentifiedSessionViews += 1
+  }
+}
+
+function addTrafficDuration(bucket: TrafficBucket, sessionId: string, durationMs: number) {
+  bucket.durationSamples += 1
+  bucket.totalDurationMs += durationMs
+  if (sessionId) {
+    bucket.sessionDurations.set(sessionId, (bucket.sessionDurations.get(sessionId) || 0) + durationMs)
+  }
+}
+
+function byDateBucket(map: Map<string, TrafficBucket>, key: string) {
+  const current = map.get(key)
+  if (current) return current
+  const created = createTrafficBucket()
+  map.set(key, created)
+  return created
+}
+
+function trafficBreakdown(bucket?: TrafficBucket): TrafficBreakdownRow {
+  const value = bucket || createTrafficBucket()
+  const totalSessionDurationMs = [...value.sessionDurations.values()].reduce((total, duration) => total + duration, 0)
+  return {
+    visitors: value.visitorKeys.size,
+    pageViews: value.views,
+    sessions: value.sessionIds.size,
+    averageDepth: value.sessionIds.size > 0
+      ? Number((value.sessionViews / value.sessionIds.size).toFixed(2))
+      : 0,
+    durationSamples: value.durationSamples,
+    totalDurationMs: value.totalDurationMs,
+    averagePageDurationMs: value.durationSamples > 0
+      ? Math.round(value.totalDurationMs / value.durationSamples)
+      : 0,
+    averageSessionDurationMs: value.sessionDurations.size > 0
+      ? Math.round(totalSessionDurationMs / value.sessionDurations.size)
+      : 0,
+    sessionsWithDuration: value.sessionDurations.size,
+    unidentifiedVisitorViews: value.unidentifiedVisitorViews,
+    historicalSessionlessViews: value.unidentifiedSessionViews,
+  }
+}
+
+function trafficDurationMs(metadata: Record<string, unknown>) {
+  const durationMs = Number(metadata.durationMs)
+  if (!Number.isFinite(durationMs) || durationMs < 0) return 0
+  return Math.min(4 * 60 * 60 * 1000, Math.round(durationMs))
+}
+
+function trafficVisitorKey(row: ButtonClickLogRow, metadata: Record<string, unknown>) {
+  const visitorId = metadataString(metadata, 'visitorId')
+  if (visitorId) return `visitor:${visitorId}`
+  return row.user_id ? `user:${row.user_id}` : null
+}
+
+function trafficLanguage(metadata: Record<string, unknown>, path: string): Locale {
+  const stored = metadataString(metadata, 'locale')
+  if (isLocale(stored)) return stored
+  const first = path.split('/').filter(Boolean)[0] || ''
+  return isLocale(first) ? first : 'en'
+}
+
+function trafficSource(metadata: Record<string, unknown>) {
+  const utmSource = metadataString(metadata, 'utmSource')
+  if (utmSource) return `UTM: ${utmSource}`
+  const source = metadataString(metadata, 'source')
+  if (source) return `Source: ${source}`
+  const referrerHost = metadataString(metadata, 'referrerHost')
+  if (referrerHost) return `External: ${referrerHost}`
+  const referrerPath = metadataString(metadata, 'referrerPath')
+  if (referrerPath) return `Internal: ${referrerPath}`
+  return 'Direct / unknown'
+}
+
+function isInternalTrafficRecord(row: ButtonClickLogRow) {
+  const metadata = row.metadata || {}
+  if (metadata.internalVisitor === true) return true
+  return [row.source, metadata.currentPath, metadata.referrerPath]
+    .some((value) => typeof value === 'string' && isAdminDashboardPath(value))
+}
+
+function incrementTrafficMap(map: Map<string, Map<string, number>>, outer: string, inner: string) {
+  const current = map.get(outer) || new Map<string, number>()
+  current.set(inner, (current.get(inner) || 0) + 1)
+  map.set(outer, current)
+}
+
+function topTrafficValue(values?: Map<string, number>) {
+  if (!values || values.size === 0) return '-'
+  return [...values.entries()].sort((left, right) => right[1] - left[1] || left[0].localeCompare(right[0]))[0][0]
 }
 
 async function generationRecords(page: number, pageSize: number, query: string, fallbackLimit: number): Promise<AdminRecordResponse> {

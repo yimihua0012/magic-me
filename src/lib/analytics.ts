@@ -2,6 +2,7 @@
 
 import { supabase } from '@/lib/supabase/client'
 import { getSessionSafely } from '@/lib/supabase/auth-session'
+import { getAnalyticsIdentity } from '@/lib/analytics-identity'
 import { isAdminDashboardPath } from '@/lib/analytics-paths'
 
 type ButtonClickPayload = {
@@ -14,6 +15,11 @@ export async function trackButtonClick({ buttonType, source, metadata }: ButtonC
   try {
     const currentPath = typeof window === 'undefined' ? undefined : window.location.pathname
     if (isAdminDashboardPath(currentPath) || isAdminDashboardPath(source)) {
+      return
+    }
+
+    const identity = getAnalyticsIdentity()
+    if (identity.internalVisitor) {
       return
     }
 
@@ -32,6 +38,8 @@ export async function trackButtonClick({ buttonType, source, metadata }: ButtonC
         metadata: {
           ...(metadata || {}),
           currentPath,
+          visitorId: identity.visitorId,
+          sessionId: identity.sessionId,
         },
       }),
       keepalive: true,

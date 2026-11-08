@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { loginPathForReturn } from '@/lib/auth-return'
+import { markInternalAnalyticsVisitor } from '@/lib/analytics-identity'
 import { localePath, type Locale } from '@/lib/i18n'
 
 function currentReturnTo() {
@@ -36,6 +37,7 @@ export function useAdminAuth(locale: Locale = 'en') {
         return
       }
 
+      markInternalAnalyticsVisitor()
       setAccessToken(session.access_token)
       setIsAuthorized(true)
       setIsCheckingAuth(false)

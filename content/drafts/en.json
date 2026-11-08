@@ -1,0 +1,660 @@
+[
+  {
+    "locale": "en",
+    "translationGroupId": "tg-ai-headshot-how-it-works",
+    "slug": "ai-headshot-generator-how-it-works",
+    "status": "draft",
+    "title": "AI Headshot Generators: How They Work | Magic-Headshot",
+    "description": "What actually happens between uploading a selfie and downloading a studio-style headshot, and how to judge likeness before you spend credits.",
+    "keywords": ["ai headshot generator", "how ai headshots work", "ai headshot from selfie"],
+    "category": "AI headshots",
+    "intro": "An AI headshot generator turns a handful of ordinary photos into portraits that look like they came from a studio. Knowing the steps helps you upload better input, choose a style that fits the role you are targeting, and judge the output honestly instead of being impressed by the first shiny result.",
+    "sections": [
+      {
+        "heading": "What you upload and what the model learns",
+        "body": "Most tools ask for one to three recent photos where your face is clear, evenly lit, and not covered by sunglasses, a hat, or a heavy filter. From those images the model learns your facial structure, skin tone, hairline, and the expression you normally hold. It does not memorise the background or your clothing, because those get replaced by whatever style you pick later. That is why the quality of your input matters far more than the number of files you send. Three sharp, evenly lit photos consistently beat fifteen blurry ones, and mixing wildly different lighting conditions across the set tends to produce a result that looks like nobody in particular. Pick photos taken in the same kind of light, on the same day if possible, and keep your expression relaxed and consistent."
+      },
+      {
+        "heading": "Why style choice matters more than prompt wording",
+        "body": "Once the face is learned, the tool applies a style that decides lighting, background colour, framing, and how much the skin gets smoothed. That single decision determines whether the result reads as a corporate portrait, a creative profile picture, or something uncomfortably close to an ID photo. Wording alone cannot rescue a style mismatch, so spend your attention on the preset rather than on clever descriptions. If you need a LinkedIn image for a finance role, choose a calm neutral background and modest retouching so the face stays recognisable. If you work in a design studio, a slightly more directed light and a deeper background will fit the room you actually sit in. Generate a couple of options and compare them at the size they will appear, not full screen."
+      },
+      {
+        "heading": "How to judge likeness before you commit",
+        "body": "Look at the result small first, the way a colleague sees you in a comment thread or a video call. Ask three questions. Is this clearly me? Does the expression match the one I normally have? Would a client recognise me in person? A photo can be flattering and still be a failure if the answer to any of those is no. If the likeness is close but the lighting is wrong, change the style rather than uploading more source photos, because replacing the input usually shifts the face as well. Keep a restrained version alongside the more polished one, since you will need it for resumes, internal directories, and any context where a dramatic image looks out of place."
+      },
+      {
+        "heading": "Where AI headshots still fall short",
+        "body": "Hands, unusual jewellery, and very specific uniforms remain weak points, and results often smooth skin texture more than some people want. Extreme angles in the source photos also carry through. Treat the first run as a draft: pick the two or three strongest results, compare them side by side at the size you will actually use, and only then download and crop the set. If nothing works, the problem is usually the lighting in the source photos rather than the tool."
+      }
+    ],
+    "enhancement": {
+      "category": "AI headshots",
+      "audience": "People evaluating AI headshot tools for the first time and deciding whether the output is good enough to use publicly",
+      "searchIntent": "The reader wants to understand the process well enough to predict whether their own selfies will produce a usable professional portrait.",
+      "uniqueAngle": "Explain the pipeline in the order the work actually happens, and give a likeness test that works at the size the photo will really be seen.",
+      "actionSteps": [
+        "Upload two or three recent photos taken in similar, even light.",
+        "Pick a style that matches the audience for the photo, not the most dramatic one available.",
+        "Judge the result at comment size and video-call size before full size.",
+        "Download only the results that stay recognisable at small scale."
+      ],
+      "qualityChecks": [
+        { "label": "Likeness", "detail": "Someone who knows you should name you instantly at thumbnail size." },
+        { "label": "Style fit", "detail": "Background and lighting should match the role or platform you are using the photo for." },
+        { "label": "Retouching", "detail": "Skin should still show normal texture rather than an airbrushed finish." }
+      ],
+      "avoid": [
+        "Uploading many low-quality photos instead of a few clear ones.",
+        "Judging the result only at full-screen size.",
+        "Choosing the most flattering option when it no longer looks like you."
+      ],
+      "internalLinks": [
+        { "href": "/ai-headshot-linkedin", "label": "AI headshots for LinkedIn", "reason": "Shows the LinkedIn-specific style set for readers using the photo on a professional profile." },
+        { "href": "/sample", "label": "Sample gallery", "reason": "Lets readers compare styles before generating their own." },
+        { "href": "/upload", "label": "Create your headshots", "reason": "Main conversion path for readers ready to try the workflow." }
+      ],
+      "relatedSlugs": ["how-to-take-a-selfie-for-ai-headshots", "ai-headshots-vs-hiring-a-photographer", "headshot-photo-privacy-and-data"]
+    },
+    "localizedSlugs": {
+      "en": "ai-headshot-generator-how-it-works",
+      "es": "generador-de-fotos-ia-como-funciona",
+      "de": "wie-funktioniert-ki-headshot-generator",
+      "fr": "generateur-de-portrait-ia-comment-ca-marche",
+      "ja": "ki-headshot-generator-shikumi",
+      "zh": "ai-headshot-generator-yuanli"
+    }
+  },
+  {
+    "locale": "en",
+    "translationGroupId": "tg-linkedin-photo-size-crop",
+    "slug": "linkedin-profile-photo-size-and-crop",
+    "status": "draft",
+    "title": "LinkedIn Photo Size and Crop Guide | Magic-Headshot",
+    "description": "The dimensions LinkedIn really displays, the circle safe area that clips faces, and how to test your crop in twenty seconds before publishing.",
+    "keywords": ["linkedin profile photo size", "linkedin photo crop", "linkedin headshot dimensions"],
+    "category": "LinkedIn profile",
+    "intro": "LinkedIn shows the same file in several places at several sizes, and one of them is a circle that cuts the corners off. Getting the size and the crop right is the difference between a professional image and a face with the chin missing.",
+    "sections": [
+      {
+        "heading": "The sizes that matter in practice",
+        "body": "LinkedIn accepts a square image and recommends at least 400 by 400 pixels. Upload something larger, usually 800 to 1000 pixels on the long edge, so it stays sharp on high-density screens and when someone opens your profile on a large monitor. The platform then renders your file as a small circle beside comments, a medium circle in search results, and a large square on the profile page itself. Do not prepare separate files for each case. Export one high-resolution square and let LinkedIn handle the rest, because uploading a portrait-orientation photo forces the platform to guess where your face is, and it often guesses wrong."
+      },
+      {
+        "heading": "The circle safe area",
+        "body": "Because the same file is cropped to a circle in one place and a square in another, keep everything important inside the inscribed circle. In practice that means leaving roughly ten percent of breathing room on each edge of the frame. A face that touches the edge will lose the chin, the top of the head, or part of a shoulder somewhere in the interface, and the place it gets cut is not the one you previewed. Frame slightly loose rather than tight. If your source image is a cropped headshot that already fills the frame, extend the background canvas before uploading rather than scaling the face down and losing resolution."
+      },
+      {
+        "heading": "Test the crop before you publish",
+        "body": "Scale the image down to roughly 48 pixels across and look at it. That is close to how colleagues see you beside your comments. If your features collapse into an indistinct shape, the crop is too wide and you should tighten it. Then view the same file as a circle and confirm nothing important falls outside the boundary. This test takes about twenty seconds and catches almost every problem people run into after publishing. Repeat it on your phone as well, because the mobile layout crops some aspects differently from the desktop view."
+      },
+      {
+        "heading": "Background and colour choices",
+        "body": "A plain background in a muted neutral or a soft brand colour keeps attention on the face. Very dark backgrounds can disappear against LinkedIn's dark mode interface, so check your image in both light and dark themes before you commit. Keep clothing contrast against the background so your shoulders do not merge into it, and avoid a shirt that matches the wall exactly behind you. If the photo was generated with a transparent background, place it on a solid colour rather than uploading a transparent PNG, since some crops will render the transparency as black or white."
+      }
+    ],
+    "enhancement": {
+      "category": "LinkedIn profile",
+      "audience": "Professionals updating a LinkedIn profile who want the photo to look right in every place the platform displays it",
+      "searchIntent": "The reader wants concrete numbers and a crop rule rather than general advice about looking professional.",
+      "uniqueAngle": "Work backwards from the smallest place LinkedIn shows the photo and set the crop from there.",
+      "actionSteps": [
+        "Export a square image at 800 to 1000 pixels on the long edge.",
+        "Leave about ten percent margin on every side inside the circle.",
+        "Check the result at roughly 48 pixels wide.",
+        "Verify the background works in both light and dark themes."
+      ],
+      "qualityChecks": [
+        { "label": "Circle safe area", "detail": "No part of the chin, hair, or shoulders should be clipped in the circular crop." },
+        { "label": "Legibility", "detail": "The face should still be distinguishable at roughly 48 pixels." },
+        { "label": "Contrast", "detail": "Hair and clothing should not merge into the background." }
+      ],
+      "avoid": [
+        "Uploading a portrait-orientation photo and letting the platform guess the crop.",
+        "Filling the frame edge to edge with the face.",
+        "Backgrounds that vanish against dark mode."
+      ],
+      "internalLinks": [
+        { "href": "/ai-headshot-linkedin", "label": "LinkedIn headshot styles", "reason": "Directly relevant style set for readers fixing a LinkedIn photo." },
+        { "href": "/photo-tools", "label": "Free photo tools", "reason": "Lets readers crop and resize without leaving the site." },
+        { "href": "/upload", "label": "Generate a new headshot", "reason": "Conversion path for readers replacing the photo entirely." }
+      ],
+      "relatedSlugs": ["headshot-outfit-and-background-by-industry", "what-recruiters-look-for-in-a-headshot", "team-headshots-consistent-style-guide"]
+    },
+    "localizedSlugs": {
+      "en": "linkedin-profile-photo-size-and-crop",
+      "es": "tamano-foto-perfil-linkedin",
+      "de": "linkedin-profilbild-groesse-und-zuschnitt",
+      "fr": "taille-photo-profil-linkedin",
+      "ja": "linkedin-profile-photo-size-crop",
+      "zh": "linkedin-touxiang-chicun"
+    }
+  },
+  {
+    "locale": "en",
+    "translationGroupId": "tg-resume-photo-yes-or-no",
+    "slug": "should-you-put-a-photo-on-your-resume",
+    "status": "draft",
+    "title": "Should Your Resume Have a Photo? | Magic-Headshot",
+    "description": "Where a resume photo is expected, where it creates legal or bias risk, and how to choose one if you decide to include it in your application.",
+    "keywords": ["photo on resume", "resume photo country rules", "cv photo"],
+    "category": "Resume photo",
+    "intro": "Whether to include a photo on a resume is not a style question. It depends on the country, the industry, and sometimes on anti-discrimination rules that make recruiters actively prefer a photo-free application.",
+    "sections": [
+      {
+        "heading": "Where a photo is expected",
+        "body": "In parts of continental Europe, in Latin America, and across much of Asia, a photo is a normal part of a complete application, particularly for roles involving client contact or public representation. Germany has a well-established convention around the Bewerbungsfoto, and recruiters there read an application without one as slightly incomplete rather than as a modern choice. In these markets the safer default is to include a small, current, neutral photo, sized so it does not dominate the page. If you are applying through a recruitment agency in one of these countries, follow the local convention even when the job posting itself is written in English."
+      },
+      {
+        "heading": "Where a photo is risky or unwanted",
+        "body": "In the United States, Canada, the United Kingdom, and Ireland, many employers deliberately avoid photos in order to reduce unconscious bias and to stay consistent with equal-opportunity hiring practices. Applicant tracking systems may also parse a resume containing an image poorly, which can damage the text extraction your application depends on. In these markets, leave the photo out unless the posting explicitly requests one, and instead make sure your LinkedIn profile carries a strong image that a recruiter can find alongside your application."
+      },
+      {
+        "heading": "If you include one, what it should look like",
+        "body": "Keep it small, neutral, and current. A plain light background, business-appropriate clothing, and a relaxed but attentive expression all work. Crop from roughly mid-chest up so the face remains large enough to read when the document is printed or viewed at page scale. Avoid heavy retouching, because a recruiter comparing your photo against a video interview should see the same person and the same face shape. A photo taken outdoors with a busy background, however attractive, tends to read as casual in a printed document, so keep the setting plain and let the face carry the image."
+      },
+      {
+        "heading": "Keep it consistent across your profiles",
+        "body": "If you use a photo on your resume, use the same image or a closely matched crop on LinkedIn. Mixed photos across platforms look careless and make it harder for a recruiter to connect the profiles to one person. The simplest workable rule is one photo and several crops. Generate the image once, then export a square version for LinkedIn, a tighter rectangle for the resume, and a small version for internal directories, keeping the lighting and outfit identical across all of them."
+      }
+    ],
+    "enhancement": {
+      "category": "Resume photo",
+      "audience": "Job seekers applying across borders who are unsure whether a photo helps or hurts their application",
+      "searchIntent": "The reader wants a decision rule tied to country and industry rather than a general opinion for or against resume photos.",
+      "uniqueAngle": "Frame the question as a compliance and convention decision that changes by market, and give one rule for keeping profiles consistent.",
+      "actionSteps": [
+        "Identify the market you are applying in before deciding on the photo.",
+        "Leave the photo out for US, Canadian, UK, and Irish employers unless it is requested.",
+        "If you include one, crop from mid-chest up on a plain background.",
+        "Reuse the same photo on LinkedIn and other professional profiles."
+      ],
+      "qualityChecks": [
+        { "label": "Market fit", "detail": "The decision should match the convention of the country you are applying in." },
+        { "label": "Currency", "detail": "The photo should look like you today, not several years ago." },
+        { "label": "Cross-profile match", "detail": "The resume photo should be recognisably the same image as your LinkedIn photo." }
+      ],
+      "avoid": [
+        "Adding a photo in markets where employers deliberately avoid them.",
+        "Using a full-body or heavily filtered shot.",
+        "Using a different photo on every platform."
+      ],
+      "internalLinks": [
+        { "href": "/ai-headshot-resume", "label": "Headshots for resumes", "reason": "Style set for readers who have decided to include a photo." },
+        { "href": "/questions", "label": "Common questions", "reason": "Answers format, delivery, and usage questions before purchase." },
+        { "href": "/upload", "label": "Create a resume headshot", "reason": "Conversion path for readers acting on the decision." }
+      ],
+      "relatedSlugs": ["what-recruiters-look-for-in-a-headshot", "executive-headshot-style-guide", "linkedin-profile-photo-size-and-crop"]
+    },
+    "localizedSlugs": {
+      "en": "should-you-put-a-photo-on-your-resume",
+      "es": "foto-en-el-curriculum-si-o-no",
+      "de": "bewerbungsfoto-im-lebenslauf-ja-oder-nein",
+      "fr": "photo-sur-le-cv-ou-pas",
+      "ja": "rirekisho-shashin-iru-iranai",
+      "zh": "jianli-yao-bu-yao-fang-zhaopian"
+    }
+  },
+  {
+    "locale": "en",
+    "translationGroupId": "tg-team-headshot-consistency",
+    "slug": "team-headshots-consistent-style-guide",
+    "status": "draft",
+    "title": "Consistent Team Headshots: Style Guide | Magic-Headshot",
+    "description": "How to give a whole team matching headshots without booking a studio day, and the side-by-side checks that catch an image that looks out of place.",
+    "keywords": ["team headshots", "consistent team photos", "company headshot style"],
+    "category": "Corporate headshots",
+    "intro": "A team page looks intentional when every photo shares the same lighting, background, and framing. It looks improvised when one person is backlit and another is standing on a beach. Consistency is a specification problem, not a photography problem, which means it can be solved in advance.",
+    "sections": [
+      {
+        "heading": "Write the spec before anyone uploads",
+        "body": "Decide four things in advance and write them down: background treatment, framing from the chest up, lighting direction, and the level of retouching. Then everyone generates against the same preset. Changing the preset halfway through the rollout is what creates mismatches, not the individual photos people send in. Circulate the spec with one reference image so nobody has to interpret a description, and nominate a single person to approve the reference before the batch starts. If the team is spread across time zones, fixing the spec early also stops the first submissions from arriving in a style you have already abandoned."
+      },
+      {
+        "heading": "Collecting photos from a distributed team",
+        "body": "Ask each person for two or three recent photos taken in daylight, facing a window, with the camera at eye level and no hat or sunglasses. That is enough for a usable result and it avoids the awkwardness of scheduling everyone into one studio slot. Set a submission deadline and generate the whole team in a single batch so the style stays identical. Where someone is uncomfortable sending personal photos, offer them the option of a short call to walk through what happens to the images, because consent questions are the most common reason a rollout stalls."
+      },
+      {
+        "heading": "The consistency checks that matter",
+        "body": "Line the finished images up side by side at the size they will appear on the team page and check three things. Does the head sit at a similar height in every frame? Is the background the same value and colour temperature throughout? Does the lighting come from the same direction? Small differences in all three are what make a page look wrong, even when each individual photo is good. Zoom out until each image is barely an inch wide, which is closer to how visitors scan a team grid than any full-size review."
+      },
+      {
+        "heading": "Handling people who dislike their result",
+        "body": "Give each person one revision round using the same preset rather than letting individuals switch style. Small adjustments to expression and crop usually resolve the objection. If someone still insists on a different look, keep that photo out of the main grid and use it on their personal bio page instead, so the shared grid stays coherent and nobody feels overruled."
+      }
+    ],
+    "enhancement": {
+      "category": "Corporate headshots",
+      "audience": "Ops, marketing, and HR people responsible for a company team page or careers site",
+      "searchIntent": "The reader needs a repeatable process for producing matching photos across many people without a studio session.",
+      "uniqueAngle": "Treat consistency as a written spec that everyone generates against, and provide the side-by-side checks that catch mismatches.",
+      "actionSteps": [
+        "Fix background, framing, lighting, and retouching levels in writing.",
+        "Collect two or three daylight photos per person with the camera at eye level.",
+        "Generate the whole team in one batch with the same preset.",
+        "Review all images side by side before publishing the team page."
+      ],
+      "qualityChecks": [
+        { "label": "Head position", "detail": "The eyes should sit at roughly the same height across every image." },
+        { "label": "Background match", "detail": "Background value and colour temperature should be identical across the set." },
+        { "label": "Light direction", "detail": "Every photo should be lit from the same side." }
+      ],
+      "avoid": [
+        "Letting individuals choose their own style.",
+        "Mixing photos generated before and after a preset change.",
+        "Publishing a team page without a side-by-side review."
+      ],
+      "internalLinks": [
+        { "href": "/ai-headshot-corporate", "label": "Corporate headshot styles", "reason": "Relevant preset set for teams standardising on one look." },
+        { "href": "/sample", "label": "Sample gallery", "reason": "Helps the decision maker choose the shared style before rollout." },
+        { "href": "/upload", "label": "Start a team batch", "reason": "Conversion path once the spec is agreed." }
+      ],
+      "relatedSlugs": ["headshot-outfit-and-background-by-industry", "executive-headshot-style-guide", "ai-headshots-vs-hiring-a-photographer"]
+    },
+    "localizedSlugs": {
+      "en": "team-headshots-consistent-style-guide",
+      "es": "fotos-de-equipo-estilo-consistente",
+      "de": "teamfotos-einheitlicher-stil",
+      "fr": "photos-d-equipe-style-coherent",
+      "ja": "team-headshot-toitsusei-guide",
+      "zh": "tuandui-touxiang-fengge-tongyi"
+    }
+  },
+  {
+    "locale": "en",
+    "translationGroupId": "tg-selfie-for-ai-headshots",
+    "slug": "how-to-take-a-selfie-for-ai-headshots",
+    "status": "draft",
+    "title": "How to Take Selfies for AI Headshots | Magic-Headshot",
+    "description": "The three settings that decide whether your source photos produce a usable headshot, and the common mistakes that waste a generation run.",
+    "keywords": ["selfie for ai headshots", "headshot selfie tips", "ai headshot source photos"],
+    "category": "AI headshots",
+    "intro": "The quality of an AI headshot is mostly decided before you open the tool. Three things in the source photos control the outcome, and all three can be fixed in about five minutes with a phone.",
+    "sections": [
+      {
+        "heading": "Light: face a window, never a lamp behind you",
+        "body": "Stand facing a window during daylight hours. Soft, even light falling on the face gives the model clean information about your features and produces results that hold up at small sizes. Avoid a strong light source behind your head, which turns your face into a shadow, and avoid overhead lighting that drops hard shadows under the eyes and nose. If daylight is not available, use two sources in front of you rather than a single lamp above, and check the result by looking at your own face on the screen before uploading. A quick glance is usually enough to catch the two failure modes that ruin a whole batch."
+      },
+      {
+        "heading": "Angle: camera at eye level, face straight on",
+        "body": "Hold the phone at eye level rather than below the chin, because shooting upward distorts the jaw and lengthens the face. Look straight into the lens with your head level and your shoulders square or very slightly turned. The face itself should stay facing the camera so the model learns both sides evenly. Tilting your head or turning away in some photos and not others teaches the model an inconsistent face shape, which is one of the most common reasons a set comes back looking slightly wrong without an obvious cause."
+      },
+      {
+        "heading": "Distance: arm's length is too close",
+        "body": "Shooting at arm's length with a phone wide-angle lens stretches the nose and narrows the ears, because you are effectively photographing yourself from a few centimetres away. Instead, put the phone on a shelf, balance it on a stack of books, or ask someone else to take the photo from about one and a half to two metres away, then crop afterwards. That distance renders facial proportions closer to the way other people actually see you, and it removes the slight selfie distortion that makes AI results look unlike the person."
+      },
+      {
+        "heading": "What to leave out",
+        "body": "No hats, no sunglasses, no heavy beauty filters, and no group photos where a face has to be cropped out of a crowd. A filter that smooths your skin also removes the facial structure the model needs, so the output tends to look generic. Keep your expression relaxed and consistent across the set, because mixing a wide smile with a serious look averages into a blank stare. If you wear glasses normally, include at least one photo without strong lens reflections."
+      }
+    ],
+    "enhancement": {
+      "category": "AI headshots",
+      "audience": "People about to upload photos to an AI headshot tool who want the first generation run to succeed",
+      "searchIntent": "The reader wants practical shooting instructions they can follow in five minutes with a phone.",
+      "uniqueAngle": "Reduce the whole problem to light, angle, and distance, and explain what each one breaks when it is wrong.",
+      "actionSteps": [
+        "Take the photos facing a window during daylight.",
+        "Hold or place the camera at eye level with the face square to the lens.",
+        "Move the camera one and a half to two metres back and crop afterwards.",
+        "Upload two or three photos with the same lighting and a consistent expression."
+      ],
+      "qualityChecks": [
+        { "label": "Even lighting", "detail": "Both sides of the face should be similarly lit with no hard shadow under the eyes." },
+        { "label": "Proportions", "detail": "The nose and ears should not look stretched by a close wide-angle shot." },
+        { "label": "Unobstructed face", "detail": "No hat, sunglasses, or hair covering the eyes." }
+      ],
+      "avoid": [
+        "Backlighting that turns the face into a silhouette.",
+        "Shooting from below the chin.",
+        "Beauty filters that smooth away facial structure."
+      ],
+      "internalLinks": [
+        { "href": "/upload", "label": "Upload your photos", "reason": "Direct next step after following the shooting advice." },
+        { "href": "/ai-headshot-linkedin", "label": "LinkedIn headshot styles", "reason": "Shows what the resulting photos are tuned for." },
+        { "href": "/questions", "label": "Questions before you start", "reason": "Covers credits and what happens to uploaded photos." }
+      ],
+      "relatedSlugs": ["ai-headshot-generator-how-it-works", "headshot-outfit-and-background-by-industry", "headshot-photo-privacy-and-data"]
+    },
+    "localizedSlugs": {
+      "en": "how-to-take-a-selfie-for-ai-headshots",
+      "es": "selfie-para-fotos-ia-como-hacerla",
+      "de": "selfie-fuer-ki-headshots-anleitung",
+      "fr": "selfie-pour-portrait-ia-guide",
+      "ja": "ai-headshot-you-selfie-satsuei",
+      "zh": "ai-touxiang-zi-pai-jiqiao"
+    }
+  },
+  {
+    "locale": "en",
+    "translationGroupId": "tg-outfit-background-by-industry",
+    "slug": "headshot-outfit-and-background-by-industry",
+    "status": "draft",
+    "title": "Headshot Outfit and Background by Industry | Magic-Headshot",
+    "description": "What to wear and which background to choose for finance, tech, creative, healthcare, and public sector roles, plus a single decision rule.",
+    "keywords": ["headshot outfit", "professional headshot background", "headshot by industry"],
+    "category": "Professional headshots",
+    "intro": "The right headshot for a software engineer is different from the right headshot for a corporate lawyer. Both can be excellent images, but only one of them signals that you belong in each room.",
+    "sections": [
+      {
+        "heading": "Finance, law, and consulting",
+        "body": "Expectations here are formal and conservative. A dark suit, a light shirt, plain ties where appropriate, and a background in grey, navy, or a very muted neutral all read as correct. Lighting should be even and calm rather than dramatic, and nothing in the frame should pull attention from the face, including statement jewellery, strong patterns, and bright accessories. If you are unsure whether a detail is too much, remove it. In these sectors an unremarkable but clean photo performs better than a distinctive one, because the reader is assessing judgement rather than creativity."
+      },
+      {
+        "heading": "Tech and product",
+        "body": "Formality relaxes by one step. A plain knit, a collared shirt without a tie, or a clean unstructured jacket all work, and the background can be slightly darker or more modern than in finance. Avoid anything that looks like a staged office with a blurred meeting room behind you, because it reads as stock photography rather than as a real person. The photo should suggest someone who ships work rather than someone who posed for a campaign, so keep the expression neutral and the styling simple enough that it does not become the subject of the image."
+      },
+      {
+        "heading": "Creative and marketing",
+        "body": "This is the one sector where a coloured background or more directional light can genuinely help, because the photograph itself is part of the work sample. A confident portrait signals visual judgement. Keep one restrained version as well, for client decks, formal proposals, and any procurement context where a bold image would distract from the argument you are making. Two versions, one expressive and one calm, covers almost every situation you will meet."
+      },
+      {
+        "heading": "Healthcare, education, and the public sector",
+        "body": "Prioritise approachability and trust. Softer lighting, a warm but muted background, and clothing that reads as competent without being intimidating all work well. Avoid anything clinical or severe, including stark white backgrounds and very high-contrast lighting. A slightly relaxed expression usually outperforms a formal one in these settings, because the viewer is imagining a conversation with you rather than assessing your authority. The same logic applies to internal roles where your photo appears beside a phone number on a service page."
+      },
+      {
+        "heading": "The decision rule",
+        "body": "Match the formality of the photo to the formality of the room you will be standing in. If you would not wear the outfit to a client meeting in that industry, do not wear it in the photo either, and if the image would look out of place beside your colleagues on the same page, adjust until it does not."
+      }
+    ],
+    "enhancement": {
+      "category": "Professional headshots",
+      "audience": "Professionals choosing a headshot style who are unsure how formal their industry expects them to look",
+      "searchIntent": "The reader wants concrete outfit and background recommendations per sector rather than general style advice.",
+      "uniqueAngle": "Give one rule that generalises across industries, then show how far formality moves in each sector.",
+      "actionSteps": [
+        "Identify the formality level of a typical client meeting in your sector.",
+        "Choose clothing one step more formal than your everyday work wear.",
+        "Pick a background whose value and temperature match that formality.",
+        "Keep one restrained alternative if you work across several sectors."
+      ],
+      "qualityChecks": [
+        { "label": "Sector fit", "detail": "A recruiter in your industry should read the photo as normal rather than odd." },
+        { "label": "Face priority", "detail": "No pattern or accessory should compete with the face." },
+        { "label": "Cross-use", "detail": "The photo should still work on LinkedIn, a resume, and a company page." }
+      ],
+      "avoid": [
+        "Wearing something you would never wear to a client meeting.",
+        "Choosing a bold background when you present to conservative clients.",
+        "Using a single version of the photo across unrelated industries."
+      ],
+      "internalLinks": [
+        { "href": "/sample", "label": "Browse styles", "reason": "Lets readers compare formality levels visually before choosing." },
+        { "href": "/ai-headshot-corporate", "label": "Corporate headshots", "reason": "Formal preset set for conservative industries." },
+        { "href": "/upload", "label": "Generate headshots", "reason": "Conversion path once the style decision is made." }
+      ],
+      "relatedSlugs": ["what-recruiters-look-for-in-a-headshot", "executive-headshot-style-guide", "team-headshots-consistent-style-guide"]
+    },
+    "localizedSlugs": {
+      "en": "headshot-outfit-and-background-by-industry",
+      "es": "vestimenta-y-fondo-foto-profesional-sector",
+      "de": "bewerbungsfoto-outfit-und-hintergrund-branche",
+      "fr": "tenue-et-fond-photo-pro-secteur",
+      "ja": "gyoushu-betsu-headshot-fukusou-haikei",
+      "zh": "hangye-touxiang-zhuozhuang-beijing"
+    }
+  },
+  {
+    "locale": "en",
+    "translationGroupId": "tg-ai-vs-photographer",
+    "slug": "ai-headshots-vs-hiring-a-photographer",
+    "status": "draft",
+    "title": "AI Headshots vs a Photographer: Real Cost | Magic-Headshot",
+    "description": "An honest comparison of AI headshots and a studio session on cost, turnaround, consistency, and the cases where a photographer is still the right call.",
+    "keywords": ["ai headshots vs photographer", "headshot cost", "studio headshot price"],
+    "category": "AI headshots",
+    "intro": "The useful question is not which option is better in general, but which one fits the constraint you actually have: budget, deadline, quantity of people, or the need for a specific and verifiable look.",
+    "sections": [
+      {
+        "heading": "Cost and what you actually receive",
+        "body": "A studio session usually involves a sitting fee, a minimum purchase of retouched images, and travel on both sides. AI tools work on a credit model, so the cost scales with the number of styles you generate rather than with the number of people on set or the hours involved. For one person needing two or three images, the gap is large and obvious. The comparison gets narrower when you need many revision rounds, because each round consumes credits, and it gets wider again when you need the same result for twenty or fifty people."
+      },
+      {
+        "heading": "Turnaround",
+        "body": "A studio session requires booking, travel, the shoot itself, and typically a week or more for retouching before you receive the files. An AI run is measured in minutes from upload to download. When the photo is needed for a posting that closes this week, or a conference page that goes live on Friday, the faster option is the only one that solves the problem at all, regardless of any quality difference between them."
+      },
+      {
+        "heading": "Consistency across many people",
+        "body": "This is where AI tools are strongest. Everyone generates against the same preset, so a fifty-person team page can share one visual language without fifty separate shoots, fifty schedules, and a budget that reflects all of it. With a photographer the same outcome is achievable but requires coordinating everyone into a small number of sessions and paying for each. Consistency is also easier to maintain over time, because a new hire can be matched to the existing style months later."
+      },
+      {
+        "heading": "Where a photographer still wins",
+        "body": "If the image must be legally verifiable, if you need unusual lighting or an environmental portrait in a specific location, or if your industry expects a portrait that clearly looks commissioned, a photographer remains the right answer. AI results also vary more between attempts, so someone who is genuinely difficult to photograph may need a real session to get a usable image at all. Treat this as a boundary rather than a preference."
+      },
+      {
+        "heading": "A hybrid that works well",
+        "body": "Many people use AI for a fast, consistent set covering LinkedIn, a resume, and internal directories, and reserve a photographer for a hero image on a website or a press kit. That split plays to the strength of each option and usually costs less than commissioning everything."
+      }
+    ],
+    "enhancement": {
+      "category": "AI headshots",
+      "audience": "Buyers weighing a studio session against an AI tool, including managers buying for a whole team",
+      "searchIntent": "The reader wants a fair comparison, including the situations where the AI option is the wrong choice.",
+      "uniqueAngle": "Organise the comparison around the constraint that actually binds the buyer rather than around image quality alone.",
+      "actionSteps": [
+        "Write down whether your binding constraint is budget, deadline, or quantity.",
+        "Compare total cost including travel and minimum purchases, not just the session fee.",
+        "Choose AI when the requirement is speed or consistency across many people.",
+        "Choose a photographer when the image must be verifiable or location-specific."
+      ],
+      "qualityChecks": [
+        { "label": "Constraint match", "detail": "The chosen option should resolve the constraint that actually matters to you." },
+        { "label": "Total cost", "detail": "Compare the full cost, including travel and minimum image purchases." },
+        { "label": "Usage rights", "detail": "Confirm the chosen option allows the commercial use you need." }
+      ],
+      "avoid": [
+        "Comparing a session fee against a credit price without counting extras.",
+        "Assuming AI is always cheaper once many revision rounds are needed.",
+        "Choosing AI for images that must be verified by an authority."
+      ],
+      "internalLinks": [
+        { "href": "/pricing", "label": "Credits and pricing", "reason": "Lets readers calculate their own cost against a studio session." },
+        { "href": "/sample", "label": "See sample results", "reason": "Sets realistic expectations about output quality." },
+        { "href": "/ai-headshot-corporate", "label": "Corporate and team headshots", "reason": "Relevant for managers buying for many people." }
+      ],
+      "relatedSlugs": ["team-headshots-consistent-style-guide", "ai-headshot-generator-how-it-works", "executive-headshot-style-guide"]
+    },
+    "localizedSlugs": {
+      "en": "ai-headshots-vs-hiring-a-photographer",
+      "es": "fotos-ia-vs-fotografo-coste-tiempo",
+      "de": "ki-headshots-vs-fotograf-kosten-zeit-qualitaet",
+      "fr": "portrait-ia-vs-photographe-cout-delai",
+      "ja": "ai-headshot-vs-camera-man-cost",
+      "zh": "ai-touxiang-vs-sheying-shi"
+    }
+  },
+  {
+    "locale": "en",
+    "translationGroupId": "tg-what-recruiters-look-for",
+    "slug": "what-recruiters-look-for-in-a-headshot",
+    "status": "draft",
+    "title": "What Recruiters Look For in Your Photo | Magic-Headshot",
+    "description": "Recognition, formality match, and the small signals that make a recruiter hesitate, plus a twenty-second way to test your own photo.",
+    "keywords": ["job application photo", "resume photo tips", "recruiter headshot"],
+    "category": "Resume photo",
+    "intro": "A recruiter spends a few seconds on your photo, usually while checking whether your profile matches the role. They are not judging the image artistically. They are looking for reasons to feel confident about you, and for anything that makes them hesitate.",
+    "sections": [
+      {
+        "heading": "Recognition comes first",
+        "body": "The photo has one primary job: to match the person who walks into the interview. Heavy retouching, filters, and photos taken several years ago all break that link. A recruiter who meets someone visibly different from the image notices it, and the effect is not neutral. The same logic applies to video interviews, where an out-of-date photo makes an applicant seem less prepared than one whose photo matches their face on the call. Choose a photo that looks like you on an ordinary working day rather than on the best day of a holiday."
+      },
+      {
+        "heading": "Formality has to match the role",
+        "body": "The photo should look like the environment the role sits in. A suit reads as a mismatch for a design studio, and a casual snapshot reads as a mismatch for a bank. The fastest way to calibrate is to look at the profile photos of several people already doing the job you want, and then aim for the middle of that range rather than the most formal example you can find. Matching the industry accurately is worth more than maximising how professional the photo looks in isolation."
+      },
+      {
+        "heading": "The signals that cause hesitation",
+        "body": "Cropped group photos with a visible shoulder of somebody else, nightlife backgrounds, sunglasses, and webcam screenshots all raise small doubts in sequence. So does a photo that belongs to an entirely different kind of platform. None of these is fatal on its own, but together they suggest an applicant who did not think about who was reading the document. The reverse also holds: a plain, current, correctly cropped photo signals care without drawing attention to itself."
+      },
+      {
+        "heading": "Test your photo the way a recruiter sees it",
+        "body": "Open your resume or profile on a phone and look at the photo at the size it appears next to your name. If you cannot clearly tell it is you, or if the formality looks wrong beside your job titles, change it before you apply again. Then look at it next to the headline on your LinkedIn profile, since recruiters routinely check both in the same minute. This test takes about twenty seconds and catches most of the problems worth fixing."
+      }
+    ],
+    "enhancement": {
+      "category": "Resume photo",
+      "audience": "Active job seekers who already have a photo and want to know whether it is helping or hurting",
+      "searchIntent": "The reader wants to know what specifically causes a recruiter to hesitate so they can fix it before applying.",
+      "uniqueAngle": "Describe the photo from the recruiter's perspective under time pressure, and give a twenty-second self-test.",
+      "actionSteps": [
+        "View your photo at the size it appears next to your name on a phone.",
+        "Compare its formality against photos of people already in the role you want.",
+        "Replace any crop that contains parts of other people.",
+        "Confirm the photo could be recognised as you in a video interview."
+      ],
+      "qualityChecks": [
+        { "label": "Recognition", "detail": "A recruiter should match the photo to you instantly in an interview." },
+        { "label": "Formality", "detail": "The style should sit comfortably within the industry you are targeting." },
+        { "label": "Clean crop", "detail": "No parts of other people, no screenshots, no nightlife backgrounds." }
+      ],
+      "avoid": [
+        "Cropping a group photo and leaving a shoulder in frame.",
+        "Using a photo from several years ago.",
+        "Choosing a style that contradicts everyone else in that industry."
+      ],
+      "internalLinks": [
+        { "href": "/ai-headshot-resume", "label": "Resume headshot styles", "reason": "Style set aimed at job application photos." },
+        { "href": "/ai-headshot-linkedin", "label": "LinkedIn headshots", "reason": "Covers the profile photo recruiters check alongside the resume." },
+        { "href": "/upload", "label": "Create your headshot", "reason": "Conversion path for readers replacing the photo." }
+      ],
+      "relatedSlugs": ["should-you-put-a-photo-on-your-resume", "headshot-outfit-and-background-by-industry", "linkedin-profile-photo-size-and-crop"]
+    },
+    "localizedSlugs": {
+      "en": "what-recruiters-look-for-in-a-headshot",
+      "es": "que-busca-un-reclutador-en-tu-foto",
+      "de": "was-recruiter-im-bewerbungsfoto-suchen",
+      "fr": "ce-que-cherche-un-recruteur-photo",
+      "ja": "mensetsu-kan-tantousha-ga-miru-shashin",
+      "zh": "zhaopin-fang-kan-touxiang-shenme"
+    }
+  },
+  {
+    "locale": "en",
+    "translationGroupId": "tg-executive-headshot-style",
+    "slug": "executive-headshot-style-guide",
+    "status": "draft",
+    "title": "Executive Headshot Style and Formality | Magic-Headshot",
+    "description": "How to signal seniority without looking stiff, choose wardrobe and background, and keep a leadership team visually consistent.",
+    "keywords": ["executive headshot", "leadership headshot style", "senior headshot"],
+    "category": "Professional headshots",
+    "intro": "A senior role changes what a headshot has to do. It no longer only needs to look professional. It needs to look calm and credible without looking eager, and that is a narrower target than most people expect.",
+    "sections": [
+      {
+        "heading": "Signal seniority without stiffness",
+        "body": "Stiffness usually comes from combining a formal outfit with a formal pose and formal lighting all at once. Keep one of the three relaxed and the image reads as senior rather than rigid. A dark jacket worn with a relaxed shoulder line in natural light looks confident. The same jacket with squared shoulders, a tight smile, and hard directional light looks like a stock photo. Relaxing the pose is usually the safest single change, because it removes stiffness without reducing formality."
+      },
+      {
+        "heading": "Wardrobe for leadership",
+        "body": "Choose a single dark tone with no visible logos and a fabric that does not crease under light. Avoid competing patterns between shirt and jacket, and keep accessories minimal. Where a tie is expected, use a plain one slightly darker than the shirt. Where it is not, an open collar under a structured jacket is the safer default. If you are being photographed for a board page or investor materials, err toward the more conservative option, since those images tend to stay in circulation for years."
+      },
+      {
+        "heading": "Background and lighting",
+        "body": "Grey, deep navy, and muted architectural tones all read as senior, while bright saturated colours and busy interiors do not. Light the face from slightly above and to one side so there is a soft direction to the shading. Completely flat, shadowless illumination can make a senior portrait look like an identity photo and removes the depth that makes a face look three-dimensional. A gentle falloff toward the edges of the frame keeps the background quiet."
+      },
+      {
+        "heading": "Keeping a leadership team consistent",
+        "body": "When executives appear together on a page, the individual photos should share a background family and a similar crop. Allow wardrobe to vary, because identical styling across a group reads as artificial and can look like a template. Keep the lighting direction and the background value within a narrow range instead, and check the whole set at the size it will be displayed. Consistency across the group matters more than any single image being the strongest."
+      }
+    ],
+    "enhancement": {
+      "category": "Professional headshots",
+      "audience": "Senior candidates, founders, and executives refreshing a leadership profile or an investor page",
+      "searchIntent": "The reader wants styling that reads as senior without tipping into formal stiffness or a stock-photo look.",
+      "uniqueAngle": "Give a rule of relaxing exactly one of the three formality dials - outfit, pose, or lighting - instead of relaxing none.",
+      "actionSteps": [
+        "Choose a single dark tone without logos for the wardrobe.",
+        "Relax exactly one of outfit, pose, or lighting.",
+        "Use a grey, navy, or muted architectural background.",
+        "Match background family and crop across a leadership team."
+      ],
+      "qualityChecks": [
+        { "label": "Composure", "detail": "The expression should read as calm rather than eager or rigid." },
+        { "label": "No stock feel", "detail": "Nothing should look like a generic corporate library image." },
+        { "label": "Team consistency", "detail": "Background family and crop should match other leaders' photos." }
+      ],
+      "avoid": [
+        "Formal outfit, formal pose, and formal lighting at the same time.",
+        "Visible brand marks on clothing.",
+        "Bright saturated backgrounds on an investor or board page."
+      ],
+      "internalLinks": [
+        { "href": "/ai-headshot-corporate", "label": "Corporate headshot styles", "reason": "Preset set tuned for formal, senior contexts." },
+        { "href": "/ai-headshot-professional-photo", "label": "Professional photo styles", "reason": "Broader style range for founders and independent consultants." },
+        { "href": "/sample", "label": "Sample gallery", "reason": "Shows the difference between the available formality levels." }
+      ],
+      "relatedSlugs": ["headshot-outfit-and-background-by-industry", "team-headshots-consistent-style-guide", "what-recruiters-look-for-in-a-headshot"]
+    },
+    "localizedSlugs": {
+      "en": "executive-headshot-style-guide",
+      "es": "foto-ejecutiva-guia-de-estilo",
+      "de": "executive-headshot-stil-guide",
+      "fr": "portrait-de-dirigeant-guide-style",
+      "ja": "executive-headshot-style-guide",
+      "zh": "gaoguan-touxiang-fengge-zhinan"
+    }
+  },
+  {
+    "locale": "en",
+    "translationGroupId": "tg-headshot-privacy-data",
+    "slug": "headshot-photo-privacy-and-data",
+    "status": "draft",
+    "title": "AI Headshot Privacy: What Happens to Photos | Magic-Headshot",
+    "description": "What to check before uploading a face photo, how retention and deletion usually work, and habits that keep your images under your control.",
+    "keywords": ["ai headshot privacy", "photo data policy", "is ai headshot safe"],
+    "category": "AI headshots",
+    "intro": "Uploading a clear photo of your face is a different decision from uploading a landscape. Before you hand images to any headshot tool, check four specific things and keep your own copy of whatever you send.",
+    "sections": [
+      {
+        "heading": "What to check before uploading",
+        "body": "Read the policy for four points in particular: how long uploaded photos are retained, whether they are used to train models, whether the company shares them with third-party processors, and how you request deletion. If the policy does not state retention in days or months, treat it as unstated rather than assuming the most favourable reading. Vague wording is common and is not necessarily bad, but it means you are making the decision without information rather than with a promise."
+      },
+      {
+        "heading": "Retention and deletion in practice",
+        "body": "Many tools delete source photos after a short window, often a matter of days, while keeping generated results available in your account until you remove them yourself. Ask what happens when you close an account: whether source images, generated images, and backups are all removed, and on what schedule. If the answer is not published, ask before uploading a large batch of team photos, because removing fifty people's images later is much harder than deciding not to send them."
+      },
+      {
+        "heading": "Consent, biometrics, and jurisdiction",
+        "body": "Some jurisdictions treat facial images as biometric data with specific consent and deletion rights attached. If you are uploading photos of someone else, for example during a team rollout, that person should know where the images are going and agree to it. Do not upload a colleague's photo on their behalf without telling them, even when the intent is obviously helpful. Where a rollout involves contractors or external partners, get the agreement in writing beforehand rather than treating silence as permission."
+      },
+      {
+        "heading": "Habits that reduce exposure",
+        "body": "Keep your own copy of the source images, delete results you are not using, strip metadata such as location from photos before sharing them, and avoid sending the same image to several services when one will do. If the tool only needs a face to produce a headshot, prefer photos without identifying background details such as a street sign, an office badge, or a house number. None of these steps is dramatic on its own, but together they keep more control of your images with you."
+      }
+    ],
+    "enhancement": {
+      "category": "AI headshots",
+      "audience": "Privacy-conscious users and managers rolling out an AI headshot process across a team",
+      "searchIntent": "The reader wants to know what specifically to verify before uploading face photos, not a general statement that privacy matters.",
+      "uniqueAngle": "Convert privacy concerns into four concrete questions whose answers are either stated or absent in the policy.",
+      "actionSteps": [
+        "Check retention, training use, third-party sharing, and deletion process in the policy.",
+        "Confirm what deletion of your account actually removes.",
+        "Get consent before uploading anyone else's photos.",
+        "Keep a local copy of your source images and delete unused results."
+      ],
+      "qualityChecks": [
+        { "label": "Stated retention", "detail": "The policy should give a retention period rather than vague wording." },
+        { "label": "Training use", "detail": "It should be clear whether uploaded photos train models and whether you can opt out." },
+        { "label": "Consent", "detail": "Anyone whose face you upload should know about it and agree." }
+      ],
+      "avoid": [
+        "Uploading a colleague's photo without telling them.",
+        "Assuming unclear policy wording means the strictest interpretation.",
+        "Leaving unused generated images in an account indefinitely."
+      ],
+      "internalLinks": [
+        { "href": "/privacy", "label": "Privacy policy", "reason": "The specific document readers should check against this checklist." },
+        { "href": "/questions", "label": "Common questions", "reason": "Covers credits, delivery, and account behaviour after purchase." },
+        { "href": "/upload", "label": "Start your headshots", "reason": "Conversion path once the reader is satisfied with the data terms." }
+      ],
+      "relatedSlugs": ["ai-headshot-generator-how-it-works", "how-to-take-a-selfie-for-ai-headshots", "team-headshots-consistent-style-guide"]
+    },
+    "localizedSlugs": {
+      "en": "headshot-photo-privacy-and-data",
+      "es": "privacidad-de-tus-fotos-ia",
+      "de": "was-passiert-mit-meinen-fotos-datenschutz",
+      "fr": "confidentialite-de-vos-photos-ia",
+      "ja": "ai-headshot-shashin-privacy",
+      "zh": "ai-touxiang-yinsi-shuju"
+    }
+  }
+]

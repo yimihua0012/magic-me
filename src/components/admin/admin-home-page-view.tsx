@@ -128,6 +128,13 @@ const entries: AdminHomeEntry[] = [
     tone: 'text-rose-600 bg-rose-50',
   },
   {
+    title: 'Traffic Analytics',
+    description: 'Review daily visitors, page views, session depth, language, and source for any date range.',
+    href: '/dashboard/admin/traffic-analytics',
+    icon: Activity,
+    tone: 'text-blue-600 bg-blue-50',
+  },
+  {
     title: 'Page View Stats',
     description: 'See aggregated page opens by path, locale, referrer, and campaign source.',
     href: '/dashboard/admin/page-view-stats',

@@ -1,0 +1,660 @@
+[
+  {
+    "locale": "de",
+    "translationGroupId": "tg-ai-headshot-how-it-works",
+    "slug": "wie-funktioniert-ki-headshot-generator",
+    "status": "draft",
+    "title": "KI-Headshot-Generator: So funktioniert er | Magic-Headshot",
+    "description": "Was zwischen dem Upload eines Selfies und dem fertigen Porträt passiert, und wie Sie die Ähnlichkeit beurteilen, bevor Sie Credits ausgeben.",
+    "keywords": ["KI Headshot Generator", "wie funktionieren KI Headshots", "KI Porträt aus Selfie"],
+    "category": "KI-Headshots",
+    "intro": "Ein KI-Headshot-Generator macht aus wenigen gewöhnlichen Fotos Porträts, die wie aus einem Studio wirken. Wenn Sie die einzelnen Schritte kennen, können Sie besseres Ausgangsmaterial hochladen, den passenden Stil wählen und das Ergebnis ehrlich beurteilen.",
+    "sections": [
+      {
+        "heading": "Was Sie hochladen und was das Modell lernt",
+        "body": "Die meisten Anbieter bitten um ein bis drei aktuelle Fotos, auf denen Ihr Gesicht klar und gleichmäßig beleuchtet ist und nicht durch Sonnenbrille, Hut oder starke Filter verdeckt wird. Aus diesen Bildern lernt das Modell Gesichtsstruktur, Hautton, Haaransatz und den Ausdruck, den Sie normalerweise zeigen. Hintergrund und Kleidung werden nicht übernommen, weil beide später durch den gewählten Stil ersetzt werden. Deshalb zählt die Qualität der Vorlagen deutlich mehr als die Anzahl der Dateien. Drei scharfe, gleichmäßig beleuchtete Fotos sind durchweg besser als fünfzehn unscharfe. Achten Sie darauf, dass alle Vorlagen bei ähnlichem Licht entstanden sind, möglichst am selben Tag, und halten Sie den Ausdruck ruhig und konsistent."
+      },
+      {
+        "heading": "Warum der Stil wichtiger ist als jede Beschreibung",
+        "body": "Sobald das Gesicht erfasst ist, legt der Stil Beleuchtung, Hintergrundfarbe, Bildausschnitt und den Grad der Glättung fest. Diese eine Entscheidung bestimmt, ob das Ergebnis als Business-Porträt, als kreatives Profilbild oder als unangenehm nah an einem Passfoto wirkt. Eine textliche Beschreibung kann einen unpassenden Stil nicht ausgleichen, also richten Sie Ihre Aufmerksamkeit auf die Auswahl statt auf Formulierungen. Für ein LinkedIn-Profil in einer kaufmännischen Rolle ist ein ruhiger, neutraler Hintergrund mit zurückhaltender Retusche die richtige Wahl. In einem Designumfeld darf das Licht etwas gerichteter und der Hintergrund etwas tiefer sein. Erzeugen Sie zwei Varianten und vergleichen Sie sie in der Größe, in der sie später tatsächlich erscheinen."
+      },
+      {
+        "heading": "Die Ähnlichkeit prüfen, bevor Sie sich entscheiden",
+        "body": "Sehen Sie sich das Ergebnis zuerst klein an, so wie Kolleginnen und Kollegen Sie in einem Kommentarverlauf oder in einer Videokonferenz sehen. Stellen Sie drei Fragen: Ist das eindeutig ich? Entspricht der Ausdruck meinem üblichen? Würde ein Kunde mich persönlich erkennen? Ein Porträt kann schmeichelhaft sein und trotzdem unbrauchbar, wenn eine dieser Fragen mit Nein beantwortet wird. Stimmt die Ähnlichkeit, aber das Licht passt nicht, wechseln Sie den Stil statt weitere Vorlagen hochzuladen, weil neue Vorlagen meist auch das Gesicht verändern. Behalten Sie neben der überarbeiteten Fassung eine zurückhaltende Variante, denn Sie werden sie für Lebenslauf, interne Verzeichnisse und formelle Kontexte brauchen."
+      },
+      {
+        "heading": "Wo KI-Headshots noch an Grenzen stoßen",
+        "body": "Hände, ungewöhnlicher Schmuck und sehr spezielle Uniformen bleiben schwierig, und die Ergebnisse glätten die Hautstruktur oft stärker, als es manchen Menschen lieb ist. Auch extreme Blickwinkel aus den Vorlagen setzen sich fort. Behandeln Sie den ersten Durchlauf als Entwurf: Wählen Sie die zwei oder drei stärksten Ergebnisse aus, vergleichen Sie sie in der Zielgröße nebeneinander und laden Sie erst dann die Auswahl herunter. Wenn nichts überzeugt, liegt das Problem meistens an der Beleuchtung der Vorlagen und nicht am Werkzeug."
+      }
+    ],
+    "enhancement": {
+      "category": "KI-Headshots",
+      "audience": "Interessenten, die einen KI-Headshot-Generator zum ersten Mal prüfen und einschätzen wollen, ob das Ergebnis öffentlich nutzbar ist",
+      "searchIntent": "Der Leser möchte den Ablauf so weit verstehen, dass er vorhersagen kann, ob seine eigenen Selfies ein brauchbares Porträt ergeben.",
+      "uniqueAngle": "Den Ablauf in der Reihenfolge erklären, in der die Arbeit tatsächlich stattfindet, und einen Ähnlichkeitstest in der Anzeigegröße liefern.",
+      "actionSteps": [
+        "Zwei bis drei aktuelle Fotos bei ähnlichem, gleichmäßigem Licht hochladen.",
+        "Einen Stil wählen, der zur Zielgruppe des Fotos passt, nicht den dramatischsten.",
+        "Das Ergebnis in Kommentar- und Videokonferenzgröße prüfen, nicht nur in Vollbild.",
+        "Nur Ergebnisse herunterladen, die auch klein noch erkennbar sind."
+      ],
+      "qualityChecks": [
+        { "label": "Ähnlichkeit", "detail": "Bekannte sollten Sie in Vorschaugröße sofort erkennen." },
+        { "label": "Stilpassung", "detail": "Hintergrund und Licht sollten zur Rolle oder Plattform passen, für die das Foto gedacht ist." },
+        { "label": "Retusche", "detail": "Die Haut sollte normale Struktur zeigen statt eines weichgezeichneten Finishs." }
+      ],
+      "avoid": [
+        "Viele unscharfe Fotos statt weniger klarer Vorlagen hochladen.",
+        "Das Ergebnis ausschließlich in Vollbildgröße beurteilen.",
+        "Die schmeichelhafteste Variante wählen, wenn sie nicht mehr wie Sie aussieht."
+      ],
+      "internalLinks": [
+        { "href": "/de/ai-headshot-linkedin", "label": "KI-Headshots für LinkedIn", "reason": "Zeigt den passenden Stilsatz für das berufliche Profil." },
+        { "href": "/de/sample", "label": "Beispielgalerie", "reason": "Ermöglicht den Stilvergleich vor der eigenen Generierung." },
+        { "href": "/de/upload", "label": "Headshots erstellen", "reason": "Hauptkonversionspfad für Interessenten, die starten wollen." }
+      ],
+      "relatedSlugs": ["selfie-fuer-ki-headshots-anleitung", "ki-headshots-vs-fotograf-kosten-zeit-qualitaet", "was-passiert-mit-meinen-fotos-datenschutz"]
+    },
+    "localizedSlugs": {
+      "en": "ai-headshot-generator-how-it-works",
+      "es": "generador-de-fotos-ia-como-funciona",
+      "de": "wie-funktioniert-ki-headshot-generator",
+      "fr": "generateur-de-portrait-ia-comment-ca-marche",
+      "ja": "ki-headshot-generator-shikumi",
+      "zh": "ai-headshot-generator-yuanli"
+    }
+  },
+  {
+    "locale": "de",
+    "translationGroupId": "tg-linkedin-photo-size-crop",
+    "slug": "linkedin-profilbild-groesse-und-zuschnitt",
+    "status": "draft",
+    "title": "LinkedIn-Profilbild: Größe und Zuschnitt | Magic-Headshot",
+    "description": "Welche Maße LinkedIn tatsächlich anzeigt, welcher runde Bereich Gesichter abschneidet und wie Sie den Zuschnitt vor dem Speichern prüfen.",
+    "keywords": ["LinkedIn Profilbild Größe", "LinkedIn Foto Zuschnitt", "LinkedIn Bildformat"],
+    "category": "LinkedIn-Profil",
+    "intro": "LinkedIn zeigt dieselbe Datei an mehreren Stellen und in unterschiedlichen Größen, und eine davon ist ein Kreis, der die Ecken abschneidet. Die richtige Größe und der richtige Zuschnitt entscheiden darüber, ob das Bild professionell wirkt oder ob das Kinn fehlt.",
+    "sections": [
+      {
+        "heading": "Die Maße, auf die es praktisch ankommt",
+        "body": "LinkedIn akzeptiert ein quadratisches Bild und empfiehlt mindestens 400 mal 400 Pixel. Laden Sie etwas Größeres hoch, in der Regel 800 bis 1000 Pixel an der langen Kante, damit das Bild auf hochauflösenden Displays und auf großen Monitoren scharf bleibt. Die Plattform rendert die Datei anschließend als kleinen Kreis neben Kommentaren, als mittleren Kreis in Suchergebnissen und als großes Quadrat auf der Profilseite. Bereiten Sie dafür keine separaten Dateien vor. Exportieren Sie ein hochauflösendes Quadrat und überlassen Sie den Rest der Plattform, denn ein Hochformatfoto zwingt LinkedIn dazu, die Gesichtsposition zu erraten, und das gelingt häufig nicht."
+      },
+      {
+        "heading": "Der sichere Bereich im Kreis",
+        "body": "Weil dieselbe Datei an einer Stelle rund und an einer anderen quadratisch beschnitten wird, sollten alle wichtigen Bildinhalte innerhalb des einbeschriebenen Kreises liegen. In der Praxis bedeutet das etwa zehn Prozent Rand an jeder Seite. Ein Gesicht, das den Bildrand berührt, verliert Kinn, Oberkopf oder einen Teil der Schulter an irgendeiner Stelle der Oberfläche. Wählen Sie den Ausschnitt lieber etwas weiter als zu eng. Wenn Ihr Ausgangsbild bereits randfüllend zugeschnitten ist, erweitern Sie die Leinwand, statt das Gesicht zu verkleinern und Auflösung zu verlieren."
+      },
+      {
+        "heading": "Den Zuschnitt vor dem Speichern prüfen",
+        "body": "Skalieren Sie das Bild auf etwa 48 Pixel Breite und sehen Sie es sich an. So ähnlich erscheinen Sie neben Ihren Kommentaren. Wenn die Gesichtszüge zu einer undefinierbaren Fläche werden, ist der Ausschnitt zu weit und sollte enger gesetzt werden. Prüfen Sie die Datei danach als Kreis und stellen Sie sicher, dass nichts Wichtiges außerhalb des Kreises liegt. Diese Kontrolle dauert etwa zwanzig Sekunden und deckt fast alle Probleme ab, die nach dem Speichern auffallen. Wiederholen Sie sie zusätzlich auf dem Smartphone, weil die mobile Ansicht manche Bereiche anders beschneidet als die Desktopansicht."
+      },
+      {
+        "heading": "Hintergrund und Farbwahl",
+        "body": "Ein einfarbiger Hintergrund in einer gedeckten Neutralfarbe oder einer weichen Markenfarbe lenkt den Blick auf das Gesicht. Sehr dunkle Hintergründe können im Dunkelmodus von LinkedIn verschwinden, prüfen Sie das Bild also in beiden Darstellungen. Achten Sie auf Kontrast zwischen Kleidung und Hintergrund, damit die Schultern nicht damit verschmelzen, und vermeiden Sie ein Hemd, das exakt die Wandfarbe hinter Ihnen hat. Wenn Ihr Bild mit transparentem Hintergrund erzeugt wurde, legen Sie es auf eine Volltonfarbe, statt eine transparente PNG-Datei hochzuladen, weil manche Zuschnitte die Transparenz schwarz oder weiß rendern."
+      }
+    ],
+    "enhancement": {
+      "category": "LinkedIn-Profil",
+      "audience": "Berufstätige, die ihr LinkedIn-Profil aktualisieren und das Foto an jeder Anzeigestelle korrekt haben wollen",
+      "searchIntent": "Der Leser möchte konkrete Zahlen und eine Zuschnittregel statt allgemeiner Stiltipps.",
+      "uniqueAngle": "Von der kleinsten Anzeigestelle rückwärts rechnen und den Zuschnitt davon ableiten.",
+      "actionSteps": [
+        "Ein quadratisches Bild mit 800 bis 1000 Pixel an der langen Kante exportieren.",
+        "Etwa zehn Prozent Rand an jeder Seite innerhalb des Kreises lassen.",
+        "Das Ergebnis bei rund 48 Pixel Breite prüfen.",
+        "Den Hintergrund in heller und dunkler Darstellung kontrollieren."
+      ],
+      "qualityChecks": [
+        { "label": "Sicherer Kreisbereich", "detail": "Kinn, Haare und Schultern dürfen im runden Zuschnitt nicht abgeschnitten werden." },
+        { "label": "Erkennbarkeit", "detail": "Das Gesicht sollte bei etwa 48 Pixel noch unterscheidbar sein." },
+        { "label": "Kontrast", "detail": "Haare und Kleidung sollten nicht mit dem Hintergrund verschmelzen." }
+      ],
+      "avoid": [
+        "Ein Hochformatfoto hochladen und den Zuschnitt der Plattform überlassen.",
+        "Das Gesicht bis an den Bildrand füllen.",
+        "Hintergründe, die im Dunkelmodus unsichtbar werden."
+      ],
+      "internalLinks": [
+        { "href": "/de/ai-headshot-linkedin", "label": "LinkedIn-Headshot-Stile", "reason": "Direkt relevanter Stilsatz für ein besseres Profilbild." },
+        { "href": "/de/photo-tools", "label": "Kostenlose Fotowerkzeuge", "reason": "Erlaubt Zuschnitt und Größenanpassung ohne die Website zu verlassen." },
+        { "href": "/de/upload", "label": "Neues Porträt erstellen", "reason": "Konversionspfad, wenn das Foto vollständig ersetzt werden soll." }
+      ],
+      "relatedSlugs": ["bewerbungsfoto-outfit-und-hintergrund-branche", "was-recruiter-im-bewerbungsfoto-suchen", "teamfotos-einheitlicher-stil"]
+    },
+    "localizedSlugs": {
+      "en": "linkedin-profile-photo-size-and-crop",
+      "es": "tamano-foto-perfil-linkedin",
+      "de": "linkedin-profilbild-groesse-und-zuschnitt",
+      "fr": "taille-photo-profil-linkedin",
+      "ja": "linkedin-profile-photo-size-crop",
+      "zh": "linkedin-touxiang-chicun"
+    }
+  },
+  {
+    "locale": "de",
+    "translationGroupId": "tg-resume-photo-yes-or-no",
+    "slug": "bewerbungsfoto-im-lebenslauf-ja-oder-nein",
+    "status": "draft",
+    "title": "Bewerbungsfoto im Lebenslauf: Ja oder nein? | Magic-Headshot",
+    "description": "Wo ein Bewerbungsfoto erwartet wird, wo es Rechts- und Bias-Risiken erzeugt, und wie Sie ein passendes Foto auswählen, wenn Sie es beilegen.",
+    "keywords": ["Bewerbungsfoto Lebenslauf", "Foto im Lebenslauf", "Bewerbungsfoto Regeln"],
+    "category": "Bewerbungsfoto",
+    "intro": "Ob ein Foto in den Lebenslauf gehört, ist keine Geschmacksfrage. Die Antwort hängt vom Land, von der Branche und teilweise von Antidiskriminierungsregeln ab, nach denen Personalabteilungen eine Bewerbung ohne Foto sogar bevorzugen.",
+    "sections": [
+      {
+        "heading": "Wo ein Foto erwartet wird",
+        "body": "In Teilen Kontinentaleuropas, in Lateinamerika und in weiten Teilen Asiens gehört ein Foto zu einer vollständigen Bewerbung, besonders bei Stellen mit Kundenkontakt oder Außenwirkung. In Deutschland ist das Bewerbungsfoto eine etablierte Konvention, und eine Bewerbung ohne Foto wirkt hier eher unvollständig als modern. In diesen Märkten ist es die sicherere Wahl, ein kleines, aktuelles und zurückhaltendes Foto beizulegen, das die Seite nicht dominiert. Wenn Sie sich über eine Personalberatung in einem dieser Länder bewerben, folgen Sie der lokalen Konvention auch dann, wenn die Stellenanzeige selbst auf Englisch formuliert ist."
+      },
+      {
+        "heading": "Wo ein Foto riskant oder unerwünscht ist",
+        "body": "In den Vereinigten Staaten, Kanada, dem Vereinigten Königreich und Irland verzichten viele Arbeitgeber bewusst auf Fotos, um unbewusste Verzerrungen zu reduzieren und mit Gleichbehandlungspraktiken konsistent zu bleiben. Bewerbermanagement-Systeme verarbeiten Lebensläufe mit eingebettetem Bild außerdem häufig schlecht, was die Texterkennung beeinträchtigt, auf der Ihre Bewerbung beruht. In diesen Märkten lassen Sie das Foto weg, sofern die Ausschreibung es nicht ausdrücklich verlangt, und stellen stattdessen sicher, dass Ihr LinkedIn-Profil ein starkes Bild enthält, das Personalverantwortliche neben der Bewerbung finden können."
+      },
+      {
+        "heading": "Wenn Sie ein Foto beilegen, so sollte es aussehen",
+        "body": "Halten Sie es klein, neutral und aktuell. Ein heller, einfarbiger Hintergrund, branchenübliche Kleidung und ein ruhiger, aufmerksamer Ausdruck funktionieren zuverlässig. Wählen Sie einen Ausschnitt etwa ab Brustmitte, damit das Gesicht auch im Ausdruck oder in der Seitenansicht groß genug bleibt. Vermeiden Sie starke Retusche, denn ein Abgleich zwischen Foto und Videointerview sollte dieselbe Person und dieselbe Gesichtsform zeigen. Ein Außenaufnahme mit unruhigem Hintergrund wirkt in einem gedruckten Dokument schnell beiläufig, unabhängig davon, wie gut sie als Bild ist."
+      },
+      {
+        "heading": "Konsistenz über alle Profile",
+        "body": "Wenn Sie im Lebenslauf ein Foto verwenden, nutzen Sie dasselbe Bild oder einen sehr ähnlichen Ausschnitt auch auf LinkedIn. Unterschiedliche Fotos über mehrere Plattformen wirken nachlässig und erschweren es, die Profile einer Person zuzuordnen. Die einfachste Regel lautet: ein Foto, mehrere Zuschnitte. Erzeugen Sie das Bild einmal und exportieren Sie daraus eine quadratische Fassung für LinkedIn, ein engeres Rechteck für den Lebenslauf und eine kleine Variante für interne Verzeichnisse, jeweils mit identischer Beleuchtung und Kleidung."
+      }
+    ],
+    "enhancement": {
+      "category": "Bewerbungsfoto",
+      "audience": "Bewerberinnen und Bewerber mit internationalen Bewerbungen, die unsicher sind, ob ein Foto hilft oder schadet",
+      "searchIntent": "Der Leser möchte eine Entscheidungsregel nach Land und Branche statt einer allgemeinen Ja-oder-Nein-Meinung.",
+      "uniqueAngle": "Die Frage als Konventions- und Compliance-Entscheidung je Markt rahmen und dazu eine einheitliche Regel für alle Profile geben.",
+      "actionSteps": [
+        "Vor der Entscheidung klären, in welchem Markt Sie sich bewerben.",
+        "In den USA, Kanada, dem Vereinigten Königreich und Irland ohne Foto bewerben, sofern es nicht verlangt wird.",
+        "Wenn Sie ein Foto beilegen, ab Brustmitte auf einfarbigem Hintergrund zuschneiden.",
+        "Dasselbe Foto auch für LinkedIn und weitere berufliche Profile verwenden."
+      ],
+      "qualityChecks": [
+        { "label": "Marktpassung", "detail": "Die Entscheidung sollte zur Konvention des Bewerbungslandes passen." },
+        { "label": "Aktualität", "detail": "Das Foto sollte Sie heute zeigen, nicht vor mehreren Jahren." },
+        { "label": "Profilabgleich", "detail": "Das Bewerbungsfoto sollte erkennbar dasselbe Bild sein wie das LinkedIn-Foto." }
+      ],
+      "avoid": [
+        "Ein Foto in Märkten beilegen, in denen Arbeitgeber bewusst darauf verzichten.",
+        "Ganzkörperaufnahmen oder stark gefilterte Bilder verwenden.",
+        "Auf jeder Plattform ein anderes Foto nutzen."
+      ],
+      "internalLinks": [
+        { "href": "/de/ai-headshot-resume", "label": "Headshots für den Lebenslauf", "reason": "Stilsatz für alle, die sich für ein Foto entschieden haben." },
+        { "href": "/de/questions", "label": "Häufige Fragen", "reason": "Beantwortet Format-, Liefer- und Nutzungsfragen vor dem Kauf." },
+        { "href": "/de/upload", "label": "Bewerbungsfoto erstellen", "reason": "Konversionspfad für die Umsetzung der Entscheidung." }
+      ],
+      "relatedSlugs": ["was-recruiter-im-bewerbungsfoto-suchen", "executive-headshot-stil-guide", "linkedin-profilbild-groesse-und-zuschnitt"]
+    },
+    "localizedSlugs": {
+      "en": "should-you-put-a-photo-on-your-resume",
+      "es": "foto-en-el-curriculum-si-o-no",
+      "de": "bewerbungsfoto-im-lebenslauf-ja-oder-nein",
+      "fr": "photo-sur-le-cv-ou-pas",
+      "ja": "rirekisho-shashin-iru-iranai",
+      "zh": "jianli-yao-bu-yao-fang-zhaopian"
+    }
+  },
+  {
+    "locale": "de",
+    "translationGroupId": "tg-team-headshot-consistency",
+    "slug": "teamfotos-einheitlicher-stil",
+    "status": "draft",
+    "title": "Teamfotos im einheitlichen Stil erstellen | Magic-Headshot",
+    "description": "Wie ein ganzes Team passende Porträts erhält, ohne einen Studiotermin zu buchen, und welche Prüfungen ein abweichendes Bild erkennen.",
+    "keywords": ["Teamfotos", "einheitliche Teamporträts", "Unternehmens Headshots"],
+    "category": "Corporate Headshots",
+    "intro": "Eine Teamseite wirkt geplant, wenn alle Fotos dieselbe Beleuchtung, denselben Hintergrund und denselben Ausschnitt teilen. Sie wirkt improvisiert, wenn eine Person im Gegenlicht steht und eine andere am Strand fotografiert wurde. Konsistenz ist ein Spezifikationsproblem und lässt sich vorab lösen.",
+    "sections": [
+      {
+        "heading": "Die Spezifikation festlegen, bevor jemand hochlädt",
+        "body": "Legen Sie vier Punkte vorab schriftlich fest: Hintergrundbehandlung, Ausschnitt ab Brust, Lichtrichtung und Grad der Retusche. Danach erzeugt jede Person gegen dieselbe Voreinstellung. Ein Wechsel der Voreinstellung mitten im Rollout erzeugt die Abweichungen, nicht die einzelnen Fotos. Verschicken Sie die Spezifikation zusammen mit einem Referenzbild, damit niemand eine Beschreibung interpretieren muss, und benennen Sie eine Person, die das Referenzbild freigibt, bevor die Serie startet. Bei verteilten Teams verhindert eine früh fixierte Spezifikation außerdem, dass die ersten Einsendungen bereits in einem Stil eintreffen, den Sie verworfen haben."
+      },
+      {
+        "heading": "Fotos in verteilten Teams einsammeln",
+        "body": "Bitten Sie jede Person um zwei bis drei aktuelle Fotos bei Tageslicht, mit dem Gesicht zum Fenster, Kamera auf Augenhöhe und ohne Hut oder Sonnenbrille. Das reicht für ein brauchbares Ergebnis und erspart es, alle Beteiligten in einen Studiotermin zu koordinieren. Setzen Sie eine Frist und erzeugen Sie das gesamte Team in einer Serie, damit der Stil identisch bleibt. Wenn jemand Vorbehalte hat, persönliche Fotos weiterzugeben, bieten Sie ein kurzes Gespräch dazu an, was mit den Bildern geschieht, denn Fragen zur Einwilligung sind der häufigste Grund, warum ein Rollout ins Stocken gerät."
+      },
+      {
+        "heading": "Die Prüfungen, auf die es ankommt",
+        "body": "Legen Sie die fertigen Bilder in der Größe nebeneinander, in der sie auf der Teamseite erscheinen, und prüfen Sie drei Dinge. Sitzt der Kopf in jedem Bild etwa auf gleicher Höhe? Sind Hintergrundwert und Farbtemperatur überall identisch? Kommt das Licht aus derselben Richtung? Kleine Abweichungen in allen drei Punkten lassen eine Seite falsch wirken, auch wenn jedes Einzelbild gut ist. Zoomen Sie so weit heraus, dass jedes Bild nur noch wenige Zentimeter breit ist, denn so überfliegen Besucher ein Teamraster."
+      },
+      {
+        "heading": "Wenn jemand das eigene Ergebnis nicht mag",
+        "body": "Geben Sie jeder Person eine Überarbeitungsrunde mit derselben Voreinstellung, statt einzelne Personen den Stil wechseln zu lassen. Kleine Anpassungen an Ausdruck und Ausschnitt lösen den Einwand meistens. Wenn jemand weiterhin auf einer anderen Anmutung besteht, nehmen Sie dieses Foto aus dem Hauptbereich und verwenden Sie es auf der persönlichen Profilseite, damit das gemeinsame Raster kohärent bleibt und sich niemand übergangen fühlt."
+      }
+    ],
+    "enhancement": {
+      "category": "Corporate Headshots",
+      "audience": "Operations-, Marketing- und HR-Verantwortliche für Karriereseite oder Teamseite",
+      "searchIntent": "Der Leser braucht einen wiederholbaren Ablauf für passende Porträts über viele Personen, ohne Studiotermin.",
+      "uniqueAngle": "Konsistenz als schriftliche Spezifikation behandeln, gegen die alle erzeugen, plus die Prüfungen im direkten Vergleich.",
+      "actionSteps": [
+        "Hintergrund, Ausschnitt, Licht und Retuschegrad schriftlich fixieren.",
+        "Zwei bis drei Tageslichtfotos pro Person mit Kamera auf Augenhöhe einsammeln.",
+        "Das gesamte Team in einer Serie mit derselben Voreinstellung erzeugen.",
+        "Alle Bilder vor der Veröffentlichung im direkten Vergleich prüfen."
+      ],
+      "qualityChecks": [
+        { "label": "Kopfposition", "detail": "Die Augen sollten über alle Bilder hinweg etwa auf gleicher Höhe liegen." },
+        { "label": "Hintergrundabgleich", "detail": "Hintergrundwert und Farbtemperatur sollten in der Serie identisch sein." },
+        { "label": "Lichtrichtung", "detail": "Jedes Foto sollte von derselben Seite beleuchtet sein." }
+      ],
+      "avoid": [
+        "Einzelne Personen ihren eigenen Stil wählen lassen.",
+        "Bilder aus der Zeit vor und nach einem Voreinstellungswechsel mischen.",
+        "Eine Teamseite ohne direkten Bildvergleich veröffentlichen."
+      ],
+      "internalLinks": [
+        { "href": "/de/ai-headshot-corporate", "label": "Corporate-Headshot-Stile", "reason": "Passender Stilsatz für Teams mit einheitlicher Anmutung." },
+        { "href": "/de/sample", "label": "Beispielgalerie", "reason": "Hilft bei der Wahl des gemeinsamen Stils vor dem Rollout." },
+        { "href": "/de/upload", "label": "Team-Serie starten", "reason": "Konversionspfad, sobald die Spezifikation steht." }
+      ],
+      "relatedSlugs": ["bewerbungsfoto-outfit-und-hintergrund-branche", "executive-headshot-stil-guide", "ki-headshots-vs-fotograf-kosten-zeit-qualitaet"]
+    },
+    "localizedSlugs": {
+      "en": "team-headshots-consistent-style-guide",
+      "es": "fotos-de-equipo-estilo-consistente",
+      "de": "teamfotos-einheitlicher-stil",
+      "fr": "photos-d-equipe-style-coherent",
+      "ja": "team-headshot-toitsusei-guide",
+      "zh": "tuandui-touxiang-fengge-tongyi"
+    }
+  },
+  {
+    "locale": "de",
+    "translationGroupId": "tg-selfie-for-ai-headshots",
+    "slug": "selfie-fuer-ki-headshots-anleitung",
+    "status": "draft",
+    "title": "Selfie für KI-Headshots: Die Anleitung | Magic-Headshot",
+    "description": "Die drei Einstellungen, die über brauchbare Vorlagen entscheiden, und die häufigen Fehler, die einen kompletten Durchlauf unbrauchbar machen.",
+    "keywords": ["Selfie für KI Headshots", "Vorlagen für KI Porträt", "Selfie Anleitung Porträt"],
+    "category": "KI-Headshots",
+    "intro": "Die Qualität eines KI-Headshots entsteht überwiegend vor dem Öffnen des Werkzeugs. Drei Dinge in den Vorlagen bestimmen das Ergebnis, und alle drei lassen sich mit einem Smartphone in etwa fünf Minuten korrigieren.",
+    "sections": [
+      {
+        "heading": "Licht: zum Fenster schauen, nie gegen eine Lampe",
+        "body": "Stellen Sie sich tagsüber mit dem Gesicht zu einem Fenster. Weiches, gleichmäßiges Licht auf dem Gesicht gibt dem Modell klare Informationen über Ihre Züge und erzeugt Ergebnisse, die auch in kleinen Größen überzeugen. Vermeiden Sie eine starke Lichtquelle hinter dem Kopf, die das Gesicht zur Silhouette macht, und vermeiden Sie Deckenlicht, das harte Schatten unter Augen und Nase legt. Wenn kein Tageslicht verfügbar ist, nutzen Sie zwei Lichtquellen vor sich statt einer einzelnen Lampe über sich, und prüfen Sie das Bild auf dem Display, bevor Sie es hochladen. Ein kurzer Blick genügt meistens, um die beiden Fehler zu erkennen, die eine ganze Serie ruinieren."
+      },
+      {
+        "heading": "Winkel: Kamera auf Augenhöhe, Gesicht frontal",
+        "body": "Halten Sie das Telefon auf Augenhöhe und nicht unterhalb des Kinns, weil eine Aufnahme von unten den Kiefer verzerrt und das Gesicht verlängert. Schauen Sie gerade in die Linse, halten Sie den Kopf gerade und die Schultern parallel oder nur leicht gedreht. Das Gesicht selbst sollte zur Kamera zeigen, damit das Modell beide Seiten gleichmäßig lernt. Wenn Sie in einigen Fotos den Kopf neigen und in anderen nicht, lernt das Modell eine inkonsistente Gesichtsform, und das ist einer der häufigsten Gründe für Ergebnisse, die ohne erkennbare Ursache falsch wirken."
+      },
+      {
+        "heading": "Abstand: Armlänge ist zu nah",
+        "body": "Eine Aufnahme in Armlänge mit dem Weitwinkelobjektiv eines Telefons streckt die Nase und verschmälert die Ohren, weil Sie sich im Grunde aus wenigen Zentimetern Entfernung fotografieren. Stellen Sie das Telefon stattdessen auf ein Regal, stützen Sie es auf einen Bücherstapel oder bitten Sie eine andere Person, aus etwa eineinhalb bis zwei Metern Entfernung zu fotografieren, und schneiden Sie anschließend zu. Dieser Abstand gibt Gesichtsproportionen so wieder, wie andere Menschen Sie tatsächlich sehen, und entfernt die leichte Selfie-Verzerrung, die KI-Ergebnisse fremd wirken lässt."
+      },
+      {
+        "heading": "Was Sie weglassen sollten",
+        "body": "Keine Hüte, keine Sonnenbrillen, keine starken Beauty-Filter und keine Gruppenfotos, aus denen ein Gesicht herausgeschnitten werden muss. Ein Filter, der die Haut glättet, entfernt gleichzeitig die Gesichtsstruktur, die das Modell benötigt, weshalb das Ergebnis generisch wirkt. Halten Sie den Ausdruck über alle Vorlagen ruhig und ähnlich, denn ein breites Lächeln neben einem ernsten Blick mittelt sich zu einem leeren Ausdruck. Wenn Sie normalerweise eine Brille tragen, fügen Sie mindestens ein Foto ohne starke Reflexionen in den Gläsern hinzu."
+      }
+    ],
+    "enhancement": {
+      "category": "KI-Headshots",
+      "audience": "Personen, die unmittelbar vor dem Upload in einen KI-Headshot-Generator stehen und den ersten Durchlauf erfolgreich machen wollen",
+      "searchIntent": "Der Leser sucht praktische Aufnahmehinweise, die er in fünf Minuten mit dem Telefon umsetzen kann.",
+      "uniqueAngle": "Das Problem auf Licht, Winkel und Abstand reduzieren und erklären, was jeder Faktor bei Fehlern zerstört.",
+      "actionSteps": [
+        "Die Fotos tagsüber mit dem Gesicht zum Fenster aufnehmen.",
+        "Die Kamera auf Augenhöhe halten, das Gesicht frontal zur Linse.",
+        "Die Kamera eineinhalb bis zwei Meter zurückstellen und danach zuschneiden.",
+        "Zwei bis drei Fotos mit gleichem Licht und ähnlichem Ausdruck hochladen."
+      ],
+      "qualityChecks": [
+        { "label": "Gleichmäßiges Licht", "detail": "Beide Gesichtshälften sollten ähnlich beleuchtet sein, ohne harten Schatten unter den Augen." },
+        { "label": "Proportionen", "detail": "Nase und Ohren sollten durch eine nahe Weitwinkelaufnahme nicht gestreckt wirken." },
+        { "label": "Freies Gesicht", "detail": "Kein Hut, keine Sonnenbrille, kein Haar über den Augen." }
+      ],
+      "avoid": [
+        "Gegenlicht, das das Gesicht zur Silhouette macht.",
+        "Aufnahmen von unterhalb des Kinns.",
+        "Beauty-Filter, die die Gesichtsstruktur wegzeichnen."
+      ],
+      "internalLinks": [
+        { "href": "/de/upload", "label": "Fotos hochladen", "reason": "Direkter nächster Schritt nach den Aufnahmehinweisen." },
+        { "href": "/de/ai-headshot-linkedin", "label": "LinkedIn-Headshot-Stile", "reason": "Zeigt, worauf die erzeugten Bilder abgestimmt sind." },
+        { "href": "/de/questions", "label": "Fragen vor dem Start", "reason": "Erklärt Credits und den Umgang mit hochgeladenen Fotos." }
+      ],
+      "relatedSlugs": ["wie-funktioniert-ki-headshot-generator", "bewerbungsfoto-outfit-und-hintergrund-branche", "was-passiert-mit-meinen-fotos-datenschutz"]
+    },
+    "localizedSlugs": {
+      "en": "how-to-take-a-selfie-for-ai-headshots",
+      "es": "selfie-para-fotos-ia-como-hacerla",
+      "de": "selfie-fuer-ki-headshots-anleitung",
+      "fr": "selfie-pour-portrait-ia-guide",
+      "ja": "ai-headshot-you-selfie-satsuei",
+      "zh": "ai-touxiang-zi-pai-jiqiao"
+    }
+  },
+  {
+    "locale": "de",
+    "translationGroupId": "tg-outfit-background-by-industry",
+    "slug": "bewerbungsfoto-outfit-und-hintergrund-branche",
+    "status": "draft",
+    "title": "Bewerbungsfoto: Outfit und Hintergrund | Magic-Headshot",
+    "description": "Was Sie in Finanzen, IT, Kreativbranche, Gesundheitswesen und öffentlichem Dienst tragen und welcher Hintergrund passt, plus eine Grundregel.",
+    "keywords": ["Bewerbungsfoto Outfit", "Hintergrund Bewerbungsfoto", "Bewerbungsfoto Branche"],
+    "category": "Bewerbungsfoto",
+    "intro": "Das richtige Bewerbungsfoto für eine Softwareentwicklerin unterscheidet sich von dem für einen Wirtschaftsanwalt. Beide können hervorragende Bilder sein, aber nur eines signalisiert in dem jeweiligen Umfeld Zugehörigkeit.",
+    "sections": [
+      {
+        "heading": "Finanzen, Recht und Beratung",
+        "body": "Die Erwartungen sind hier formell und konservativ. Ein dunkler Anzug, ein helles Hemd, eine schlichte Krawatte, wo sie üblich ist, und ein Hintergrund in Grau, Marineblau oder einer sehr gedeckten Neutralfarbe wirken korrekt. Das Licht sollte gleichmäßig und ruhig sein statt dramatisch, und nichts im Bild sollte den Blick vom Gesicht abziehen, auch kein auffälliger Schmuck, keine starken Muster und keine leuchtenden Accessoires. Wenn Sie bei einem Detail unsicher sind, lassen Sie es weg. In diesen Branchen wirkt ein unauffälliges, sauberes Foto besser als ein unverwechselbares."
+      },
+      {
+        "heading": "IT und Produkt",
+        "body": "Die Formalität sinkt um eine Stufe. Ein einfacher Strickpullover, ein Hemd ohne Krawatte oder eine unstrukturierte Jacke funktionieren, und der Hintergrund darf etwas dunkler oder moderner sein als im Finanzbereich. Vermeiden Sie alles, was wie ein gestelltes Büro mit unscharfem Besprechungsraum aussieht, denn das wirkt wie ein Stockfoto und nicht wie eine echte Person. Das Bild sollte jemanden zeigen, der Arbeit liefert, nicht jemanden, der für eine Kampagne posiert. Halten Sie deshalb den Ausdruck neutral und die Gestaltung so schlicht, dass sie nicht selbst zum Motiv wird."
+      },
+      {
+        "heading": "Kreativbranche und Marketing",
+        "body": "In dieser Branche kann ein farbiger Hintergrund oder ein stärker gerichtetes Licht tatsächlich helfen, weil das Foto selbst Teil der Arbeitsprobe ist. Ein selbstbewusstes Porträt zeigt visuelles Urteilsvermögen. Halten Sie zusätzlich eine zurückhaltende Variante bereit, für Kundentermine, formelle Angebote und Einkaufsprozesse, in denen ein auffälliges Bild vom Inhalt ablenkt. Zwei Varianten, eine ausdrucksstarke und eine ruhige, decken nahezu jede Situation ab."
+      },
+      {
+        "heading": "Gesundheitswesen, Bildung und öffentlicher Dienst",
+        "body": "Hier zählen Zugänglichkeit und Vertrauen. Weiches Licht, ein warmer, aber gedeckter Hintergrund und Kleidung, die kompetent wirkt, ohne einzuschüchtern, funktionieren am besten. Vermeiden Sie Klinisches oder Strenges, also rein weiße Hintergründe und sehr kontrastreiche Beleuchtung. Ein leicht entspannter Ausdruck überzeugt in diesen Umfeldern meist mehr als ein formeller, weil sich der Betrachter ein Gespräch mit Ihnen vorstellt und nicht Ihre Autorität bewertet. Dieselbe Logik gilt für interne Rollen, bei denen Ihr Foto neben einer Telefonnummer auf einer Service-Seite erscheint."
+      },
+      {
+        "heading": "Die Entscheidungsregel",
+        "body": "Passen Sie die Formalität des Fotos an die Formalität des Raums an, in dem Sie stehen werden. Wenn Sie das Outfit nicht zu einem Kundentermin in dieser Branche tragen würden, tragen Sie es auch nicht auf dem Foto. Und wenn das Bild neben Ihren Kolleginnen und Kollegen auf derselben Seite fehl am Platz wirkt, passen Sie es an, bis es passt."
+      }
+    ],
+    "enhancement": {
+      "category": "Bewerbungsfoto",
+      "audience": "Berufstätige, die einen Portraitstil wählen und unsicher sind, wie formell ihre Branche auftritt",
+      "searchIntent": "Der Leser möchte konkrete Empfehlungen zu Kleidung und Hintergrund je Branche statt allgemeiner Stilhinweise.",
+      "uniqueAngle": "Eine branchenübergreifende Regel geben und zeigen, wie weit sich die Formalität je Branche verschiebt.",
+      "actionSteps": [
+        "Die Formalität eines typischen Kundentermins in Ihrer Branche bestimmen.",
+        "Kleidung eine Stufe formeller wählen als die tägliche Arbeitskleidung.",
+        "Einen Hintergrund wählen, dessen Wert und Temperatur zu dieser Formalität passen.",
+        "Für mehrere Branchen eine zurückhaltende Alternative bereithalten."
+      ],
+      "qualityChecks": [
+        { "label": "Branchenpassung", "detail": "Ein Recruiter Ihrer Branche sollte das Foto als normal und nicht als unpassend lesen." },
+        { "label": "Gesicht im Fokus", "detail": "Kein Muster und kein Accessoire sollte mit dem Gesicht konkurrieren." },
+        { "label": "Mehrfachnutzung", "detail": "Das Foto sollte auf LinkedIn, im Lebenslauf und auf der Unternehmensseite funktionieren." }
+      ],
+      "avoid": [
+        "Etwas tragen, das Sie nie zu einem Kundentermin anziehen würden.",
+        "Einen auffälligen Hintergrund wählen, wenn Sie konservative Kunden beraten.",
+        "Dieselbe Fassung für völlig unterschiedliche Branchen verwenden."
+      ],
+      "internalLinks": [
+        { "href": "/de/sample", "label": "Stile ansehen", "reason": "Ermöglicht den visuellen Vergleich der Formalitätsstufen." },
+        { "href": "/de/ai-headshot-corporate", "label": "Corporate Headshots", "reason": "Formeller Stilsatz für konservative Branchen." },
+        { "href": "/de/upload", "label": "Headshots erstellen", "reason": "Konversionspfad nach der Stilentscheidung." }
+      ],
+      "relatedSlugs": ["was-recruiter-im-bewerbungsfoto-suchen", "executive-headshot-stil-guide", "teamfotos-einheitlicher-stil"]
+    },
+    "localizedSlugs": {
+      "en": "headshot-outfit-and-background-by-industry",
+      "es": "vestimenta-y-fondo-foto-profesional-sector",
+      "de": "bewerbungsfoto-outfit-und-hintergrund-branche",
+      "fr": "tenue-et-fond-photo-pro-secteur",
+      "ja": "gyoushu-betsu-headshot-fukusou-haikei",
+      "zh": "hangye-touxiang-zhuozhuang-beijing"
+    }
+  },
+  {
+    "locale": "de",
+    "translationGroupId": "tg-ai-vs-photographer",
+    "slug": "ki-headshots-vs-fotograf-kosten-zeit-qualitaet",
+    "status": "draft",
+    "title": "KI-Headshots oder Fotograf: Der Vergleich | Magic-Headshot",
+    "description": "Ein ehrlicher Vergleich von KI-Headshots und einem Studiotermin bei Kosten, Dauer, Konsistenz und den Fällen, in denen der Fotograf gewinnt.",
+    "keywords": ["KI Headshots vs Fotograf", "Kosten Bewerbungsfoto", "Studiotermin Kosten"],
+    "category": "KI-Headshots",
+    "intro": "Die hilfreiche Frage lautet nicht, welche Option grundsätzlich besser ist, sondern welche zu der Einschränkung passt, die bei Ihnen tatsächlich gilt: Budget, Termin, Anzahl der Personen oder das Erfordernis eines überprüfbaren Bildes.",
+    "sections": [
+      {
+        "heading": "Kosten und was Sie tatsächlich erhalten",
+        "body": "Ein Studiotermin umfasst meist eine Sitzungsgebühr, einen Mindestabnahmeumfang retuschierter Bilder und Anfahrtswege auf beiden Seiten. KI-Werkzeuge arbeiten mit Credits, das heißt, die Kosten skalieren mit der Anzahl erzeugter Stile und nicht mit der Anzahl der Personen oder der Zeit im Studio. Für eine einzelne Person, die zwei oder drei Bilder benötigt, ist der Unterschied deutlich. Der Vergleich verschiebt sich, wenn Sie viele Überarbeitungsrunden brauchen, weil jede Runde Credits verbraucht, und er verschiebt sich erneut deutlich, wenn Sie dasselbe Ergebnis für zwanzig oder fünfzig Personen benötigen."
+      },
+      {
+        "heading": "Dauer bis zum Ergebnis",
+        "body": "Ein Studiotermin erfordert Buchung, Anfahrt, das Shooting selbst und häufig eine Woche oder mehr für die Retusche, bevor Sie die Dateien erhalten. Ein KI-Durchlauf dauert vom Upload bis zum Download wenige Minuten. Wenn das Foto für eine Stellenanzeige gebraucht wird, die diese Woche schließt, oder für eine Konferenzseite, die am Freitag online geht, ist die schnellere Option die einzige, die das Problem überhaupt löst, unabhängig von möglichen Qualitätsunterschieden."
+      },
+      {
+        "heading": "Konsistenz über viele Personen",
+        "body": "Hier sind KI-Werkzeuge am stärksten. Alle erzeugen gegen dieselbe Voreinstellung, sodass eine Teamseite mit fünfzig Personen eine gemeinsame Bildsprache teilen kann, ohne fünfzig einzelne Shootings, fünfzig Terminkoordinationen und ein entsprechendes Budget. Mit einem Fotografen ist dasselbe Ergebnis erreichbar, erfordert aber, alle Beteiligten in wenige Termine zu bündeln und jeden davon zu bezahlen. Auch über die Zeit bleibt Konsistenz leichter, weil eine später eingestellte Person an den bestehenden Stil angeglichen werden kann."
+      },
+      {
+        "heading": "Wo ein Fotograf weiterhin gewinnt",
+        "body": "Wenn das Bild rechtlich überprüfbar sein muss, wenn Sie ungewöhnliche Lichtsetzungen oder ein Umgebungsporträt an einem bestimmten Ort benötigen, oder wenn Ihre Branche ein klar beauftragtes Porträt erwartet, bleibt ein Fotograf die richtige Wahl. KI-Ergebnisse schwanken außerdem stärker zwischen Versuchen, sodass eine Person, die sich schwer fotografieren lässt, möglicherweise einen echten Termin braucht, um überhaupt ein brauchbares Bild zu erhalten. Betrachten Sie das als Grenze, nicht als Vorliebe."
+      },
+      {
+        "heading": "Eine Mischung, die gut funktioniert",
+        "body": "Viele nutzen KI für eine schnelle, konsistente Serie für LinkedIn, Lebenslauf und interne Verzeichnisse und buchen einen Fotografen für das Hauptbild auf der Website oder im Pressematerial. Diese Aufteilung nutzt die Stärke beider Wege und kostet in der Regel weniger, als alles extern zu beauftragen."
+      }
+    ],
+    "enhancement": {
+      "category": "KI-Headshots",
+      "audience": "Entscheider, die einen Studiotermin gegen ein KI-Werkzeug abwägen, einschließlich Verantwortlicher für ein ganzes Team",
+      "searchIntent": "Der Leser möchte einen fairen Vergleich, einschließlich der Situationen, in denen die KI-Option die falsche Wahl ist.",
+      "uniqueAngle": "Den Vergleich um die tatsächlich bindende Einschränkung des Käufers organisieren statt nur um Bildqualität.",
+      "actionSteps": [
+        "Festhalten, ob Budget, Termin oder Anzahl die bindende Einschränkung ist.",
+        "Gesamtkosten inklusive Anfahrt und Mindestabnahme vergleichen, nicht nur die Sitzungsgebühr.",
+        "KI wählen, wenn Geschwindigkeit oder Konsistenz über viele Personen gefordert ist.",
+        "Einen Fotografen wählen, wenn das Bild überprüfbar oder ortsgebunden sein muss."
+      ],
+      "qualityChecks": [
+        { "label": "Passung zur Einschränkung", "detail": "Die gewählte Option sollte das Problem lösen, das für Sie tatsächlich zählt." },
+        { "label": "Gesamtkosten", "detail": "Alle Kosten vergleichen, einschließlich Anfahrt und Mindestabnahme." },
+        { "label": "Nutzungsrechte", "detail": "Prüfen, ob die gewählte Option die benötigte kommerzielle Nutzung erlaubt." }
+      ],
+      "avoid": [
+        "Die Sitzungsgebühr mit einem Creditpreis vergleichen, ohne Zusatzposten einzurechnen.",
+        "Annehmen, KI sei immer günstiger, sobald viele Überarbeitungsrunden nötig sind.",
+        "KI für Bilder wählen, die von einer Behörde geprüft werden müssen."
+      ],
+      "internalLinks": [
+        { "href": "/de/pricing", "label": "Credits und Preise", "reason": "Ermöglicht die eigene Kostenrechnung gegenüber einem Studiotermin." },
+        { "href": "/de/sample", "label": "Beispielergebnisse", "reason": "Setzt realistische Erwartungen an die Ergebnisqualität." },
+        { "href": "/de/ai-headshot-corporate", "label": "Corporate- und Team-Headshots", "reason": "Relevant für Verantwortliche, die für viele Personen einkaufen." }
+      ],
+      "relatedSlugs": ["teamfotos-einheitlicher-stil", "wie-funktioniert-ki-headshot-generator", "executive-headshot-stil-guide"]
+    },
+    "localizedSlugs": {
+      "en": "ai-headshots-vs-hiring-a-photographer",
+      "es": "fotos-ia-vs-fotografo-coste-tiempo",
+      "de": "ki-headshots-vs-fotograf-kosten-zeit-qualitaet",
+      "fr": "portrait-ia-vs-photographe-cout-delai",
+      "ja": "ai-headshot-vs-camera-man-cost",
+      "zh": "ai-touxiang-vs-sheying-shi"
+    }
+  },
+  {
+    "locale": "de",
+    "translationGroupId": "tg-what-recruiters-look-for",
+    "slug": "was-recruiter-im-bewerbungsfoto-suchen",
+    "status": "draft",
+    "title": "Was Recruiter im Bewerbungsfoto suchen | Magic-Headshot",
+    "description": "Wiedererkennbarkeit, passende Formalität und die kleinen Signale, die zögern lassen, plus ein Test für Ihr eigenes Foto in zwanzig Sekunden.",
+    "keywords": ["Bewerbungsfoto Tipps", "Foto für Bewerbung", "Recruiter Bewerbungsfoto"],
+    "category": "Bewerbungsfoto",
+    "intro": "Ein Recruiter betrachtet Ihr Foto wenige Sekunden lang, meist während er prüft, ob Ihr Profil zur Stelle passt. Dabei beurteilt er das Bild nicht künstlerisch, sondern sucht Gründe, Ihnen zu vertrauen, und alles, was ihn zögern lässt.",
+    "sections": [
+      {
+        "heading": "Wiedererkennbarkeit steht an erster Stelle",
+        "body": "Das Foto hat eine Hauptaufgabe: zu der Person zu passen, die zum Interview erscheint. Starke Retusche, Filter und Bilder aus früheren Jahren brechen diesen Zusammenhang. Wer jemanden trifft, der sichtbar anders aussieht als das Bild, bemerkt das, und der Effekt ist nicht neutral. Dasselbe gilt im Videointerview, in dem ein veraltetes Foto unvorbereitet wirkt, während ein passendes die Sache stützt. Wählen Sie ein Bild, das Sie an einem normalen Arbeitstag zeigt, nicht am besten Tag eines Urlaubs."
+      },
+      {
+        "heading": "Die Formalität muss zur Rolle passen",
+        "body": "Das Foto sollte zu dem Umfeld passen, in dem die Stelle angesiedelt ist. Ein Anzug wirkt in einem Designstudio unpassend, eine Freizeitaufnahme in einer Bank ebenso. Am schnellsten kalibrieren Sie, indem Sie die Profilbilder mehrerer Personen ansehen, die die angestrebte Tätigkeit bereits ausüben, und sich dann an der Mitte dieser Bandbreite orientieren statt am formellsten Beispiel. Die Branche korrekt zu treffen ist wertvoller, als das Foto für sich genommen maximal professionell zu machen."
+      },
+      {
+        "heading": "Die Signale, die zögern lassen",
+        "body": "Ausgeschnittene Gruppenfotos mit sichtbarer Schulter einer anderen Person, Hintergründe aus dem Nachtleben, Sonnenbrillen und Screenshots aus der Webcam wecken in dieser Reihenfolge kleine Zweifel. Dasselbe gilt für ein Foto, das offensichtlich zu einer anderen Art von Plattform gehört. Nichts davon ist für sich genommen fatal, aber zusammen ergeben sie den Eindruck, dass sich jemand keine Gedanken über die Leserschaft gemacht hat. Das Gegenteil gilt ebenso: ein schlichtes, aktuelles und korrekt zugeschnittenes Foto signalisiert Sorgfalt, ohne sich in den Vordergrund zu drängen."
+      },
+      {
+        "heading": "Testen Sie Ihr Foto so, wie ein Recruiter es sieht",
+        "body": "Öffnen Sie Ihren Lebenslauf oder Ihr Profil auf dem Telefon und sehen Sie das Foto in der Größe an, in der es neben Ihrem Namen erscheint. Wenn Sie nicht klar erkennen können, dass Sie es sind, oder wenn die Formalität neben Ihren Positionen falsch wirkt, ändern Sie es, bevor Sie sich erneut bewerben. Betrachten Sie es anschließend neben der Überschrift Ihres LinkedIn-Profils, weil beide von Recruitern meist in derselben Minute geprüft werden. Dieser Test dauert etwa zwanzig Sekunden und deckt die meisten Probleme ab."
+      }
+    ],
+    "enhancement": {
+      "category": "Bewerbungsfoto",
+      "audience": "Aktive Bewerberinnen und Bewerber, die bereits ein Foto haben und wissen wollen, ob es hilft oder schadet",
+      "searchIntent": "Der Leser möchte wissen, was genau einen Recruiter zögern lässt, um es vor der Bewerbung zu korrigieren.",
+      "uniqueAngle": "Das Foto aus der Perspektive eines zeitlich unter Druck stehenden Recruiters beschreiben und einen Test in zwanzig Sekunden liefern.",
+      "actionSteps": [
+        "Das Foto in der Größe ansehen, in der es auf dem Telefon neben dem Namen erscheint.",
+        "Die Formalität mit Fotos von Personen in der Zielrolle vergleichen.",
+        "Jeden Ausschnitt ersetzen, der Teile anderer Personen enthält.",
+        "Sicherstellen, dass das Foto im Videointerview sofort zuordenbar ist."
+      ],
+      "qualityChecks": [
+        { "label": "Wiedererkennbarkeit", "detail": "Ein Recruiter sollte das Foto im Gespräch sofort zuordnen können." },
+        { "label": "Formalität", "detail": "Der Stil sollte sich in der Zielbranche selbstverständlich einfügen." },
+        { "label": "Sauberer Ausschnitt", "detail": "Keine anderen Personen, keine Screenshots, keine Nachtleben-Hintergründe." }
+      ],
+      "avoid": [
+        "Ein Gruppenfoto zuschneiden und eine Schulter im Bild lassen.",
+        "Ein Foto aus früheren Jahren verwenden.",
+        "Einen Stil wählen, der allen anderen in der Branche widerspricht."
+      ],
+      "internalLinks": [
+        { "href": "/de/ai-headshot-resume", "label": "Headshots für den Lebenslauf", "reason": "Stilsatz für Bewerbungsfotos." },
+        { "href": "/de/ai-headshot-linkedin", "label": "LinkedIn-Headshots", "reason": "Deckt das Profilbild ab, das Recruiter parallel prüfen." },
+        { "href": "/de/upload", "label": "Headshots erstellen", "reason": "Konversionspfad beim Austausch des Fotos." }
+      ],
+      "relatedSlugs": ["bewerbungsfoto-im-lebenslauf-ja-oder-nein", "bewerbungsfoto-outfit-und-hintergrund-branche", "linkedin-profilbild-groesse-und-zuschnitt"]
+    },
+    "localizedSlugs": {
+      "en": "what-recruiters-look-for-in-a-headshot",
+      "es": "que-busca-un-reclutador-en-tu-foto",
+      "de": "was-recruiter-im-bewerbungsfoto-suchen",
+      "fr": "ce-que-cherche-un-recruteur-photo",
+      "ja": "mensetsu-kan-tantousha-ga-miru-shashin",
+      "zh": "zhaopin-fang-kan-touxiang-shenme"
+    }
+  },
+  {
+    "locale": "de",
+    "translationGroupId": "tg-executive-headshot-style",
+    "slug": "executive-headshot-stil-guide",
+    "status": "draft",
+    "title": "Executive-Headshot: Stil für Führungskräfte | Magic-Headshot",
+    "description": "Wie Sie Seniorität ohne Steifheit ausstrahlen, Kleidung und Hintergrund wählen und ein Führungsteam visuell einheitlich halten.",
+    "keywords": ["Executive Headshot", "Porträt Führungskraft", "Profilbild Geschäftsführung"],
+    "category": "Bewerbungsfoto",
+    "intro": "Eine Führungsrolle verändert die Anforderungen an ein Porträt. Es muss nicht mehr nur professionell wirken, sondern ruhig und glaubwürdig, ohne ehrgeizig zu wirken, und das ist ein engeres Ziel als viele erwarten.",
+    "sections": [
+      {
+        "heading": "Seniorität ohne Steifheit ausstrahlen",
+        "body": "Steifheit entsteht meist aus der Kombination von formeller Kleidung, formeller Pose und formellem Licht gleichzeitig. Lassen Sie einen der drei Faktoren entspannter, und das Bild wirkt souverän statt starr. Eine dunkle Jacke mit lockerer Schulterlinie in natürlichem Licht wirkt souverän. Dieselbe Jacke mit eckigen Schultern, angespanntem Lächeln und hartem gerichtetem Licht wirkt wie ein Stockfoto. Die Pose zu lockern ist meistens die sicherste einzelne Änderung, weil sie Steifheit entfernt, ohne die Formalität zu senken."
+      },
+      {
+        "heading": "Kleidung für Führungsrollen",
+        "body": "Wählen Sie einen einzelnen dunklen Farbton ohne sichtbare Logos und einen Stoff, der unter Licht nicht knittert. Vermeiden Sie konkurrierende Muster bei Hemd und Jacke und halten Sie Accessoires minimal. Wo eine Krawatte üblich ist, wählen Sie eine schlichte, etwas dunklere als das Hemd. Wo sie nicht üblich ist, ist ein offener Kragen unter einer strukturierten Jacke die sicherere Wahl. Wenn Sie für eine Aufsichtsratsseite oder Investorenmaterial fotografiert werden, wählen Sie die konservativere Variante, denn solche Bilder bleiben über Jahre im Umlauf."
+      },
+      {
+        "heading": "Hintergrund und Licht",
+        "body": "Grau, tiefes Marineblau und gedeckte architektonische Töne wirken souverän, kräftige satte Farben und unruhige Innenräume dagegen nicht. Beleuchten Sie das Gesicht leicht von oben und von einer Seite, damit eine weiche Richtung in der Schattierung entsteht. Eine völlig flache, schattenlose Ausleuchtung lässt ein Führungsporträt wie ein Ausweisfoto wirken und nimmt die Tiefe, die ein Gesicht dreidimensional erscheinen lässt. Ein sanfter Abfall zum Bildrand hin hält den Hintergrund ruhig."
+      },
+      {
+        "heading": "Ein Führungsteam einheitlich halten",
+        "body": "Wenn Führungskräfte gemeinsam auf einer Seite erscheinen, sollten die Einzelbilder dieselbe Hintergrundfamilie und einen ähnlichen Ausschnitt teilen. Lassen Sie die Kleidung variieren, denn identische Gestaltung über eine Gruppe wirkt künstlich und wie eine Vorlage. Halten Sie stattdessen die Lichtrichtung und den Hintergrundwert in einer engen Bandbreite und prüfen Sie die gesamte Serie in der Anzeigegröße. Konsistenz über die Gruppe ist wichtiger, als dass ein einzelnes Bild das stärkste ist."
+      }
+    ],
+    "enhancement": {
+      "category": "Bewerbungsfoto",
+      "audience": "Führungskräfte, Gründer und Bewerber auf Senior-Positionen, die ein Profilbild oder eine Investorenseite aktualisieren",
+      "searchIntent": "Der Leser möchte eine Gestaltung, die souverän wirkt, ohne in formelle Steifheit oder Stockfoto-Optik zu kippen.",
+      "uniqueAngle": "Die Regel geben, genau einen der drei Formalitätsregler zu lockern: Kleidung, Pose oder Licht.",
+      "actionSteps": [
+        "Einen einzelnen dunklen Farbton ohne Logos für die Kleidung wählen.",
+        "Genau einen der Faktoren Kleidung, Pose oder Licht lockern.",
+        "Einen Hintergrund in Grau, Marineblau oder gedeckter Architekturfarbe nutzen.",
+        "Hintergrundfamilie und Ausschnitt im Führungsteam angleichen."
+      ],
+      "qualityChecks": [
+        { "label": "Souveränität", "detail": "Der Ausdruck sollte ruhig wirken statt ehrgeizig oder starr." },
+        { "label": "Kein Stockfoto-Effekt", "detail": "Nichts sollte wie ein generisches Archivbild wirken." },
+        { "label": "Teameinheit", "detail": "Hintergrundfamilie und Ausschnitt sollten zu anderen Führungskräften passen." }
+      ],
+      "avoid": [
+        "Formelle Kleidung, formelle Pose und formelles Licht gleichzeitig.",
+        "Sichtbare Markenzeichen auf der Kleidung.",
+        "Kräftige satte Hintergründe auf einer Investoren- oder Vorstandsseite."
+      ],
+      "internalLinks": [
+        { "href": "/de/ai-headshot-corporate", "label": "Corporate-Headshot-Stile", "reason": "Stilsatz für formelle, repräsentative Kontexte." },
+        { "href": "/de/ai-headshot-professional-photo", "label": "Professionelle Fotostile", "reason": "Breitere Stilauswahl für Gründer und Berater." },
+        { "href": "/de/sample", "label": "Beispielgalerie", "reason": "Zeigt den Unterschied zwischen den Formalitätsstufen." }
+      ],
+      "relatedSlugs": ["bewerbungsfoto-outfit-und-hintergrund-branche", "teamfotos-einheitlicher-stil", "was-recruiter-im-bewerbungsfoto-suchen"]
+    },
+    "localizedSlugs": {
+      "en": "executive-headshot-style-guide",
+      "es": "foto-ejecutiva-guia-de-estilo",
+      "de": "executive-headshot-stil-guide",
+      "fr": "portrait-de-dirigeant-guide-style",
+      "ja": "executive-headshot-style-guide",
+      "zh": "gaoguan-touxiang-fengge-zhinan"
+    }
+  },
+  {
+    "locale": "de",
+    "translationGroupId": "tg-headshot-privacy-data",
+    "slug": "was-passiert-mit-meinen-fotos-datenschutz",
+    "status": "draft",
+    "title": "KI-Headshots: Was passiert mit den Fotos? | Magic-Headshot",
+    "description": "Was Sie vor dem Upload eines Gesichtsfotos prüfen sollten, wie Speicherdauer und Löschung meist geregelt sind und welche Gewohnheiten schützen.",
+    "keywords": ["KI Headshot Datenschutz", "Fotos Speicherdauer", "Gesichtsfoto Datenschutz"],
+    "category": "KI-Headshots",
+    "intro": "Ein klares Foto des eigenen Gesichts hochzuladen ist eine andere Entscheidung als eine Landschaftsaufnahme. Bevor Sie Bilder an ein Headshot-Werkzeug geben, prüfen Sie vier konkrete Punkte und behalten Sie eine eigene Kopie dessen, was Sie senden.",
+    "sections": [
+      {
+        "heading": "Was Sie vor dem Upload prüfen sollten",
+        "body": "Lesen Sie die Richtlinie auf vier Punkte hin: wie lange hochgeladene Fotos gespeichert werden, ob sie zum Trainieren von Modellen verwendet werden, ob sie an Drittverarbeiter weitergegeben werden und wie Sie eine Löschung beantragen. Wenn die Richtlinie keine Speicherdauer in Tagen oder Monaten nennt, behandeln Sie sie als ungeklärt statt die günstigste Auslegung anzunehmen. Unklare Formulierungen sind verbreitet und nicht zwangsläufig ein schlechtes Zeichen, bedeuten aber, dass Sie ohne Information entscheiden statt mit einer Zusage."
+      },
+      {
+        "heading": "Speicherdauer und Löschung in der Praxis",
+        "body": "Viele Werkzeuge löschen Ausgangsfotos nach einem kurzen Zeitraum, oft innerhalb weniger Tage, während erzeugte Ergebnisse im Konto bleiben, bis Sie sie selbst entfernen. Fragen Sie nach, was beim Schließen eines Kontos geschieht: ob Ausgangsbilder, erzeugte Bilder und Sicherungskopien entfernt werden und nach welchem Zeitplan. Wenn die Antwort nicht veröffentlicht ist, klären Sie sie, bevor Sie eine große Serie von Teamfotos hochladen, denn das spätere Entfernen von fünfzig Bildern ist deutlich aufwendiger als die Entscheidung, sie nicht zu senden."
+      },
+      {
+        "heading": "Einwilligung, biometrische Daten und Rechtsraum",
+        "body": "In einigen Rechtsräumen gelten Gesichtsbilder als biometrische Daten mit spezifischen Rechten auf Einwilligung und Löschung. Wenn Sie Fotos anderer Personen hochladen, etwa bei einem Team-Rollout, sollte die betroffene Person wissen, wohin die Bilder gehen, und dem zustimmen. Laden Sie das Foto einer Kollegin oder eines Kollegen nicht ohne deren Wissen hoch, auch wenn die Absicht offensichtlich hilfreich ist. Wenn externe Auftragnehmer beteiligt sind, holen Sie die Zustimmung vorab schriftlich ein, statt Schweigen als Erlaubnis zu werten."
+      },
+      {
+        "heading": "Gewohnheiten, die die Exposition senken",
+        "body": "Behalten Sie eine eigene Kopie der Ausgangsbilder, löschen Sie nicht verwendete Ergebnisse, entfernen Sie Metadaten wie Standortdaten vor dem Teilen und senden Sie dasselbe Bild nicht an mehrere Dienste, wenn einer genügt. Wenn das Werkzeug nur ein Gesicht benötigt, wählen Sie Fotos ohne identifizierende Hintergrunddetails wie Straßenschilder, Firmenausweise oder Hausnummern. Keine dieser Maßnahmen ist für sich spektakulär, aber zusammen behalten Sie mehr Kontrolle über Ihre Bilder."
+      }
+    ],
+    "enhancement": {
+      "category": "KI-Headshots",
+      "audience": "Datenschutzbewusste Nutzer und Verantwortliche, die einen KI-Headshot-Ablauf im Team einführen",
+      "searchIntent": "Der Leser möchte wissen, was er konkret prüfen muss, bevor er Gesichtsfotos hochlädt, nicht die allgemeine Aussage, dass Datenschutz wichtig ist.",
+      "uniqueAngle": "Datenschutzbedenken in vier konkrete Fragen übersetzen, deren Antworten in der Richtlinie stehen oder fehlen.",
+      "actionSteps": [
+        "Speicherdauer, Trainingsnutzung, Weitergabe an Dritte und Löschweg in der Richtlinie prüfen.",
+        "Klären, was das Löschen eines Kontos tatsächlich entfernt.",
+        "Einwilligung einholen, bevor Sie fremde Fotos hochladen.",
+        "Eine lokale Kopie der Ausgangsbilder behalten und ungenutzte Ergebnisse löschen."
+      ],
+      "qualityChecks": [
+        { "label": "Genannte Speicherdauer", "detail": "Die Richtlinie sollte einen Zeitraum nennen statt vager Formulierungen." },
+        { "label": "Trainingsnutzung", "detail": "Es sollte klar sein, ob Fotos Modelle trainieren und ob Sie widersprechen können." },
+        { "label": "Einwilligung", "detail": "Jede abgebildete Person sollte vom Upload wissen und zugestimmt haben." }
+      ],
+      "avoid": [
+        "Das Foto einer Kollegin oder eines Kollegen ohne deren Wissen hochladen.",
+        "Aus unklarer Formulierung die strengste Auslegung annehmen.",
+        "Ungenutzte erzeugte Bilder dauerhaft im Konto belassen."
+      ],
+      "internalLinks": [
+        { "href": "/de/privacy", "label": "Datenschutzerklärung", "reason": "Das Dokument, das Leser gegen diese Checkliste prüfen sollten." },
+        { "href": "/de/questions", "label": "Häufige Fragen", "reason": "Erklärt Credits, Lieferung und Kontoverhalten nach dem Kauf." },
+        { "href": "/de/upload", "label": "Headshots starten", "reason": "Konversionspfad, sobald die Datenlage akzeptabel ist." }
+      ],
+      "relatedSlugs": ["wie-funktioniert-ki-headshot-generator", "selfie-fuer-ki-headshots-anleitung", "teamfotos-einheitlicher-stil"]
+    },
+    "localizedSlugs": {
+      "en": "headshot-photo-privacy-and-data",
+      "es": "privacidad-de-tus-fotos-ia",
+      "de": "was-passiert-mit-meinen-fotos-datenschutz",
+      "fr": "confidentialite-de-vos-photos-ia",
+      "ja": "ai-headshot-shashin-privacy",
+      "zh": "ai-touxiang-yinsi-shuju"
+    }
+  }
+]

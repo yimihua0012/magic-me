@@ -1,0 +1,660 @@
+[
+  {
+    "locale": "zh",
+    "translationGroupId": "tg-ai-headshot-how-it-works",
+    "slug": "ai-headshot-generator-yuanli",
+    "status": "draft",
+    "title": "AI头像生成器原理 | Magic-Headshot",
+    "description": "讲清从上传自拍到拿到成片之间发生了什么，以及怎样在花点数之前判断像不像本人，避免挑到漂亮但认不出本人的照片，并说明当前技术仍做不到的地方。",
+    "keywords": ["AI头像生成器", "AI职业头像", "自拍生成头像"],
+    "category": "AI 头像",
+    "intro": "AI 头像生成器能把几张普通照片变成看起来像影棚拍摄的肖像。了解中间发生了什么，你就能把素材拍对、把风格选准，也能在第一时间判断结果能不能用，而不是被第一眼的好看迷惑。",
+    "sections": [
+      {
+        "heading": "上传什么，模型学到什么",
+        "body": "多数工具会要求一到三张近期照片，人脸清晰、光线均匀，不戴墨镜和帽子，也不要叠加美颜滤镜。模型从这些照片里学的是脸型、肤色、发际线和平时习惯的表情。背景和衣服不会被保留，因为后续会被所选风格替换掉。所以素材质量比数量重要得多：三张锐利、光线一致的照片，稳定胜过十五张模糊照片。拍摄时最好在同一天、同一类光线下完成，表情保持一致。光线差异很大的照片混在一起，生成结果往往像一张谁都不像的脸。"
+      },
+      {
+        "heading": "选风格比改提示词更关键",
+        "body": "人脸确定之后，风格决定打光、背景色、取景范围和磨皮程度。这一个选择决定了成品是商务肖像、创意头像，还是接近证件照。文字描述无法弥补风格错配，所以把注意力放在预设上。如果照片要用在金融类岗位的简历或 LinkedIn 上，选干净的浅灰或深蓝背景，磨皮克制，保证五官可辨。如果身处设计或创意行业，可以让光线更有方向感、背景更深一些。建议一次生成两三种风格，然后在实际使用的尺寸下比较，而不是在满屏预览下判断。"
+      },
+      {
+        "heading": "在付费前先判断像不像本人",
+        "body": "先把结果缩小看，模拟同事在评论区和视频会议里看到你的样子。问自己三个问题：这明显是我吗？表情像不像我平时的状态？客户见面时能认出来吗？一张照片可以很上镜，却依然失败，只要上面任何一题的答案是否定的。如果像本人但光线不对，应该换风格，而不是继续加素材，因为换素材通常连脸一起改变。另外，记得保留一版克制的成品：简历、内部通讯录、正式提案都需要它，风格太张扬的版本在这些场合反而扣分。"
+      },
+      {
+        "heading": "目前还做不到的地方",
+        "body": "手部、特别的饰品、制服细节仍然是弱项，皮肤质感也常常被处理得比本人更光滑。素材里的极端角度同样会被带进结果。建议把第一轮生成当成草稿：挑出最好的两三个结果，在实际使用尺寸下并排比较，再决定下载哪几套。如果全都不满意，问题通常在素材光线上，而不是工具本身。"
+      }
+    ],
+    "enhancement": {
+      "category": "AI 头像",
+      "audience": "第一次了解 AI 头像工具、想判断成品能不能公开使用的用户",
+      "searchIntent": "读者想弄清整个流程，好提前判断自己的自拍能不能生成可用的职业头像。",
+      "uniqueAngle": "按真实发生的顺序讲清流程，并给出一个在实际显示尺寸下做的相似度判断方法。",
+      "actionSteps": [
+        "准备两到三张近期、光线一致的照片。",
+        "按照片用途选风格，而不是挑最夸张的那一个。",
+        "在评论区和视频会议尺寸下先看一遍结果。",
+        "只下载缩小后依然能认出本人的成品。"
+      ],
+      "qualityChecks": [
+        { "label": "相似度", "detail": "熟人应该在缩略图尺寸下就能一眼认出你。" },
+        { "label": "风格匹配", "detail": "背景和打光要与照片的用途、平台相符。" },
+        { "label": "磨皮程度", "detail": "皮肤应该保留正常纹理，不应呈现过度磨皮的效果。" }
+      ],
+      "avoid": [
+        "用大量模糊照片代替少量清晰素材。",
+        "只在满屏尺寸下判断效果。",
+        "为了好看选择了已经不像本人的版本。"
+      ],
+      "internalLinks": [
+        { "href": "/zh/ai-headshot-linkedin", "label": "LinkedIn 职业头像", "reason": "展示适合职场社交平台的头像风格。" },
+        { "href": "/zh/sample", "label": "效果示例", "reason": "让读者在生成前先比较不同风格。" },
+        { "href": "/zh/upload", "label": "开始生成头像", "reason": "准备就绪用户的主要转化入口。" }
+      ],
+      "relatedSlugs": ["ai-touxiang-zi-pai-jiqiao", "ai-touxiang-vs-sheying-shi", "ai-touxiang-yinsi-shuju"]
+    },
+    "localizedSlugs": {
+      "en": "ai-headshot-generator-how-it-works",
+      "es": "generador-de-fotos-ia-como-funciona",
+      "de": "wie-funktioniert-ki-headshot-generator",
+      "fr": "generateur-de-portrait-ia-comment-ca-marche",
+      "ja": "ki-headshot-generator-shikumi",
+      "zh": "ai-headshot-generator-yuanli"
+    }
+  },
+  {
+    "locale": "zh",
+    "translationGroupId": "tg-linkedin-photo-size-crop",
+    "slug": "linkedin-touxiang-chicun",
+    "status": "draft",
+    "title": "LinkedIn头像尺寸 | Magic-Headshot",
+    "description": "说明 LinkedIn 实际显示头像的几种尺寸、圆形裁切会切掉哪些部位，并给出上传前二十秒就能做完的裁切自检方法，包含深色模式下的检查。",
+    "keywords": ["LinkedIn头像尺寸", "LinkedIn头像裁切", "职业头像尺寸"],
+    "category": "LinkedIn 头像",
+    "intro": "同一张头像文件会被 LinkedIn 用在好几个位置、好几种尺寸，其中一处是圆形，会把四个角切掉。尺寸和裁切决定这张图看起来专业，还是下巴被裁掉一半。",
+    "sections": [
+      {
+        "heading": "实际要关心的尺寸",
+        "body": "LinkedIn 接受正方形图片，官方建议至少 400×400 像素。建议上传更大的文件，长边 800 到 1000 像素比较合适，这样在高分屏和大屏显示器上依然清晰。平台随后会把这张图渲染成评论区旁边的小圆、搜索结果里的中圆，以及个人主页上的大方图。不需要为每种情况单独准备文件，导出一张高分辨率正方形即可，剩下的交给平台。反过来，上传竖构图照片会迫使系统猜测人脸位置，而它经常猜错。"
+      },
+      {
+        "heading": "圆形安全区",
+        "body": "既然同一张图在一处被裁成圆形、另一处被裁成方形，重要内容就要留在内切圆范围内。实操上，四边各留大约一成的余量。贴着边缘的脸，会在界面的某个位置丢掉下巴、头顶或一部分肩膀，而被裁的位置往往不是你预览时看到的那一处。宁可留宽一点，也不要卡得太紧。如果原图已经是贴边裁好的头像，建议先扩大画布再上传，而不是缩小人脸，避免损失分辨率。"
+      },
+      {
+        "heading": "上传前先做裁切自检",
+        "body": "把图片缩到大约 48 像素宽再看一眼。这接近同事在评论区旁边看到你的大小。如果五官糊成一团，说明裁切太宽，需要收紧。然后把同一张图按圆形看一遍，确认没有重要内容落在圆外。这个检查大约二十秒，能提前发现绝大部分上传之后才会暴露的问题。建议在手机上再做一遍，因为移动端对某些位置的裁切方式和桌面端并不相同。"
+      },
+      {
+        "heading": "背景与颜色选择",
+        "body": "低调的中性色或柔和品牌色的纯色背景，能让注意力留在脸上。很暗的背景在 LinkedIn 深色模式下容易消失，所以浅色和深色两种主题都要检查。注意衣服和背景之间的对比，别让肩膀和背景融成一片，也要避开衬衫颜色正好等于身后墙面颜色的情况。如果头像是透明背景生成的，请放在实色底上再上传，因为部分裁切会把透明区域渲染成黑色或白色。"
+      }
+    ],
+    "enhancement": {
+      "category": "LinkedIn 头像",
+      "audience": "正在更新 LinkedIn 个人资料、希望头像在各处显示都正常的职场用户",
+      "searchIntent": "读者要的是具体数值和一条可执行的裁切规则，而不是泛泛的「要显得专业」。",
+      "uniqueAngle": "从 LinkedIn 显示头像的最小位置倒推，用最小尺寸反推裁切标准。",
+      "actionSteps": [
+        "导出长边 800 到 1000 像素的正方形图片。",
+        "四边各留约一成余量，保证内容在圆内。",
+        "在约 48 像素宽下检查是否还能辨识。",
+        "分别用浅色和深色主题确认背景不消失。"
+      ],
+      "qualityChecks": [
+        { "label": "圆形安全区", "detail": "圆形裁切下下巴、头发和肩膀都不应被切掉。" },
+        { "label": "小尺寸辨识度", "detail": "约 48 像素宽时人脸仍应能分辨。" },
+        { "label": "对比度", "detail": "头发和衣服不应与背景融在一起。" }
+      ],
+      "avoid": [
+        "上传竖构图照片并让平台自行猜测裁切位置。",
+        "让人脸填满整个画面边缘。",
+        "使用在深色模式下会消失的背景。"
+      ],
+      "internalLinks": [
+        { "href": "/zh/ai-headshot-linkedin", "label": "LinkedIn 头像风格", "reason": "直接对应需要优化职场头像的读者。" },
+        { "href": "/zh/photo-tools", "label": "免费图片工具", "reason": "无需离开网站即可完成裁切与尺寸调整。" },
+        { "href": "/zh/upload", "label": "重新生成头像", "reason": "需要彻底更换照片时的转化入口。" }
+      ],
+      "relatedSlugs": ["hangye-touxiang-zhuozhuang-beijing", "zhaopin-fang-kan-touxiang-shenme", "tuandui-touxiang-fengge-tongyi"]
+    },
+    "localizedSlugs": {
+      "en": "linkedin-profile-photo-size-and-crop",
+      "es": "tamano-foto-perfil-linkedin",
+      "de": "linkedin-profilbild-groesse-und-zuschnitt",
+      "fr": "taille-photo-profil-linkedin",
+      "ja": "linkedin-profile-photo-size-crop",
+      "zh": "linkedin-touxiang-chicun"
+    }
+  },
+  {
+    "locale": "zh",
+    "translationGroupId": "tg-resume-photo-yes-or-no",
+    "slug": "jianli-yao-bu-yao-fang-zhaopian",
+    "status": "draft",
+    "title": "简历要不要放照片 | Magic-Headshot",
+    "description": "说明哪些地区习惯在简历放照片、哪些市场放照片反而带来合规与系统解析风险，以及决定放照片时如何取景并让各平台资料保持一致。",
+    "keywords": ["简历照片", "简历要不要放照片", "求职照片"],
+    "category": "简历照片",
+    "intro": "简历要不要放照片不是审美问题，答案取决于投递地区、行业，有时还取决于当地的平等就业规定——在某些市场，招聘方反而更希望收到不带照片的简历。",
+    "sections": [
+      {
+        "heading": "哪些地区习惯放照片",
+        "body": "在欧洲大陆部分地区、拉美以及亚洲的大部分地区，照片是完整申请材料的常规组成部分，尤其是需要面对客户或对外代表公司的岗位。在德国，求职照片是一项成熟惯例，没有照片的申请在这些市场会显得材料不全，而不是显得现代。在这些地区，更稳妥的做法是附上一张尺寸适中、近期、风格克制的照片，不要让它喧宾夺主。如果通过当地猎头投递，即使职位说明本身是英文写的，也建议遵循当地习惯。"
+      },
+      {
+        "heading": "哪些地区放照片有风险",
+        "body": "在美国、加拿大、英国和爱尔兰，许多雇主会刻意不看照片，以减少无意识偏见，并与平等就业惯例保持一致。另外，简历中嵌入图片时，申请人跟踪系统经常解析异常，从而影响关键的文字提取，而你的申请恰恰依赖这段文字。在这些市场，除非职位说明明确要求，建议不放照片，改为确保 LinkedIn 等职业资料上有一张质量过硬的头像，方便招聘方在查看简历时一并找到。"
+      },
+      {
+        "heading": "决定放照片时，应该长什么样",
+        "body": "保持小尺寸、中性、近期。浅色纯色背景、符合行业的着装、放松但专注的表情，都是稳妥选择。取景从胸口以上开始，这样即使打印或在整页视图下，脸也足够清晰。避免重度修图，因为招聘方在视频面试时会做对照，同一个人、同一张脸型才对得上。户外逆光或背景杂乱的漂亮照片，放进纸质材料里往往显得随意，不如把场景简化，让脸本身承担画面。"
+      },
+      {
+        "heading": "让各平台资料保持一致",
+        "body": "如果简历放了照片，请让 LinkedIn 或其他职业资料使用同一张，或者非常接近的裁切。不同平台用完全不同的照片会显得粗心，也让招聘方难以把几个资料对应到同一个人。最简单可行的规则是：一张原图，多个裁切。生成一次，再导出正方形版本用于职业社交平台，较紧的竖版用于简历，小尺寸版本用于内部通讯录，并保持打光和着装完全一致。"
+      }
+    ],
+    "enhancement": {
+      "category": "简历照片",
+      "audience": "跨地区投递、不确定照片是加分还是减分的求职者",
+      "searchIntent": "读者想要一条按地区和行业判断的规则，而不是「该不该放照片」的单一口径。",
+      "uniqueAngle": "把问题定位成随市场变化的惯例与合规判断，并给出一条统一各平台资料的做法。",
+      "actionSteps": [
+        "先确认目标投递地区，再决定是否放照片。",
+        "投递美加英爱市场时，除非被要求，否则不放照片。",
+        "决定放照片时，从胸口以上取景并使用纯色背景。",
+        "同一张照片复用到职业社交平台和其他职业资料。"
+      ],
+      "qualityChecks": [
+        { "label": "地区匹配", "detail": "决定应与投递国家或地区的惯例一致。" },
+        { "label": "时效性", "detail": "照片应体现现在的你，而不是几年前的你。" },
+        { "label": "跨平台一致", "detail": "简历照片应与职业社交平台照片明显是同一个人同一张图。" }
+      ],
+      "avoid": [
+        "在雇主刻意回避照片的市场仍附照片。",
+        "使用全身照或滤镜过重的照片。",
+        "每个平台用互不相同的照片。"
+      ],
+      "internalLinks": [
+        { "href": "/zh/ai-headshot-resume", "label": "简历职业照", "reason": "面向已决定放照片的读者。" },
+        { "href": "/zh/questions", "label": "常见问题", "reason": "在付费前说明格式、交付和使用范围。" },
+        { "href": "/zh/upload", "label": "制作简历照片", "reason": "落实决定后的转化入口。" }
+      ],
+      "relatedSlugs": ["zhaopin-fang-kan-touxiang-shenme", "gaoguan-touxiang-fengge-zhinan", "linkedin-touxiang-chicun"]
+    },
+    "localizedSlugs": {
+      "en": "should-you-put-a-photo-on-your-resume",
+      "es": "foto-en-el-curriculum-si-o-no",
+      "de": "bewerbungsfoto-im-lebenslauf-ja-oder-nein",
+      "fr": "photo-sur-le-cv-ou-pas",
+      "ja": "rirekisho-shashin-iru-iranai",
+      "zh": "jianli-yao-bu-yao-fang-zhaopian"
+    }
+  },
+  {
+    "locale": "zh",
+    "translationGroupId": "tg-team-headshot-consistency",
+    "slug": "tuandui-touxiang-fengge-tongyi",
+    "status": "draft",
+    "title": "团队头像统一风格 | Magic-Headshot",
+    "description": "讲清不约影棚也能让整个团队头像风格一致的做法：先写规范再批量生成，并用头部高度、背景明度与光线方向三项并排检查挑出问题照片。",
+    "keywords": ["团队头像", "企业团队形象照", "公司头像统一"],
+    "category": "企业头像",
+    "intro": "当每张照片共享相同的打光、背景和取景，团队页看起来就是经过规划的；当一个人逆光、另一个人在沙滩上拍，页面就显得随手拼凑。一致性是规范问题，可以事先解决。",
+    "sections": [
+      {
+        "heading": "先写规范，再让大家上传",
+        "body": "提前把四件事写下来：背景处理、从胸口以上的取景、光线方向、修图程度。之后所有人按同一套预设生成。真正造成风格不齐的，是流程中途换了预设，而不是每个人交上来的照片。规范要和一张参考图一起发出去，免得大家各自理解文字描述，并指定一个人负责在批量开始前确认参考图。如果团队分布在多个时区，早点定稿规范还能避免最早的几份提交落在你后来已经放弃的风格里。"
+      },
+      {
+        "heading": "远程团队怎么收照片",
+        "body": "请每个人提供两到三张近期照片：白天拍摄、面朝窗户、镜头与眼睛齐高，不戴帽子或墨镜。这样就足够生成可用结果，也省去了把所有人凑到一个影棚档期的麻烦。设定提交截止时间，整批一次性生成，风格才能完全一致。如果有人认为提供私人照片不太合适，可以约一次简短沟通，讲清图片会被如何处理——同意与授权问题，是团队批量推进最常见的卡点。"
+      },
+      {
+        "heading": "真正要检查的三件事",
+        "body": "把成品按团队页实际显示的大小并排放在一起，检查三点：每张图里头部是否处在相近高度？背景明度和色温是否一致？光是否来自同一侧？这三点上的细微差异，就是让整页显得不对的原因，哪怕每张单图本身都很好。把视图缩到每张图只有一两厘米宽再看一遍——访客浏览团队列表时，看到的就是这个大小，而不是你审图时的满屏效果。"
+      },
+      {
+        "heading": "有人不喜欢自己的成品怎么办",
+        "body": "给每人一次修改机会，但继续使用同一套预设，不要允许个人单独换风格。多数情况下，微调表情和裁切就能解决。如果仍有人坚持要另一种效果，把这张照片从主版块移到个人介绍页，既保持主版块的整体一致，也不让人觉得自己的意见被忽略。"
+      }
+    ],
+    "enhancement": {
+      "category": "企业头像",
+      "audience": "负责公司团队页或招聘页的市场、运营和人力资源同事",
+      "searchIntent": "读者需要一套可重复的流程，在不开影棚的情况下为许多人产出风格一致的照片。",
+      "uniqueAngle": "把一致性处理成一份人人遵循的书面规范，并给出并排比对时真正有效的检查项。",
+      "actionSteps": [
+        "把背景、取景、打光和修图程度写成文字规范。",
+        "为每人收集两到三张白天拍摄、镜头齐眼的照片。",
+        "用同一套预设一次性生成整个团队。",
+        "发布团队页前把所有图片并排检查一遍。"
+      ],
+      "qualityChecks": [
+        { "label": "头部高度", "detail": "所有照片中眼睛应大致处于同一高度。" },
+        { "label": "背景一致", "detail": "整组的背景明度与色温应该相同。" },
+        { "label": "光线方向", "detail": "每张照片都应由同一侧打光。" }
+      ],
+      "avoid": [
+        "让每个人自行选择风格。",
+        "把换预设前后生成的照片混在一起。",
+        "没有做并排比对就直接发布团队页。"
+      ],
+      "internalLinks": [
+        { "href": "/zh/ai-headshot-corporate", "label": "企业形象照风格", "reason": "适用于需要统一视觉的团队。" },
+        { "href": "/zh/sample", "label": "效果示例", "reason": "帮助决策者在铺开前先确定统一风格。" },
+        { "href": "/zh/upload", "label": "开始团队批量生成", "reason": "规范确定后的转化入口。" }
+      ],
+      "relatedSlugs": ["hangye-touxiang-zhuozhuang-beijing", "gaoguan-touxiang-fengge-zhinan", "ai-touxiang-vs-sheying-shi"]
+    },
+    "localizedSlugs": {
+      "en": "team-headshots-consistent-style-guide",
+      "es": "fotos-de-equipo-estilo-consistente",
+      "de": "teamfotos-einheitlicher-stil",
+      "fr": "photos-d-equipe-style-coherent",
+      "ja": "team-headshot-toitsusei-guide",
+      "zh": "tuandui-touxiang-fengge-tongyi"
+    }
+  },
+  {
+    "locale": "zh",
+    "translationGroupId": "tg-selfie-for-ai-headshots",
+    "slug": "ai-touxiang-zi-pai-jiqiao",
+    "status": "draft",
+    "title": "AI头像自拍技巧 | Magic-Headshot",
+    "description": "决定素材能不能用的三个参数是光线、角度和距离。本文给出可以直接照做的拍摄方法，并列出会让整批生成结果作废的常见自拍错误。",
+    "keywords": ["AI头像自拍", "头像素材拍摄", "自拍技巧"],
+    "category": "AI 头像",
+    "intro": "AI 头像的质量，大半在打开工具之前就已经决定了。素材照片里只有三件事在左右结果，而这三件事用手机五分钟就能调整到位。",
+    "sections": [
+      {
+        "heading": "光线：面向窗户，别背对灯",
+        "body": "白天面朝窗户站好。柔和均匀的自然光打在脸上，能给模型清晰的面部信息，生成结果在缩小后依然站得住。避免强烈的光源在脑后，那会把脸变成剪影；也避免正上方的顶灯，它会在眼睛和鼻子下方留下硬阴影。如果只能用人工光源，用两盏在你面前而不是一盏在头顶，上传前先看一眼屏幕上的自己。通常扫一眼就能发现那两类会毁掉整批素材的问题。"
+      },
+      {
+        "heading": "角度：镜头与眼睛齐高，正对镜头",
+        "body": "把手机举到眼睛的高度，而不是从下巴下方往上拍，因为仰拍会拉宽下颌、拉长脸型。眼睛平视镜头，头保持正，肩膀平行或仅微微转开。脸本身要正对镜头，模型才能均匀学习两侧。如果有些照片歪头、有些没有，模型学到的是一个不一致的脸型，这是许多人遇到「说不出哪里不对、但就是不像」的最常见原因。"
+      },
+      {
+        "heading": "距离：一臂之遥太近了",
+        "body": "手机广角镜头在一臂距离拍摄会拉大鼻子、压缩耳朵，因为本质上是隔着几厘米拍自己。正确做法是把手机放在架子上、摞起的书上，或者请别人在一米半到两米外拍，再后期裁切。这个距离下五官比例更接近别人真实看到的你，也能去掉那点让 AI 结果显得陌生的自拍畸变。如果身边没有人帮忙，可以把手机靠在窗台上用定时拍摄，效果同样可以接受。"
+      },
+      {
+        "heading": "应该避免的素材",
+        "body": "不要帽子、不要墨镜、不要重度美颜滤镜，也不要用需要从人群里裁出人脸的合影。磨皮的滤镜同时抹掉了模型需要依赖的面部结构，结果往往千篇一律。整组照片的表情要放松且接近，因为一张大笑配一张严肃，平均下来会变成一个空洞的表情。如果平时戴眼镜，请至少补一张没有明显镜片反光的照片。拍摄时间不要拖太长，尽量在半小时内完成，光线与状态才更容易保持一致。"
+      }
+    ],
+    "enhancement": {
+      "category": "AI 头像",
+      "audience": "即将上传素材、希望第一次生成就成功的用户",
+      "searchIntent": "读者想要能立刻用手机执行的拍摄指引，而不是摄影原理。",
+      "uniqueAngle": "把问题收敛到光线、角度、距离三点，并说明每一点出错时会破坏什么。",
+      "actionSteps": [
+        "在白天面向窗户拍摄素材。",
+        "把镜头举到与眼睛齐高，脸正对镜头。",
+        "相机后退到一米半至两米，之后再裁切。",
+        "提交两到三张光线相同、表情接近的照片。"
+      ],
+      "qualityChecks": [
+        { "label": "光线均匀", "detail": "左右脸受光应基本一致，眼下不应有硬阴影。" },
+        { "label": "比例自然", "detail": "近距离广角不应把鼻子和耳朵拍得变形。" },
+        { "label": "面部无遮挡", "detail": "不要帽子、墨镜，也不要有头发遮住眼睛。" }
+      ],
+      "avoid": [
+        "逆光导致人脸变成剪影。",
+        "从下巴下方往上拍。",
+        "使用会把面部结构抹平的美颜滤镜。"
+      ],
+      "internalLinks": [
+        { "href": "/zh/upload", "label": "上传照片", "reason": "看完拍摄建议后的直接下一步。" },
+        { "href": "/zh/ai-headshot-linkedin", "label": "LinkedIn 头像风格", "reason": "说明生成结果针对哪些场景调优。" },
+        { "href": "/zh/questions", "label": "生成前常见问题", "reason": "说明点数消耗与照片处理方式。" }
+      ],
+      "relatedSlugs": ["ai-headshot-generator-yuanli", "hangye-touxiang-zhuozhuang-beijing", "ai-touxiang-yinsi-shuju"]
+    },
+    "localizedSlugs": {
+      "en": "how-to-take-a-selfie-for-ai-headshots",
+      "es": "selfie-para-fotos-ia-como-hacerla",
+      "de": "selfie-fuer-ki-headshots-anleitung",
+      "fr": "selfie-pour-portrait-ia-guide",
+      "ja": "ai-headshot-you-selfie-satsuei",
+      "zh": "ai-touxiang-zi-pai-jiqiao"
+    }
+  },
+  {
+    "locale": "zh",
+    "translationGroupId": "tg-outfit-background-by-industry",
+    "slug": "hangye-touxiang-zhuozhuang-beijing",
+    "status": "draft",
+    "title": "行业头像着装与背景 | Magic-Headshot",
+    "description": "分别说明金融、互联网、创意、医疗与公共部门适合的着装和背景，并给出一条能套用到任何行业的正式程度判断规则，方便在生成前确定风格。",
+    "keywords": ["头像着装", "职业照背景", "行业头像风格"],
+    "category": "职业头像",
+    "intro": "给软件工程师用的头像，和给企业律师用的头像并不一样。两张都可以很出色，但在各自的场合里，只有一张会让人觉得「这是同类人」。",
+    "sections": [
+      {
+        "heading": "金融、法律与咨询",
+        "body": "这些行业的期待是正式而保守的。深色西装、浅色衬衫、该打领带时用素色领带，背景选灰色、藏青或非常克制的中性色。打光应该均匀平静，不要戏剧化，画面里任何元素都不该抢走对脸的注意力，包括夸张的首饰、强烈的图案和亮色配件。如果你拿不准某个细节是否过了，就去掉它。在这些行业，一张平淡但干净的照片，通常比一张有辨识度的照片更管用，因为对方评估的是判断力，而不是创意。"
+      },
+      {
+        "heading": "互联网与产品",
+        "body": "正式程度放松一档。素色针织衫、不打领带的衬衫，或者版型干净的无结构外套都可以，背景可以比金融行业更深一些、更现代一些。要避开那种身后是虚化会议室的标准摆拍感，它看起来像图库素材而不是真实的人。照片应该让人感觉你是在交付产品的人，而不是为宣传照摆姿势的人，所以表情保持中性，造型简洁到不会成为画面主角。"
+      },
+      {
+        "heading": "创意与市场公关",
+        "body": "这是唯一一个彩色背景或更强调方向的光线真正加分的行业，因为照片本身就是作品的一部分。一张自信的肖像能体现视觉判断力。但同时请保留一版克制的成品，用于客户提案、正式标书，以及任何一张张扬照片会分散注意力的采购场合。一版外放、一版安静，基本能覆盖你会遇到的所有场景。"
+      },
+      {
+        "heading": "医疗、教育与公共部门",
+        "body": "这里优先考虑亲和力与可信度。柔和的打光、偏暖但克制的背景，以及看起来专业但不具压迫感的着装，效果最好。避免过于冷峻的处理，比如纯白背景和高对比布光。在这些场景下，稍微放松的表情通常比正式表情更有效，因为对方是在想象与你对话，而不是在评估你的权威感。内部岗位同样适用这条逻辑：当你的照片出现在服务页面上的电话号码旁边时，亲和力比气势更重要。"
+      },
+      {
+        "heading": "一条判断规则",
+        "body": "让照片的正式程度匹配你将要身处房间的正式程度。如果你不会穿着这身衣服去该行业见客户，那就不要穿着它出现在照片里；如果这张图放在同事旁边显得突兀，就调整到不突兀为止。"
+      }
+    ],
+    "enhancement": {
+      "category": "职业头像",
+      "audience": "在选择头像风格、不确定所在行业需要多正式的用户",
+      "searchIntent": "读者希望按行业拿到具体的着装与背景建议，而不是通用的风格技巧。",
+      "uniqueAngle": "先给出一条跨行业通用的规则，再展示各行业正式程度差异有多大。",
+      "actionSteps": [
+        "先判断所在行业典型客户会面的正式程度。",
+        "着装比日常上班高半档到一档。",
+        "选择明度与色温匹配这一正式程度的背景。",
+        "跨行业工作者另留一版克制的成品。"
+      ],
+      "qualityChecks": [
+        { "label": "行业适配", "detail": "同行看到照片应觉得自然，而不是奇怪。" },
+        { "label": "以脸为主", "detail": "任何图案或配饰都不应与面部抢注意力。" },
+        { "label": "多场景可用", "detail": "照片应同时适用于职业社交、简历和公司页面。" }
+      ],
+      "avoid": [
+        "穿一身永远不会穿去见客户的衣服。",
+        "面向保守型客户时选张扬的背景。",
+        "用同一版照片应付差异很大的行业。"
+      ],
+      "internalLinks": [
+        { "href": "/zh/sample", "label": "浏览风格", "reason": "让读者在选择前直观比较正式程度差异。" },
+        { "href": "/zh/ai-headshot-corporate", "label": "企业形象照", "reason": "适合保守型行业的正式风格。" },
+        { "href": "/zh/upload", "label": "生成头像", "reason": "确定风格后的转化入口。" }
+      ],
+      "relatedSlugs": ["zhaopin-fang-kan-touxiang-shenme", "gaoguan-touxiang-fengge-zhinan", "tuandui-touxiang-fengge-tongyi"]
+    },
+    "localizedSlugs": {
+      "en": "headshot-outfit-and-background-by-industry",
+      "es": "vestimenta-y-fondo-foto-profesional-sector",
+      "de": "bewerbungsfoto-outfit-und-hintergrund-branche",
+      "fr": "tenue-et-fond-photo-pro-secteur",
+      "ja": "gyoushu-betsu-headshot-fukusou-haikei",
+      "zh": "hangye-touxiang-zhuozhuang-beijing"
+    }
+  },
+  {
+    "locale": "zh",
+    "translationGroupId": "tg-ai-vs-photographer",
+    "slug": "ai-touxiang-vs-sheying-shi",
+    "status": "draft",
+    "title": "AI头像对比摄影师 | Magic-Headshot",
+    "description": "在费用、周期和多人一致性三方面诚实对比 AI 头像与影棚拍摄，并明确哪些情况下摄影师依然是更正确的选择，避免一开始就选错方案。",
+    "keywords": ["AI头像对比摄影", "职业照价格", "影棚拍摄费用"],
+    "category": "AI 头像",
+    "intro": "真正有用的问法不是哪种方案更好，而是哪种方案匹配你实际面临的约束：预算、截止时间、人数，还是必须有一张可核验的照片。",
+    "sections": [
+      {
+        "heading": "费用与到手的东西",
+        "body": "影棚拍摄通常包含棚费、精修照片的最低消费，以及双方往返的时间成本。AI 工具按点数计费，成本随生成的风格数量变化，而不随人数或拍摄时长变化。对只需要两三张照片的单人用户来说，差距很明显。当你需要反复修改时差距会收窄，因为每一轮都要消耗点数；而当你要为二十人甚至五十人产出同样的结果时，差距会再次显著拉开。"
+      },
+      {
+        "heading": "拿到结果的周期",
+        "body": "影棚拍摄需要预约、往返、拍摄本身，之后通常还要等一周以上才能拿到精修文件。AI 生成从上传到下载以分钟计。当照片要用在当周截止的职位申请上，或者用在周五就要上线的会议页面上，更快的方案是唯一能真正解决问题的方案，与两者之间的质量差异无关。"
+      },
+      {
+        "heading": "多人场景下的一致性",
+        "body": "这是 AI 工具优势最明显的地方。所有人按同一套预设生成，一个五十人的团队页可以共享同一种视觉语言，而不需要五十场拍摄、五十次档期协调和相应的预算。用摄影师也能做到，但需要把所有人压缩到少数几次拍摄里并逐一付费。在长期维护上，一致性也更容易保持，因为几个月后新入职的同事可以对齐既有的风格。"
+      },
+      {
+        "heading": "摄影师依然更合适的情况",
+        "body": "如果照片需要法律意义上可核验，如果需要在特定地点拍摄带环境信息的肖像，或者所在行业默认使用的是明确委托拍摄的作品，摄影师仍是正确选择。另外，AI 结果在不同次生成之间波动更大，确实很难被拍好的人，可能需要真实拍摄才能拿到可用照片。把这条当成边界，而不是偏好。"
+      },
+      {
+        "heading": "一种有效的组合方式",
+        "body": "不少人用 AI 完成职业社交平台、简历和内部通讯录所需的一整套一致性照片，再请摄影师拍官网首图或媒体资料用图。这样分配能各取所长，通常也比全部外包拍摄更省。"
+      }
+    ],
+    "enhancement": {
+      "category": "AI 头像",
+      "audience": "在影棚拍摄与 AI 工具之间做取舍的个人，以及为整个团队采购的负责人",
+      "searchIntent": "读者想要一份公平的对比，包括 AI 方案不适用的情况。",
+      "uniqueAngle": "围绕买家真正受制的那一个约束来组织对比，而不是只比较画质。",
+      "actionSteps": [
+        "先写下你受制的是预算、周期还是人数。",
+        "比较总成本，把往返和最低消费一并算进去。",
+        "要求速度或多人一致性时优先选 AI 生成。",
+        "要求可核验或特定场景时选摄影师。"
+      ],
+      "qualityChecks": [
+        { "label": "约束匹配", "detail": "所选方案应解决对你真正关键的那个约束。" },
+        { "label": "总成本", "detail": "应把往返与最低消费等附加成本一并比较。" },
+        { "label": "使用授权", "detail": "确认所选方案允许你需要的商业用途。" }
+      ],
+      "avoid": [
+        "只比较棚费与点数价格，忽略附加成本。",
+        "默认需要多轮返工时 AI 一定更便宜。",
+        "用 AI 去应付必须由机构核验的照片。"
+      ],
+      "internalLinks": [
+        { "href": "/zh/pricing", "label": "点数与价格", "reason": "让读者自行核算与影棚拍摄的成本差。" },
+        { "href": "/zh/sample", "label": "效果示例", "reason": "给出对成品质量的合理预期。" },
+        { "href": "/zh/ai-headshot-corporate", "label": "企业与团队形象照", "reason": "适合为多人采购的负责人。" }
+      ],
+      "relatedSlugs": ["tuandui-touxiang-fengge-tongyi", "ai-headshot-generator-yuanli", "gaoguan-touxiang-fengge-zhinan"]
+    },
+    "localizedSlugs": {
+      "en": "ai-headshots-vs-hiring-a-photographer",
+      "es": "fotos-ia-vs-fotografo-coste-tiempo",
+      "de": "ki-headshots-vs-fotograf-kosten-zeit-qualitaet",
+      "fr": "portrait-ia-vs-photographe-cout-delai",
+      "ja": "ai-headshot-vs-camera-man-cost",
+      "zh": "ai-touxiang-vs-sheying-shi"
+    }
+  },
+  {
+    "locale": "zh",
+    "translationGroupId": "tg-what-recruiters-look-for",
+    "slug": "zhaopin-fang-kan-touxiang-shenme",
+    "status": "draft",
+    "title": "招聘方看头像看什么 | Magic-Headshot",
+    "description": "说明招聘方在几秒内真正看的是可辨识度与正式程度是否匹配，列出容易引起犹豫的细节信号，并给出二十秒自查自己照片是否合格的方法。",
+    "keywords": ["求职头像", "招聘方看什么", "简历照片要点"],
+    "category": "简历照片",
+    "intro": "招聘方在你照片上停留的时间只有几秒，通常是在核对资料与岗位是否匹配时顺带看一眼。他们不是在评审摄影水平，而是在寻找可以放心的理由，以及任何让他们犹豫的地方。",
+    "sections": [
+      {
+        "heading": "第一位是可辨识度",
+        "body": "照片首要的职责，是让人对上走进面试室的那个人。重度修图、滤镜，以及好几年前拍的照片，都会切断这个对应关系。见到本人和照片明显不一致时，招聘方会注意到，而且影响并不是中性的。视频面试也是同样的逻辑：照片过时会显得准备不足，而匹配的照片会加分。选一张能代表你普通工作日状态的照片，而不是假期里状态最好那天的照片。"
+      },
+      {
+        "heading": "正式程度要和岗位匹配",
+        "body": "照片应该贴合岗位所处的环境。西装在设计工作室里显得违和，随手拍的休闲照在银行里同样违和。最快的校准方法是，去看几位已经在做你目标岗位的人的头像，然后取中间值，而不是挑最正式的那个样本。准确贴合行业，比单纯把照片拍到「最专业」更有价值。如果你同时投递差异很大的行业，建议准备两版，而不是指望一版通用。"
+      },
+      {
+        "heading": "容易引起犹豫的信号",
+        "body": "从合影里裁出来、还留着别人肩膀的照片，夜店风格的背景，戴墨镜，以及电脑摄像头截图，都会接连带来细小的疑虑。明显属于另一类平台的照片同样如此。单独任何一条都不致命，但叠加起来就会让人觉得，应聘者没有考虑过材料是给谁看的。反过来也成立：一张朴素、近期、裁切得当的照片，能传达出用心，又不会喧宾夺主。"
+      },
+      {
+        "heading": "像招聘方那样自查你的照片",
+        "body": "在手机上打开简历或职业资料，看看照片在姓名旁边那个大小下的效果。如果辨认不出是自己，或者正式程度和你的职位头衔放在一起显得别扭，就在再次投递前换掉。然后把照片放在 LinkedIn 个人简介的标题旁边再看一遍，因为招聘方通常会在同一分钟内同时查看这两处。这个自查大约二十秒，能覆盖绝大部分值得修的问题。"
+      }
+    ],
+    "enhancement": {
+      "category": "简历照片",
+      "audience": "已经有照片、想知道它在加分还是减分的在职求职者",
+      "searchIntent": "读者想知道究竟是什么让招聘方产生犹豫，好在投递前修正。",
+      "uniqueAngle": "从时间紧迫的招聘方视角描述照片，并给出一个二十秒的自查方法。",
+      "actionSteps": [
+        "在手机上按姓名旁边的实际尺寸查看照片。",
+        "把正式程度与目标岗位在职者的头像做对比。",
+        "换掉任何包含他人身体部位的裁切。",
+        "确认照片在视频面试中能立刻对应到本人。"
+      ],
+      "qualityChecks": [
+        { "label": "可辨识度", "detail": "招聘方在面试中应能立刻把照片与本人对应起来。" },
+        { "label": "正式程度", "detail": "风格应在目标行业内自然合理。" },
+        { "label": "裁切干净", "detail": "不出现他人、截图或夜店类背景。" }
+      ],
+      "avoid": [
+        "从合影裁切时把别人的肩膀留在画面里。",
+        "使用几年前的照片。",
+        "选了和同行所有人都不一致的风格。"
+      ],
+      "internalLinks": [
+        { "href": "/zh/ai-headshot-resume", "label": "简历职业照风格", "reason": "面向求职材料的风格组合。" },
+        { "href": "/zh/ai-headshot-linkedin", "label": "LinkedIn 职业头像", "reason": "覆盖招聘方与简历同时查看的头像。" },
+        { "href": "/zh/upload", "label": "制作职业头像", "reason": "准备更换照片时的转化入口。" }
+      ],
+      "relatedSlugs": ["jianli-yao-bu-yao-fang-zhaopian", "hangye-touxiang-zhuozhuang-beijing", "linkedin-touxiang-chicun"]
+    },
+    "localizedSlugs": {
+      "en": "what-recruiters-look-for-in-a-headshot",
+      "es": "que-busca-un-reclutador-en-tu-foto",
+      "de": "was-recruiter-im-bewerbungsfoto-suchen",
+      "fr": "ce-que-cherche-un-recruteur-photo",
+      "ja": "mensetsu-kan-tantousha-ga-miru-shashin",
+      "zh": "zhaopin-fang-kan-touxiang-shenme"
+    }
+  },
+  {
+    "locale": "zh",
+    "translationGroupId": "tg-executive-headshot-style",
+    "slug": "gaoguan-touxiang-fengge-zhinan",
+    "status": "draft",
+    "title": "高管头像风格指南 | Magic-Headshot",
+    "description": "讲清怎样在显得资深的同时避免僵硬，如何选择着装、背景与打光，以及如何让整个管理层的头像在视觉上保持统一，而不是各自风格各异。",
+    "keywords": ["高管头像", "管理层形象照", "资深职业照"],
+    "category": "职业头像",
+    "intro": "到了资深层级，头像要承担的任务变了。它不只要显得专业，还要显得沉稳可信，同时不能显得用力过猛——这个目标比多数人想象的更窄。",
+    "sections": [
+      {
+        "heading": "显得资深而不僵硬",
+        "body": "僵硬通常来自三件事同时发生：正式着装、正式姿势、正式打光。三者中放松一项，画面就会显得从容而有分量。深色外套配放松的肩线、在自然光下拍摄，看起来就是有底气；同一件外套配上端平的肩、紧绷的微笑和硬方向的打光，看起来就像图库素材。放松姿态通常是最安全的单项调整，因为它去掉僵硬，却不降低正式感。"
+      },
+      {
+        "heading": "管理层的着装",
+        "body": "选一个单一的深色，避免可见的品牌标识，面料在灯光下不起皱。避免衬衫与外套各自带图案而互相冲突，配饰保持最少。需要打领带的场合，选素色、比衬衫略深的一条；不需要打领带的场合，立挺的外套配敞开的领口是更稳妥的默认选择。如果照片会用在董事会页面或投资人材料上，请往更保守的方向选，因为这类图片往往会在外部流传多年。"
+      },
+      {
+        "heading": "背景与打光",
+        "body": "灰色、深藏青和克制的建筑色系都显得有分量，而饱和亮色和杂乱的室内环境不会。让光从略高于眼睛的位置、偏一侧打来，阴影中就会带一点柔和的方向感。完全平坦、没有阴影的均匀照明，会让高管肖像看起来像证件照，也会抹掉让脸部显得立体的层次。让画面边缘略暗一些，背景就会保持安静。拍摄前先在同一位置用手机试拍一张，确认背景没有干扰元素再正式开拍。"
+      },
+      {
+        "heading": "让管理团队保持统一",
+        "body": "当多位高管出现在同一页面上，各人照片应共享同一背景色系和相近的裁切。着装可以各不相同，因为一组人完全相同的造型会显得做作，也像套模板。需要收敛的是光线方向和背景明度，并整组按实际显示尺寸检查一遍。团队整体的一致性，比其中某一张特别出彩更重要。统一之后，整组照片放在官网、提案和媒体资料里都会显得更完整。"
+      }
+    ],
+    "enhancement": {
+      "category": "职业头像",
+      "audience": "更新领导力简介或投资人页面的高管、创始人与资深候选人",
+      "searchIntent": "读者希望照片显得资深，又不滑向正式僵硬或图库素材感。",
+      "uniqueAngle": "给出在着装、姿态、打光三个正式度开关中只放松一个的规则。",
+      "actionSteps": [
+        "着装选一个不含 logo 的单一深色。",
+        "在着装、姿态、打光三项中只放松一项。",
+        "背景使用灰色、藏青或克制的建筑色。",
+        "让管理层成员共用同一背景色系与裁切。"
+      ],
+      "qualityChecks": [
+        { "label": "沉稳感", "detail": "表情应显得从容，而不是急切或僵硬。" },
+        { "label": "避免图库感", "detail": "画面不应像通用的商务图库素材。" },
+        { "label": "团队一致", "detail": "背景色系与裁切应与其他管理层照片一致。" }
+      ],
+      "avoid": [
+        "正式着装、正式姿态与正式打光同时出现。",
+        "衣着上出现可识别的品牌标识。",
+        "在投资人页或董事会页面使用高饱和背景。"
+      ],
+      "internalLinks": [
+        { "href": "/zh/ai-headshot-corporate", "label": "企业形象照", "reason": "面向正式、对外场合的风格组合。" },
+        { "href": "/zh/ai-headshot-professional-photo", "label": "职业形象照风格", "reason": "为创始人和独立顾问提供更宽的风格范围。" },
+        { "href": "/zh/sample", "label": "效果示例", "reason": "直观展示不同正式程度的差别。" }
+      ],
+      "relatedSlugs": ["hangye-touxiang-zhuozhuang-beijing", "tuandui-touxiang-fengge-tongyi", "zhaopin-fang-kan-touxiang-shenme"]
+    },
+    "localizedSlugs": {
+      "en": "executive-headshot-style-guide",
+      "es": "foto-ejecutiva-guia-de-estilo",
+      "de": "executive-headshot-stil-guide",
+      "fr": "portrait-de-dirigeant-guide-style",
+      "ja": "executive-headshot-style-guide",
+      "zh": "gaoguan-touxiang-fengge-zhinan"
+    }
+  },
+  {
+    "locale": "zh",
+    "translationGroupId": "tg-headshot-privacy-data",
+    "slug": "ai-touxiang-yinsi-shuju",
+    "status": "draft",
+    "title": "AI头像隐私与数据 | Magic-Headshot",
+    "description": "上传人脸照片前该核对的四件事、保存期限与删除通常怎么规定、涉及他人照片时的授权要求，以及能减少图像外泄风险的使用习惯，帮助你在上传前做出判断。",
+    "keywords": ["AI头像隐私", "照片数据安全", "人脸照片上传"],
+    "category": "AI 头像",
+    "intro": "上传一张清晰的人脸照片，和上传一张风景照是完全不同的决定。把图片交给任何头像工具之前，请核对四件具体的事，并保留一份自己发出的原始文件。",
+    "sections": [
+      {
+        "heading": "上传前要核对的四件事",
+        "body": "重点看隐私政策里的四点：上传照片保存多久、是否被用于训练模型、是否与第三方处理方共享、以及如何申请删除。如果政策里没有写明以天或月计的保存期限，请把它当成未说明，而不是默认最有利的解释。措辞含糊很常见，本身不等于有问题，但意味着你是在没有信息的情况下做决定，而不是在一句承诺之下做决定。"
+      },
+      {
+        "heading": "保存期限与删除的实际做法",
+        "body": "不少工具会在较短的时间窗口后删除原始照片，通常是几天之内，而生成结果会保留在你的账户里，直到你手动删除。要问清楚注销账户时会怎样：原始图片、生成图片和备份是否都被清除，按什么时间表清除。如果对方没有公开答案，那就先问清楚再上传团队批量照片——事后删除五十个人的图片，比一开始决定不发送要困难得多。"
+      },
+      {
+        "heading": "授权、生物特征与适用法域",
+        "body": "在一些法域，人脸图像被视为生物特征数据，附带明确的授权与删除权利。如果你上传的是别人的照片，例如推进团队统一头像，那位当事人应当知道图片会去哪里，并且同意这件事。不要在没有告知的情况下替同事上传，即使出发点是善意的帮助。如果流程涉及外部承包商或合作方，请提前拿到书面确认，而不要把沉默当成许可。"
+      },
+      {
+        "heading": "能降低暴露风险的习惯",
+        "body": "自己保留一份原始图片，删除不再使用的生成结果，分享前去掉照片里的位置信息等元数据，一张图能解决问题就不要分发给多个服务。如果工具只需要人脸来生成头像，尽量选背景里没有可识别细节的照片，比如路牌、工牌或门牌号。这些做法单独看都不算起眼，合起来能让你对自己的图片掌握更多主动权。如果以后不再使用某个工具，请主动申请删除，而不是等对方按默认周期清理。"
+      }
+    ],
+    "enhancement": {
+      "category": "AI 头像",
+      "audience": "关注隐私的个人用户，以及要在团队内推行 AI 头像流程的负责人",
+      "searchIntent": "读者想知道上传人脸照片前具体该核实什么，而不是「隐私很重要」这类泛泛表述。",
+      "uniqueAngle": "把隐私顾虑转化成四个具体问题，答案要么写在政策里，要么就是缺失。",
+      "actionSteps": [
+        "在隐私政策中核对保存期限、是否用于训练、第三方共享与删除流程。",
+        "确认注销账户实际会清除哪些数据。",
+        "上传他人照片前先取得本人同意。",
+        "本地保留原始素材，并及时删除不再使用的结果。"
+      ],
+      "qualityChecks": [
+        { "label": "明确的保存期限", "detail": "政策应给出具体期限，而不是含糊表述。" },
+        { "label": "训练用途", "detail": "应说明上传照片是否用于训练模型，以及能否选择不参与。" },
+        { "label": "本人同意", "detail": "任何被上传人脸照片的人都应知情并同意。" }
+      ],
+      "avoid": [
+        "未经告知就上传同事的照片。",
+        "把含糊的政策默认解读成最严格的做法。",
+        "把不再使用的生成结果长期留在账户里。"
+      ],
+      "internalLinks": [
+        { "href": "/zh/privacy", "label": "隐私政策", "reason": "读者应按这份清单逐条核对的文档。" },
+        { "href": "/zh/questions", "label": "常见问题", "reason": "说明点数、交付与账户行为。" },
+        { "href": "/zh/upload", "label": "开始制作头像", "reason": "确认数据条款可接受后的转化入口。" }
+      ],
+      "relatedSlugs": ["ai-headshot-generator-yuanli", "ai-touxiang-zi-pai-jiqiao", "tuandui-touxiang-fengge-tongyi"]
+    },
+    "localizedSlugs": {
+      "en": "headshot-photo-privacy-and-data",
+      "es": "privacidad-de-tus-fotos-ia",
+      "de": "was-passiert-mit-meinen-fotos-datenschutz",
+      "fr": "confidentialite-de-vos-photos-ia",
+      "ja": "ai-headshot-shashin-privacy",
+      "zh": "ai-touxiang-yinsi-shuju"
+    }
+  }
+]
