@@ -152,10 +152,10 @@ const en: UploadContent = {
     later: 'Later',
   },
   guest: {
-    badge: 'Free trial',
-    title: 'Try it free',
-    text: 'Sign up for free and get {credits} free headshots. No credit card required.',
-    register: 'Sign up for free headshots',
+    badge: 'Account required',
+    title: 'Sign in to buy credits and generate',
+    text: 'Create an account or sign in, then choose a credit pack to generate your headshots.',
+    register: 'Sign in or create account',
   },
   styleLimit: {
     title: 'Selection limit reached',
@@ -269,7 +269,12 @@ export const localizedUploadContent: Record<Locale, UploadContent> = {
       description: '上传照片、选择风格，然后按选择扣除点数生成。',
     },
     noCredits: { title: '点数不足', text: '你当前没有可用点数。购买点数后即可生成职业形象照。', buy: '购买点数', later: '稍后再说' },
-    guest: { badge: '免费试用', title: '免费体验', text: '免费注册即可获得 {credits} 张免费头像，无需绑定银行卡。', register: '注册领取免费头像' },
+    guest: {
+      badge: '需要登录',
+      title: '登录后购买点数并生成',
+      text: '注册或登录后，选择点数包即可生成职业形象照。',
+      register: '登录或注册',
+    },
     styleLimit: { title: '已达到选择上限', text: '当前点数最多可选择 {credits} 个风格。购买更多点数后可以添加更多风格。', buy: '购买更多点数', close: '知道了' },
     picker: {
       title: '选择造型',

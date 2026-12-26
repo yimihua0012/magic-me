@@ -203,8 +203,7 @@ export default function HomePage() {
               
 <p className="mt-3 sm:mt-6 text-base sm:text-xl text-slate-600 max-w-xl mx-auto lg:mx-0">
                 Upload your selfies, choose a style, and generate professional AI headshots for LinkedIn, resumes,
-                business profiles, corporate pages, team photos, and personal branding. New users get 2 free headshots
-                when they create an account — no credit card required.
+                business profiles, corporate pages, team photos, and personal branding.
               </p>
               
               <div className="relative z-10 mt-5 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:items-center sm:gap-4 sm:justify-center lg:justify-start">
@@ -214,7 +213,7 @@ export default function HomePage() {
                   buttonType="primary_cta"
                   source="home_hero_upload"
                 >
-                  Try It Free — Generate Headshots
+                  Generate Headshots
                 </TrackedLink>
                 <TrackedLink
                   href="#examples"
@@ -230,7 +229,7 @@ export default function HomePage() {
               <div className="mt-4 sm:mt-8 flex flex-wrap items-center gap-4 sm:gap-6 justify-center lg:justify-start text-xs sm:text-sm text-slate-500">
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 sm:w-5 sm:h-5 text-accent-500" />
-                  2 free headshots for new users
+                  One-time credits, no subscription
                 </div>
                 <div className="flex items-center gap-2">
                   <Check className="w-4 h-4 sm:w-5 sm:h-5 text-accent-500" />
@@ -280,7 +279,7 @@ export default function HomePage() {
               buttonType="primary_cta"
               source="home_style_examples_upload"
             >
-              Generate Headshots — 2 Free for New Users
+              Generate Headshots
             </TrackedLink>
           </div>
         </div>
@@ -441,13 +440,13 @@ export default function HomePage() {
               <div className="text-center mb-8 sm:mb-16">
             <h2 className="section-heading">How It Works</h2>
             <p className="section-subheading mx-auto mt-3 sm:mt-4">
-              Sign up free for 2 free headshots, then generate more anytime
+              Create an account, choose a credit pack, and generate the styles you need
             </p>
           </div>
 
           <div className="grid md:grid-cols-3 gap-3 sm:gap-6 md:gap-8">
             {[
-              { step: '1', icon: <Sparkles className="w-8 h-8" />, title: 'Create Your Free Account', desc: 'Sign up free and get 2 headshot generations on us. No credit card required.' },
+              { step: '1', icon: <Sparkles className="w-8 h-8" />, title: 'Create Your Account', desc: 'Create an account, choose a credit pack, then upload a clear selfie to get started.' },
               { step: '2', icon: <Sparkles className="w-8 h-8" />, title: 'Upload a Photo & Pick a Style', desc: 'Upload one clear selfie and pick a look. Each style brings a new outfit, background, and lighting — but the person in the picture is still you. Each style uses 1 credit.' },
               { step: '3', icon: <Download className="w-8 h-8" />, title: 'Generate & Download', desc: 'Your high-resolution headshots are ready in minutes. Download for LinkedIn, resumes, and more.' },
             ].map((item, i) => (

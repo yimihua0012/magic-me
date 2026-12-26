@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server'
 import { supabaseAdmin } from '@backend/config/supabase'
-import { DailyLimitService, CreditPackageService } from '@backend/services'
+import { DailyLimitService } from '@backend/services'
 import type { CreditPackage } from '@backend/types'
 import { getBearerUser } from '@/lib/auth/server'
 
@@ -12,11 +12,6 @@ export async function GET(request: Request) {
     if (!user) {
       return NextResponse.json({ error: 'Authentication required' }, { status: 401 })
     }
-
-    // 惰性发放注册试用额度（每个用户仅一次，幂等）
-    await CreditPackageService.createTrialPackage(user.id).catch((err) => {
-      console.error('[Credits] Failed to grant trial package:', err)
-    })
 
     const now = new Date().toISOString()
     const { data, error } = await supabaseAdmin

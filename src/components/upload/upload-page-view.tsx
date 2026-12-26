@@ -14,7 +14,7 @@ import { loginPathForReturn } from '@/lib/auth-return'
 import { localePath, type Locale } from '@/lib/i18n'
 import { formatUploadText, localizedUploadContent } from '@/lib/localized-upload-content'
 import { withSource } from '@/lib/navigation-source'
-import { PLANS, TRIAL_CREDITS, PlanType } from '@backend/config/plans'
+import { PLANS, PlanType } from '@backend/config/plans'
 import {
   Upload,
   X,
@@ -642,7 +642,7 @@ localStorage.setItem('pending_generation_photos', JSON.stringify(base64Photos))
 <p className="text-xs text-blue-700">
                 {hasActiveCredits
                   ? formatUploadText(content.picker.creditHint, { credits: availableCredits })
-                  : formatUploadText(content.guest.text, { credits: TRIAL_CREDITS })}
+                  : content.guest.text}
               </p>
             </div>
             <p className="text-sm font-semibold text-blue-900">
@@ -1113,7 +1113,7 @@ localStorage.setItem('pending_generation_photos', JSON.stringify(base64Photos))
                         {content.guest.title}
                       </p>
                       <p className="mt-1 text-xs text-emerald-700">
-                        {formatUploadText(content.guest.text, { credits: TRIAL_CREDITS })}
+                        {content.guest.text}
                       </p>
                     </div>
                     <Button
