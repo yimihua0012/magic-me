@@ -47,17 +47,6 @@ export function clearSupabaseAuthStorage() {
     clearStorage(window.sessionStorage)
   } catch {
   }
-
-  try {
-    for (const part of document.cookie.split(';')) {
-      const name = part.split('=')[0]?.trim()
-      if (!name || !name.startsWith('sb-') || (!name.includes('auth-token') && !name.includes('code-verifier'))) {
-        continue
-      }
-      document.cookie = `${name}=; Max-Age=0; path=/; SameSite=Lax`
-    }
-  } catch {
-  }
 }
 
 export async function getSessionSafely(supabase: SupabaseClient): Promise<Session | null> {
