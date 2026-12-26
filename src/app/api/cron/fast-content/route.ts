@@ -56,11 +56,16 @@ async function runFastContentCron(request: Request) {
   const authResult = verifyCronAuth(request)
   if (authResult) return authResult
 
-  if ((process.env.FAST_CONTENT_CRON_DISABLED || '').trim() === 'true') {
+  const explicitlyEnabled = (process.env.FAST_CONTENT_CRON_ENABLED || '').trim() === 'true'
+  const explicitlyDisabled = (process.env.FAST_CONTENT_CRON_DISABLED || '').trim() === 'true'
+
+  if (!explicitlyEnabled || explicitlyDisabled) {
     return NextResponse.json({
       success: true,
       skipped: true,
-      reason: 'Fast content cron is disabled by FAST_CONTENT_CRON_DISABLED.',
+      reason: explicitlyDisabled
+        ? 'Fast content cron is disabled by FAST_CONTENT_CRON_DISABLED.'
+        : 'Fast content cron is disabled by default. Set FAST_CONTENT_CRON_ENABLED=true only after the editorial review workflow is ready.',
     })
   }
 

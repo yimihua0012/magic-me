@@ -14,6 +14,7 @@ import { getBlogBreadcrumbLabel } from '@/lib/blog-breadcrumb'
 import { blogGeneratedPortraitImages } from '@/lib/seo-content'
 import { getBlogLanguageAlternates, getCmsPublishedBlogPosts, getPublishedBlogPost, getRelatedPublishedBlogPosts } from '@/lib/blog-store'
 import { OPEN_GRAPH_LOCALES, isRoutedLocale, localePath, ROUTED_LOCALES, type RoutedLocale } from '@/lib/i18n'
+import { shouldIndexBlogPost } from '@/lib/seo-index-policy'
 
 type PageProps = {
   params: Promise<{ locale: string; slug: string }>
@@ -100,7 +101,7 @@ export async function generateStaticParams() {
   const params: { locale: string; slug: string }[] = []
   for (const locale of ROUTED_LOCALES) {
     const posts = await getCmsPublishedBlogPosts(locale)
-    posts.forEach((post) => params.push({ locale, slug: post.slug }))
+    posts.filter(shouldIndexBlogPost).forEach((post) => params.push({ locale, slug: post.slug }))
   }
   return params
 }
@@ -117,6 +118,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: post.title,
     description: post.description,
     keywords: [...post.keywords],
+    robots: shouldIndexBlogPost(post) ? undefined : { index: false, follow: true },
     alternates: {
       canonical: localePath(locale, `/blog/${post.slug}`),
       languages: alternates,
@@ -149,7 +151,8 @@ export default async function LocalizedBlogArticlePage({ params }: PageProps) {
   }
 
   const image = getBlogArticleImage(post, 0)
-  const related = await getRelatedPublishedBlogPosts(routedLocale, post.slug, post.enhancement?.relatedSlugs)
+  const relatedPool = await getRelatedPublishedBlogPosts(routedLocale, post.slug, post.enhancement?.relatedSlugs, 12)
+  const related = relatedPool.filter(shouldIndexBlogPost).slice(0, 3)
   const labels = blogArticleLabels[routedLocale]
   const blogLabel = getBlogBreadcrumbLabel(routedLocale)
 

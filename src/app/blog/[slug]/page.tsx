@@ -15,7 +15,7 @@ import { getBlogPublishDate } from '@/lib/blog-dates'
 import { getBlogEnhancement } from '@/lib/blog-enhancements'
 import { getBlogBreadcrumbLabel } from '@/lib/blog-breadcrumb'
 import { getEnglishBlogCtaContent, getEnglishBlogInternalLinks } from '@/lib/blog-internal-links'
-import { getBlogLanguageAlternates, getPublishedBlogPost, getPublishedBlogPosts, getPublishedBlogSlugs, getRelatedPublishedBlogPosts } from '@/lib/blog-store'
+import { getBlogLanguageAlternates, getPublishedBlogPost, getPublishedBlogPosts, getRelatedPublishedBlogPosts } from '@/lib/blog-store'
 import { shouldIndexBlogPost } from '@/lib/seo-index-policy'
 
 
@@ -44,9 +44,9 @@ const defaultWorkflowLinks = [
 ]
 
 export async function generateStaticParams() {
-  const slugs = await getPublishedBlogSlugs('en')
-  return slugs.map((slug) => ({
-    slug,
+  const posts = await getPublishedBlogPosts('en')
+  return posts.filter(shouldIndexBlogPost).map((post) => ({
+    slug: post.slug,
   }))
 }
 
@@ -99,7 +99,8 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
   const fallbackPortrait = blogGeneratedPortraitImages[0] || null
   const portrait = post.coverImage || (fallbackPortrait ? { url: fallbackPortrait.src, alt: fallbackPortrait.alt } : null)
   const enhancement = post.enhancement || getBlogEnhancement(post.slug)
-  const related = await getRelatedPublishedBlogPosts('en', post.slug, enhancement?.relatedSlugs)
+  const relatedPool = await getRelatedPublishedBlogPosts('en', post.slug, enhancement?.relatedSlugs, 12)
+  const related = relatedPool.filter(shouldIndexBlogPost).slice(0, 3)
   const workflowLinks = getEnglishBlogInternalLinks(post, getRenderableWorkflowLinks(enhancement?.internalLinks))
   const ctaContent = getEnglishBlogCtaContent(post)
   const blogLabel = getBlogBreadcrumbLabel('en')

@@ -11,6 +11,7 @@ import {
   getPublishedBlogCategory,
 } from '@/lib/blog-store'
 import { OPEN_GRAPH_LOCALES, ROUTED_LOCALES, isRoutedLocale, type RoutedLocale } from '@/lib/i18n'
+import { shouldIndexBlogPost, shouldIndexCategory } from '@/lib/seo-index-policy'
 
 export const revalidate = 600
 
@@ -25,7 +26,7 @@ export async function generateStaticParams() {
   const params: { locale: string; category: string }[] = []
   for (const locale of ROUTED_LOCALES) {
     const categories = await getPublishedBlogCategories(locale)
-    categories.forEach((category) => params.push({ locale, category: category.slug }))
+    categories.filter(shouldIndexCategory).forEach((category) => params.push({ locale, category: category.slug }))
   }
   return params
 }
@@ -34,8 +35,9 @@ export async function generateMetadata({ params }: BlogCategoryPageProps): Promi
   const { locale, category: categorySlug } = await params
   if (!isRoutedLocale(locale)) return {}
 
-  const category = await getPublishedBlogCategory(categorySlug, locale)
-  if (!category) return { title: 'Blog category' }
+  const rawCategory = await getPublishedBlogCategory(categorySlug, locale)
+  const category = rawCategory ? withIndexablePosts(rawCategory) : undefined
+  if (!category || category.count === 0) return { title: 'Blog category' }
 
   const content = getBlogCategorySeoContent(locale, category)
   const canonical = blogCategoryPath(locale, category.slug)
@@ -44,6 +46,7 @@ export async function generateMetadata({ params }: BlogCategoryPageProps): Promi
     title: content.title,
     description: content.description,
     keywords: content.keywords,
+    robots: shouldIndexCategory(category) ? undefined : { index: false, follow: true },
     alternates: {
       canonical,
       languages: await getBlogCategoryLanguageAlternates(category),
@@ -71,9 +74,10 @@ export default async function LocalizedBlogCategoryPage({ params }: BlogCategory
   if (!isRoutedLocale(locale)) notFound()
 
   const routedLocale = locale as RoutedLocale
-  const category = await getPublishedBlogCategory(categorySlug, routedLocale)
+  const rawCategory = await getPublishedBlogCategory(categorySlug, routedLocale)
+  const category = rawCategory ? withIndexablePosts(rawCategory) : undefined
 
-  if (!category) {
+  if (!category || category.count === 0) {
     notFound()
   }
 
@@ -88,4 +92,14 @@ export default async function LocalizedBlogCategoryPage({ params }: BlogCategory
       <Footer locale={routedLocale} />
     </div>
   )
+}
+
+function withIndexablePosts(category: Awaited<ReturnType<typeof getPublishedBlogCategory>>) {
+  if (!category) return undefined
+  const posts = category.posts.filter(shouldIndexBlogPost)
+  return {
+    ...category,
+    posts,
+    count: posts.length,
+  }
 }

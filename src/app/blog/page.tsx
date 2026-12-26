@@ -19,6 +19,7 @@ import {
   getPublishedBlogPosts,
   slugifyBlogCategory,
 } from '@/lib/blog-store'
+import { shouldIndexBlogPost } from '@/lib/seo-index-policy'
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
@@ -38,7 +39,8 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function BlogPage() {
-  const posts = await getPublishedBlogPosts('en')
+  const allPosts = await getPublishedBlogPosts('en')
+  const posts = allPosts.filter(shouldIndexBlogPost)
   const categories = getBlogCategoriesFromPosts(posts, 'en')
   const blogLabel = getBlogBreadcrumbLabel('en')
 

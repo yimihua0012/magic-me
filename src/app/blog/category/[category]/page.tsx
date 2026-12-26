@@ -9,7 +9,7 @@ import {
   getPublishedBlogCategories,
   getPublishedBlogCategory,
 } from '@/lib/blog-store'
-import { shouldIndexCategory } from '@/lib/seo-index-policy'
+import { shouldIndexBlogPost, shouldIndexCategory } from '@/lib/seo-index-policy'
 
 export const revalidate = 600
 
@@ -21,14 +21,15 @@ type BlogCategoryPageProps = {
 
 export async function generateStaticParams() {
   const categories = await getPublishedBlogCategories('en')
-  return categories.map((category) => ({ category: category.slug }))
+  return categories.filter(shouldIndexCategory).map((category) => ({ category: category.slug }))
 }
 
 export async function generateMetadata({ params }: BlogCategoryPageProps): Promise<Metadata> {
   const { category: categorySlug } = await params
-  const category = await getPublishedBlogCategory(categorySlug, 'en')
+  const rawCategory = await getPublishedBlogCategory(categorySlug, 'en')
+  const category = rawCategory ? withIndexablePosts(rawCategory) : undefined
 
-  if (!category) {
+  if (!category || category.count === 0) {
     return {
       title: 'Blog Category',
     }
@@ -63,9 +64,10 @@ export async function generateMetadata({ params }: BlogCategoryPageProps): Promi
 
 export default async function BlogCategoryPage({ params }: BlogCategoryPageProps) {
   const { category: categorySlug } = await params
-  const category = await getPublishedBlogCategory(categorySlug, 'en')
+  const rawCategory = await getPublishedBlogCategory(categorySlug, 'en')
+  const category = rawCategory ? withIndexablePosts(rawCategory) : undefined
 
-  if (!category) {
+  if (!category || category.count === 0) {
     notFound()
   }
 
@@ -76,4 +78,14 @@ export default async function BlogCategoryPage({ params }: BlogCategoryPageProps
       <BlogCategoryPageView locale="en" category={category} content={content} />
     </StaticMarketingShell>
   )
+}
+
+function withIndexablePosts(category: Awaited<ReturnType<typeof getPublishedBlogCategory>>) {
+  if (!category) return undefined
+  const posts = category.posts.filter(shouldIndexBlogPost)
+  return {
+    ...category,
+    posts,
+    count: posts.length,
+  }
 }

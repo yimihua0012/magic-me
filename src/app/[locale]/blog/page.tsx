@@ -22,6 +22,7 @@ import {
   slugifyBlogCategory,
 } from '@/lib/blog-store'
 import { OPEN_GRAPH_LOCALES, isRoutedLocale, localePath, ROUTED_LOCALES, type RoutedLocale } from '@/lib/i18n'
+import { shouldIndexBlogPost } from '@/lib/seo-index-policy'
 
 type PageProps = {
   params: Promise<{ locale: string }>
@@ -208,7 +209,8 @@ export default async function LocalizedBlogPage({ params }: PageProps) {
   const { locale } = await params
   if (!isRoutedLocale(locale)) notFound()
   const routedLocale = locale as RoutedLocale
-  const posts = await getCmsPublishedBlogPosts(routedLocale)
+  const allPosts = await getCmsPublishedBlogPosts(routedLocale)
+  const posts = allPosts.filter(shouldIndexBlogPost)
 
   if (posts.length === 0) {
     notFound()

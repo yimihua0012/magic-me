@@ -50,4 +50,6 @@ const lines = [
 const outPath = join(process.cwd(), 'reports', `blog-slugs-${locale}-dump.md`)
 writeFileSync(outPath, lines.join('\n'), 'utf8')
 console.log(`Wrote ${posts.length} posts to ${outPath}`)
-console.log('Copy the weak slugs into demotedBlogPostSlugs in src/lib/seo-index-policy.ts.')
+console.log(
+  'Generate URL lists for scripts/generate-seo-index-demotions.mjs instead of editing src/lib/seo-index-policy.ts by hand.',
+)

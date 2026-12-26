@@ -1181,10 +1181,11 @@ async function checkPublishedCmsBlogSeoConsistency() {
 
   const cachedRows = readDailyDbCache('cms-blog-posts', supabaseUrl)
   if (cachedRows) {
-    for (const row of cachedRows) {
+    const indexableRows = cachedRows.filter((row) => !isDemotedBlogPostRow(row))
+    for (const row of indexableRows) {
       validatePublishedCmsBlogRow(row, issues)
     }
-    return { checked: cachedRows.length, warnings, issues }
+    return { checked: indexableRows.length, warnings, issues }
   }
 
   let createClient
@@ -1222,11 +1223,24 @@ async function checkPublishedCmsBlogSeoConsistency() {
     return { checked: 0, warnings, issues }
   }
 
-  for (const row of rows) {
+  const indexableRows = rows.filter((row) => !isDemotedBlogPostRow(row))
+  for (const row of indexableRows) {
     validatePublishedCmsBlogRow(row, issues)
   }
 
-  return { checked: rows.length, warnings, issues }
+  return { checked: indexableRows.length, warnings, issues }
+}
+
+let demotedBlogPostKeyCache
+
+function isDemotedBlogPostRow(row) {
+  if (!demotedBlogPostKeyCache) {
+    const source = read('src/lib/seo-index-demotions.ts')
+    demotedBlogPostKeyCache = new Set(
+      [...source.matchAll(/"([a-z]{2}):([^"]+)"/g)].map((match) => `${match[1]}:${match[2]}`),
+    )
+  }
+  return demotedBlogPostKeyCache.has(`${row.locale}:${row.slug}`)
 }
 
 function validatePublishedCmsBlogRow(row, issues) {

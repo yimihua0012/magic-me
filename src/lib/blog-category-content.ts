@@ -65,7 +65,7 @@ const categoryContentByLocale: Record<Locale, (label: string, count: number) => 
       },
       {
         question: 'How is this category updated?',
-        answer: 'The page is generated from published blog posts. When a new published article uses this category, it appears here and is included in the sitemap automatically.',
+        answer: 'The page is generated from published blog posts selected for search by the current editorial index policy. Low-signal articles remain available to readers but are excluded from search listings.',
       },
       {
         question: 'Which article should I read first?',
@@ -129,7 +129,7 @@ const categoryContentByLocale: Record<Locale, (label: string, count: number) => 
       },
       {
         question: '¿Cómo se actualiza esta categoría?',
-        answer: 'La página se genera desde los artículos publicados. Cuando un nuevo blog usa esta categoría, aparece aquí y entra automáticamente en el sitemap.',
+        answer: 'La página se genera desde los artículos publicados seleccionados para búsqueda por la política editorial vigente. Los artículos de menor valor siguen disponibles, pero no se promocionan en buscadores.',
       },
       {
         question: '¿Qué artículo conviene leer primero?',
@@ -163,7 +163,7 @@ const categoryContentByLocale: Record<Locale, (label: string, count: number) => 
       },
       {
         question: 'Comment cette catégorie est-elle mise à jour ?',
-        answer: 'La page est générée depuis les articles publiés. Quand un nouveau blog utilise cette catégorie, il apparaît ici et rejoint automatiquement le sitemap.',
+        answer: 'La page est générée depuis les articles publiés retenus par la politique éditoriale actuelle. Les articles à faible valeur restent accessibles, mais ne sont pas mis en avant dans les moteurs de recherche.',
       },
       {
         question: 'Quel article lire en premier ?',
@@ -197,7 +197,7 @@ const categoryContentByLocale: Record<Locale, (label: string, count: number) => 
       },
       {
         question: 'Wie wird diese Kategorie aktualisiert?',
-        answer: 'Die Seite entsteht automatisch aus veröffentlichten Blogartikeln. Nutzt ein neuer Artikel diese Kategorie, erscheint er hier und wird automatisch in die Sitemap aufgenommen.',
+        answer: 'Die Seite entsteht aus veröffentlichten Blogartikeln, die nach der aktuellen redaktionellen Indexrichtlinie für die Suche ausgewählt sind. Schwache Artikel bleiben lesbar, werden aber nicht in Suchmaschinen beworben.',
       },
       {
         question: 'Welchen Artikel sollte ich zuerst lesen?',
@@ -231,7 +231,7 @@ const categoryContentByLocale: Record<Locale, (label: string, count: number) => 
       },
       {
         question: 'このカテゴリはどのように更新されますか？',
-        answer: '公開済みブログから自動生成されます。新しい記事がこのカテゴリで公開されると、このページとsitemapに自動で反映されます。',
+        answer: '公開済みブログのうち、現在の編集方針で検索掲載対象に選ばれた記事から生成されます。検索価値の低い記事は閲覧可能ですが、検索エンジン向けには掲載しません。',
       },
       {
         question: '最初に読む記事はどう選べばよいですか？',

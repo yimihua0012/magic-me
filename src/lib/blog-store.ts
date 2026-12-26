@@ -58,6 +58,19 @@ type BlogPostRow = {
   submitted_to_bing: boolean | null
 }
 
+type BlogSitemapRow = {
+  locale: Locale
+  translation_group_id: string
+  slug: string
+  title: string
+  keywords: string[] | null
+  category: string | null
+  cover_image_url: string | null
+  cover_image_alt: string | null
+  published_at: string | null
+  updated_at: string | null
+}
+
 type BlogContentJson = {
   sections?: { heading: string; body: string }[]
 }
@@ -105,6 +118,19 @@ const blogListColumns = [
   'submitted_to_bing',
 ].join(',')
 
+const sitemapBlogColumns = [
+  'locale',
+  'translation_group_id',
+  'slug',
+  'title',
+  'keywords',
+  'category',
+  'cover_image_url',
+  'cover_image_alt',
+  'published_at',
+  'updated_at',
+].join(',')
+
 const BLOG_CACHE_REVALIDATE_SECONDS = 600
 
 function staticPostToMeta(post: BlogPost): BlogPostWithMeta {
@@ -147,6 +173,33 @@ function rowToPost(row: BlogPostRow): BlogPostWithMeta {
     updatedAt: row.updated_at || undefined,
     localizedSlugs: row.localized_slugs || { [row.locale]: row.slug },
     submittedToBing: Boolean(row.submitted_to_bing),
+    source: 'cms',
+  }
+}
+
+function rowToSitemapPost(row: BlogSitemapRow): BlogPostWithMeta {
+  const fallbackEnhancement = blogEnhancements[row.slug]
+
+  return {
+    locale: row.locale,
+    translationGroupId: row.translation_group_id,
+    slug: row.slug,
+    status: 'published',
+    title: row.title,
+    description: '',
+    keywords: row.keywords || [],
+    category: row.category || fallbackEnhancement?.category,
+    coverImage: row.cover_image_url
+      ? {
+          url: row.cover_image_url,
+          alt: row.cover_image_alt || row.title,
+        }
+      : undefined,
+    intro: '',
+    sections: [],
+    enhancement: fallbackEnhancement,
+    publishedAt: row.published_at || undefined,
+    updatedAt: row.updated_at || undefined,
     source: 'cms',
   }
 }
@@ -216,6 +269,10 @@ export async function getPublishedBlogPosts(locale: Locale = 'en') {
   return getCachedPublishedBlogPosts(locale)
 }
 
+export async function getSitemapBlogPostsByLocale() {
+  return getCachedSitemapBlogPostsByLocale()
+}
+
 export async function getCmsPublishedBlogPosts(locale: Locale) {
   return getCachedCmsPublishedBlogPosts(locale)
 }
@@ -239,6 +296,45 @@ async function readPublishedBlogPosts(locale: Locale = 'en') {
   } catch (error) {
     console.warn('[Blog Store] Could not read blog_posts table. Falling back to static blog posts.', error)
     return mergeWithStaticFallback([], locale)
+  }
+}
+
+async function readAllSitemapBlogPosts(): Promise<Record<Locale, BlogPostWithMeta[]>> {
+  try {
+    const { data, error } = await supabaseAdmin
+      .from('blog_posts')
+      .select(sitemapBlogColumns)
+      .eq('status', 'published')
+      .in('locale', LOCALES)
+      .order('published_at', { ascending: false, nullsFirst: false })
+      .order('updated_at', { ascending: false })
+
+    if (error) {
+      console.warn('[Blog Store] Falling back to static blog posts for sitemap:', error.message)
+      return Object.fromEntries(
+        LOCALES.map((locale) => [locale, mergeWithStaticFallback([], locale)]),
+      ) as unknown as Record<Locale, BlogPostWithMeta[]>
+    }
+
+    const grouped = new Map<Locale, BlogPostWithMeta[]>()
+    for (const row of (data || []) as unknown as BlogSitemapRow[]) {
+      if (!(LOCALES as readonly string[]).includes(row.locale)) continue
+      const posts = grouped.get(row.locale) || []
+      posts.push(rowToSitemapPost(row))
+      grouped.set(row.locale, posts)
+    }
+
+    return Object.fromEntries(
+      LOCALES.map((locale) => [
+        locale,
+        mergeWithStaticFallback(grouped.get(locale) || [], locale),
+      ]),
+    ) as unknown as Record<Locale, BlogPostWithMeta[]>
+  } catch (error) {
+    console.warn('[Blog Store] Could not read lightweight sitemap blog posts.', error)
+    return Object.fromEntries(
+      LOCALES.map((locale) => [locale, mergeWithStaticFallback([], locale)]),
+    ) as unknown as Record<Locale, BlogPostWithMeta[]>
   }
 }
 
@@ -373,6 +469,14 @@ async function readRelatedPublishedBlogPosts(
 const getCachedPublishedBlogPosts = unstable_cache(
   async (locale: Locale) => readPublishedBlogPosts(locale),
   ['published-blog-posts'],
+  { revalidate: BLOG_CACHE_REVALIDATE_SECONDS, tags: ['blog-posts'] },
+)
+
+const getCachedSitemapBlogPostsByLocale = unstable_cache(
+  async () => {
+    return readAllSitemapBlogPosts()
+  },
+  ['sitemap-blog-posts-by-locale'],
   { revalidate: BLOG_CACHE_REVALIDATE_SECONDS, tags: ['blog-posts'] },
 )
 
