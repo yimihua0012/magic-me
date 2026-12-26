@@ -1,19 +1,25 @@
 ﻿import Link from 'next/link'
 import { CheckCircle2, HelpCircle, Table2 } from 'lucide-react'
-import { getBlogAiIndexEnhancement, type BlogAiIndexSource } from '@/lib/blog-ai-index-enhancements'
+import {
+  getBlogAiIndexEnhancement,
+  type BlogAiIndexLocale,
+  type BlogAiIndexSource,
+} from '@/lib/blog-ai-index-enhancements'
 
 type BlogAiIndexBlockProps = {
   slug: string
   source: BlogAiIndexSource
+  locale?: BlogAiIndexLocale
 }
 
-export default function BlogAiIndexBlock({ slug, source }: BlogAiIndexBlockProps) {
-  const enhancement = getBlogAiIndexEnhancement(slug, source)
+export default function BlogAiIndexBlock({ slug, source, locale = 'en' }: BlogAiIndexBlockProps) {
+  const enhancement = getBlogAiIndexEnhancement(slug, source, locale)
   if (!enhancement) return null
 
   const faqJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
+    inLanguage: locale,
     mainEntity: enhancement.faq.map((item) => ({
       '@type': 'Question',
       name: item.question,
@@ -27,8 +33,11 @@ export default function BlogAiIndexBlock({ slug, source }: BlogAiIndexBlockProps
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <section className="content-auto mt-10 space-y-8" aria-label="Quick answer and facts">
-      <div className="rounded-lg border border-primary-100 bg-primary-50 p-5 sm:p-6">
+      <section className="content-auto mt-10 space-y-8" aria-label={enhancement.answerLabel}>
+      <div
+        className="rounded-lg border border-primary-100 bg-primary-50 p-5 sm:p-6"
+        data-geo-direct-answer="true"
+      >
         <p className="text-sm font-bold uppercase tracking-wide text-primary-700">{enhancement.answerLabel}</p>
         <h2 className="mt-2 break-words text-2xl font-bold text-slate-950">{enhancement.answerHeading}</h2>
         <p className="mt-3 text-base leading-8 text-slate-700">{enhancement.directAnswer}</p>

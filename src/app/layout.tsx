@@ -59,6 +59,9 @@ export const metadata: Metadata = {
   },
   alternates: {
     canonical: siteUrl,
+    types: {
+      'text/plain': '/llms.txt',
+    },
   },
   openGraph: {
     title: appConfig.title,

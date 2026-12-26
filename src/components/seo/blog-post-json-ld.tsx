@@ -36,6 +36,18 @@ export default function BlogPostJsonLd({ post, index, imagePath, locale = 'en' }
     articleSection: post.category || enhancement?.category,
     keywords: post.keywords.join(', '),
     inLanguage: locale,
+    isAccessibleForFree: true,
+    about: post.keywords.slice(0, 3).map((name) => ({
+      '@type': 'Thing',
+      name,
+    })),
+    speakable: {
+      '@type': 'SpeakableSpecification',
+      cssSelector: [
+        'article h1',
+        '[data-geo-direct-answer]',
+      ],
+    },
     author: {
       '@type': 'Organization',
       name: appConfig.name,

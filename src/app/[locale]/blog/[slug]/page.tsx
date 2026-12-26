@@ -5,6 +5,7 @@ import { ArrowLeft, CalendarDays } from 'lucide-react'
 import BlogSectionBody from '@/components/blog/blog-section-body'
 import BlogCoverImage from '@/components/blog/blog-cover-image'
 import BlogPhotoToolsCta from '@/components/blog/blog-photo-tools-cta'
+import BlogAiIndexBlock from '@/components/blog/blog-ai-index-block'
 import Navbar from '@/components/layout/localized-navbar'
 import Footer from '@/components/layout/localized-footer'
 import KeywordStrip from '@/components/seo/keyword-strip'
@@ -199,6 +200,20 @@ export default async function LocalizedBlogArticlePage({ params }: PageProps) {
           <div className="mt-10 rounded-lg bg-slate-50 p-5 text-base leading-8 text-slate-700 sm:p-6">
             <p>{post.intro}</p>
           </div>
+
+          <BlogAiIndexBlock
+            slug={post.slug}
+            locale={routedLocale}
+            source={{
+              title: post.title,
+              description: post.description,
+              intro: post.intro,
+              category: post.category,
+              keywords: post.keywords,
+              sections: post.sections,
+              enhancement: post.enhancement,
+            }}
+          />
 
           <div className="content-auto mt-10 space-y-10">
             {post.sections.map((section) => (

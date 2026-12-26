@@ -193,6 +193,232 @@ const englishEnhancements: Record<string, BlogAiIndexEnhancement> = {
   },
 }
 
+export type BlogAiIndexLocale = 'en' | 'es' | 'fr' | 'de' | 'ja' | 'zh'
+
+type AiIndexCopy = {
+  answerLabel: string
+  answerHeading: string
+  factLabels: [string, string, string, string]
+  formatValue: string
+  tableTitle: string
+  tableHeaders: [string, string]
+  tableNote: string
+  faqTitle: string
+  faqAbout: string
+  faqCheck: string
+  faqCheckAnswer: string
+  faqSectionQuestion: (heading: string) => string
+  fallbackAudience: string
+  fallbackAction: string
+  ctaPhotoHeading: string
+  ctaGenericHeading: string
+  ctaPhotoDescription: string
+  ctaGenericDescription: string
+  nextPhotoLabel: string
+  nextGenericLabel: string
+  fallbackPhotoLinks: { label: string; href: string }[]
+  fallbackGenericLinks: { label: string; href: string }[]
+}
+
+function localizedPath(locale: BlogAiIndexLocale, path: string) {
+  return locale === 'en' ? path : `/${locale}${path}`
+}
+
+const aiIndexCopy: Record<BlogAiIndexLocale, AiIndexCopy> = {
+  en: {
+    answerLabel: 'Direct answer',
+    answerHeading: 'The short answer',
+    factLabels: ['Topic', 'Best for', 'Search intent', 'Format'],
+    formatValue: 'Practical guide with examples',
+    tableTitle: 'Article quick reference',
+    tableHeaders: ['Topic', 'What to know'],
+    tableNote: 'Use the detailed sections below for context, examples, and exceptions that may affect your situation.',
+    faqTitle: 'Frequently asked questions',
+    faqAbout: 'What is this guide about?',
+    faqCheck: 'What should I check before using this advice?',
+    faqCheckAnswer: 'Requirements can vary by platform, employer, country, or use case. Review the specific instructions that apply to your final submission.',
+    faqSectionQuestion: (heading) => `What should I know about ${heading.toLowerCase()}?`,
+    fallbackAudience: 'readers looking for a practical answer to this topic',
+    fallbackAction: 'Use the guidance in this article and check the final result in its real destination.',
+    ctaPhotoHeading: 'Continue with your photo workflow',
+    ctaGenericHeading: 'Continue exploring the topic',
+    ctaPhotoDescription: 'Use a focused photo tool or create a professional image after reviewing the guidance above.',
+    ctaGenericDescription: 'Use the related guides and examples to turn this article into a practical next step.',
+    nextPhotoLabel: 'Open photo tools',
+    nextGenericLabel: 'Explore Magic-Headshot',
+    fallbackPhotoLinks: [
+      { label: 'Explore photo tools', href: '/photo-tools' },
+      { label: 'Compare professional photo examples', href: '/sample' },
+      { label: 'Create a professional image', href: '/upload' },
+    ],
+    fallbackGenericLinks: [
+      { label: 'Read more guides', href: '/blog' },
+      { label: 'Compare examples', href: '/sample' },
+      { label: 'View Magic-Headshot options', href: '/pricing' },
+    ],
+  },
+  zh: {
+    answerLabel: '直接答案',
+    answerHeading: '一句话回答',
+    factLabels: ['主题', '适合', '搜索意图', '内容形式'],
+    formatValue: '带规格与示例的实用指南',
+    tableTitle: '文章速览',
+    tableHeaders: ['主题', '关键要点'],
+    tableNote: '具体例外和适用条件见下方详细章节，实际提交要求以官方说明为准。',
+    faqTitle: '常见问题',
+    faqAbout: '这篇指南主要解决什么问题？',
+    faqCheck: '采用这些建议前需要确认什么？',
+    faqCheckAnswer: '平台、雇主、国家和地区的要求并不一致。请以最终提交材料时的官方要求为准。',
+    faqSectionQuestion: (heading) => `${heading}需要注意什么？`,
+    fallbackAudience: '需要快速解决这一具体问题的读者',
+    fallbackAction: '按照文中步骤处理后，在最终使用场景中预览并检查效果。',
+    ctaPhotoHeading: '继续完成照片处理',
+    ctaGenericHeading: '继续了解这个主题',
+    ctaPhotoDescription: '看完说明后，可以直接裁剪证件照、更换背景、压缩文件或生成职业形象照。',
+    ctaGenericDescription: '结合相关指南和示例，把这篇内容转化为下一步行动。',
+    nextPhotoLabel: '打开图片工具',
+    nextGenericLabel: '查看 Magic-Headshot',
+    fallbackPhotoLinks: [
+      { label: '图片工具', href: '/zh/photo-tools' },
+      { label: '效果示例', href: '/zh/sample' },
+      { label: '生成职业形象照', href: '/zh/upload' },
+    ],
+    fallbackGenericLinks: [
+      { label: '查看更多指南', href: '/zh/blog' },
+      { label: '效果示例', href: '/zh/sample' },
+      { label: '点数与价格', href: '/zh/pricing' },
+    ],
+  },
+  ja: {
+    answerLabel: '直接回答',
+    answerHeading: 'まず結論',
+    factLabels: ['テーマ', '対象', '検索意図', '形式'],
+    formatValue: '具体例と確認表付きの実用ガイド',
+    tableTitle: '記事の早見表',
+    tableHeaders: ['確認項目', '要点'],
+    tableNote: '条件や例外は本文の詳細を確認してください。提出先の公式ルールが優先されます。',
+    faqTitle: 'よくある質問',
+    faqAbout: 'この記事で分かることは何ですか？',
+    faqCheck: '利用前に確認すべき点は何ですか？',
+    faqCheckAnswer: '必要なサイズや背景はプラットフォーム、勤務先、国、用途によって異なります。最終提出先の指定を確認してください。',
+    faqSectionQuestion: (heading) => `${heading}で注意すべき点は？`,
+    fallbackAudience: 'このテーマの実用的な答えをすぐに知りたい人',
+    fallbackAction: '記事の手順を確認し、実際の提出先や表示サイズで最終結果を確認してください。',
+    ctaPhotoHeading: '写真作業を続ける',
+    ctaGenericHeading: '関連情報を確認する',
+    ctaPhotoDescription: '説明を確認したあと、証明写真の切り抜き、背景変更、容量調整、プロフィール写真の作成に進めます。',
+    ctaGenericDescription: '関連ガイドと作例を使って、次の実作業に進んでください。',
+    nextPhotoLabel: '写真ツールを開く',
+    nextGenericLabel: 'Magic-Headshotを見る',
+    fallbackPhotoLinks: [
+      { label: '写真ツール', href: '/ja/photo-tools' },
+      { label: '仕上がり例', href: '/ja/sample' },
+      { label: 'プロフィール写真を作成', href: '/ja/upload' },
+    ],
+    fallbackGenericLinks: [
+      { label: 'ガイドをさらに読む', href: '/ja/blog' },
+      { label: '仕上がり例を見る', href: '/ja/sample' },
+      { label: '料金を確認', href: '/ja/pricing' },
+    ],
+  },
+  es: {
+    answerLabel: 'Respuesta directa',
+    answerHeading: 'La respuesta breve',
+    factLabels: ['Tema', 'Ideal para', 'Intención', 'Formato'],
+    formatValue: 'Guía práctica con ejemplos',
+    tableTitle: 'Referencia rápida del artículo',
+    tableHeaders: ['Tema', 'Qué debes saber'],
+    tableNote: 'Consulta las secciones siguientes para ver contexto, ejemplos y excepciones.',
+    faqTitle: 'Preguntas frecuentes',
+    faqAbout: '¿De qué trata esta guía?',
+    faqCheck: '¿Qué debes comprobar antes de aplicar el consejo?',
+    faqCheckAnswer: 'Los requisitos pueden variar según la plataforma, el país o el uso final. Revisa siempre las instrucciones oficiales de tu destino.',
+    faqSectionQuestion: (heading) => `¿Qué debes saber sobre ${heading.toLowerCase()}?`,
+    fallbackAudience: 'lectores que necesitan una respuesta práctica y rápida',
+    fallbackAction: 'Aplica la guía y revisa el resultado en el tamaño y formato finales.',
+    ctaPhotoHeading: 'Continúa con tu foto',
+    ctaGenericHeading: 'Sigue explorando el tema',
+    ctaPhotoDescription: 'Después de leer la guía, recorta, cambia el fondo, ajusta el peso o genera una foto profesional.',
+    ctaGenericDescription: 'Usa las guías relacionadas y los ejemplos para dar el siguiente paso.',
+    nextPhotoLabel: 'Abrir herramientas',
+    nextGenericLabel: 'Ver Magic-Headshot',
+    fallbackPhotoLinks: [
+      { label: 'Herramientas de foto', href: '/es/photo-tools' },
+      { label: 'Ejemplos', href: '/es/sample' },
+      { label: 'Crear una foto profesional', href: '/es/upload' },
+    ],
+    fallbackGenericLinks: [
+      { label: 'Leer más guías', href: '/es/blog' },
+      { label: 'Ver ejemplos', href: '/es/sample' },
+      { label: 'Consultar precios', href: '/es/pricing' },
+    ],
+  },
+  fr: {
+    answerLabel: 'Réponse directe',
+    answerHeading: 'La réponse courte',
+    factLabels: ['Sujet', 'Idéal pour', 'Intention', 'Format'],
+    formatValue: 'Guide pratique avec exemples',
+    tableTitle: 'Référence rapide de l’article',
+    tableHeaders: ['Sujet', 'À retenir'],
+    tableNote: 'Consultez les sections détaillées pour le contexte, les exemples et les exceptions.',
+    faqTitle: 'Questions fréquentes',
+    faqAbout: 'À quoi sert ce guide ?',
+    faqCheck: 'Que vérifier avant d’utiliser ces conseils ?',
+    faqCheckAnswer: 'Les exigences varient selon la plateforme, l’employeur, le pays ou l’usage final. Vérifiez les règles officielles de votre destination.',
+    faqSectionQuestion: (heading) => `Que faut-il savoir sur ${heading.toLowerCase()} ?`,
+    fallbackAudience: 'les lecteurs qui cherchent une réponse pratique immédiate',
+    fallbackAction: 'Appliquez les étapes puis contrôlez le résultat au format et à la taille finales.',
+    ctaPhotoHeading: 'Poursuivre le travail sur la photo',
+    ctaGenericHeading: 'Continuer à explorer le sujet',
+    ctaPhotoDescription: 'Après avoir lu le guide, recadrez, changez le fond, réduisez le poids ou créez un portrait professionnel.',
+    ctaGenericDescription: 'Utilisez les guides et exemples associés pour passer à l’étape suivante.',
+    nextPhotoLabel: 'Ouvrir les outils photo',
+    nextGenericLabel: 'Découvrir Magic-Headshot',
+    fallbackPhotoLinks: [
+      { label: 'Outils photo', href: '/fr/photo-tools' },
+      { label: 'Exemples', href: '/fr/sample' },
+      { label: 'Créer un portrait professionnel', href: '/fr/upload' },
+    ],
+    fallbackGenericLinks: [
+      { label: 'Lire plus de guides', href: '/fr/blog' },
+      { label: 'Voir les exemples', href: '/fr/sample' },
+      { label: 'Consulter les tarifs', href: '/fr/pricing' },
+    ],
+  },
+  de: {
+    answerLabel: 'Direkte Antwort',
+    answerHeading: 'Die kurze Antwort',
+    factLabels: ['Thema', 'Geeignet für', 'Suchabsicht', 'Format'],
+    formatValue: 'Praxisnaher Leitfaden mit Beispielen',
+    tableTitle: 'Kurzübersicht zum Artikel',
+    tableHeaders: ['Thema', 'Wichtig zu wissen'],
+    tableNote: 'Kontext, Beispiele und Ausnahmen stehen in den ausführlichen Abschnitten unten.',
+    faqTitle: 'Häufige Fragen',
+    faqAbout: 'Worum geht es in diesem Leitfaden?',
+    faqCheck: 'Was sollte vor der Anwendung geprüft werden?',
+    faqCheckAnswer: 'Anforderungen unterscheiden sich je nach Plattform, Arbeitgeber, Land oder Verwendungszweck. Prüfe die offiziellen Vorgaben deines Ziels.',
+    faqSectionQuestion: (heading) => `Was sollte man über ${heading.toLowerCase()} wissen?`,
+    fallbackAudience: 'Leser, die eine schnelle praktische Antwort suchen',
+    fallbackAction: 'Wende die Schritte an und prüfe das Ergebnis in der endgültigen Größe und Platzierung.',
+    ctaPhotoHeading: 'Mit der Bildbearbeitung weitermachen',
+    ctaGenericHeading: 'Das Thema weiter vertiefen',
+    ctaPhotoDescription: 'Nach dem Leitfaden kannst du zuschneiden, den Hintergrund ändern, die Dateigröße anpassen oder ein professionelles Porträt erstellen.',
+    ctaGenericDescription: 'Nutze verwandte Leitfäden und Beispiele für den nächsten Schritt.',
+    nextPhotoLabel: 'Fotowerkzeuge öffnen',
+    nextGenericLabel: 'Magic-Headshot ansehen',
+    fallbackPhotoLinks: [
+      { label: 'Fotowerkzeuge', href: '/de/photo-tools' },
+      { label: 'Beispiele', href: '/de/sample' },
+      { label: 'Professionelles Foto erstellen', href: '/de/upload' },
+    ],
+    fallbackGenericLinks: [
+      { label: 'Weitere Leitfäden', href: '/de/blog' },
+      { label: 'Beispiele ansehen', href: '/de/sample' },
+      { label: 'Preise prüfen', href: '/de/pricing' },
+    ],
+  },
+}
+
 
 export type BlogAiIndexSource = {
   title: string
@@ -210,71 +436,67 @@ export type BlogAiIndexSource = {
   }
 }
 
-function buildGenericEnhancement(source: BlogAiIndexSource): BlogAiIndexEnhancement {
+function buildGenericEnhancement(
+  source: BlogAiIndexSource,
+  locale: BlogAiIndexLocale,
+): BlogAiIndexEnhancement {
+  const copy = aiIndexCopy[locale]
   const title = source.title.trim()
   const description = source.description.trim()
   const intro = source.intro.trim()
   const details = source.enhancement || {}
-  const audience = details.audience || 'readers looking for a practical answer to this topic'
+  const audience = details.audience || copy.fallbackAudience
   const searchIntent = details.searchIntent || description
-  const uniqueAngle = details.uniqueAngle || intro.split(/(?<=[.!?])\s+/)[0] || description
-  const actionStep = details.actionSteps?.[0] || 'Use the guidance in this article and check the final result in its real destination.'
+  const uniqueAngle = details.uniqueAngle || intro.split(/(?<=[.!?。！？])\s+/)[0] || description
+  const actionStep = details.actionSteps?.[0] || copy.fallbackAction
   const sectionFacts = (source.sections || [])
     .map((section) => ({ heading: section.heading.trim(), summary: shortenFact(section.body) }))
     .filter((section) => section.heading && section.summary)
     .slice(0, 4)
-  const photoTopic = /photo|headshot|portrait|resume|linkedin|background|image|crop|size/i.test(title + ' ' + description + ' ' + (source.keywords || []).join(' '))
+  const photoTopic = /photo|headshot|portrait|resume|linkedin|background|image|crop|size|写真|履歴書|証明|背景|头像|职业照|证件照|简历/i.test(
+    title + ' ' + description + ' ' + (source.keywords || []).join(' '),
+  )
   const links = (details.internalLinks || [])
     .filter((link) => /^\/(?!api(?:\/|$)|dashboard(?:\/|$)|upload(?:\/|$)|generate(?:\/|$)|generations(?:\/|$)|login(?:\/|$)|auth(?:\/|$))/.test(link.href))
     .slice(0, 3)
-    .map((link) => ({ label: link.label, href: link.href }))
-  const fallbackLinks = photoTopic
-    ? [
-        { label: 'Explore photo tools', href: '/photo-tools' },
-        { label: 'Compare professional photo examples', href: '/sample' },
-        { label: 'Create a professional image', href: '/upload' },
-      ]
-    : [
-        { label: 'Read more guides', href: '/blog' },
-        { label: 'Compare examples', href: '/sample' },
-        { label: 'View Magic-Headshot options', href: '/pricing' },
-      ]
-  const nextHref = photoTopic ? '/photo-tools' : '/pricing'
-  const nextLabel = photoTopic ? 'Open photo tools' : 'Explore Magic-Headshot'
+    .map((link) => ({ label: link.label, href: localizeInternalHref(link.href, locale) }))
+  const fallbackLinks = photoTopic ? copy.fallbackPhotoLinks : copy.fallbackGenericLinks
+  const nextHref = localizedPath(locale, photoTopic ? '/photo-tools' : '/pricing')
+  const nextLabel = photoTopic ? copy.nextPhotoLabel : copy.nextGenericLabel
 
   return {
-    answerLabel: 'Direct answer',
-    answerHeading: 'The short answer',
+    answerLabel: copy.answerLabel,
+    answerHeading: copy.answerHeading,
     directAnswer: description || intro,
     quickFacts: [
-      { label: 'Topic', value: source.category || title },
-      { label: 'Best for', value: audience },
-      { label: 'Search intent', value: searchIntent },
-      { label: 'Format', value: 'Practical guide with examples' },
+      { label: copy.factLabels[0], value: source.category || title },
+      { label: copy.factLabels[1], value: audience },
+      { label: copy.factLabels[2], value: searchIntent },
+      { label: copy.factLabels[3], value: copy.formatValue },
     ],
     table: {
-      title: 'Article quick reference',
-      headers: ['Topic', 'What to know'],
+      title: copy.tableTitle,
+      headers: [...copy.tableHeaders],
       rows: (sectionFacts.length >= 2 ? sectionFacts : [
-        { heading: 'What this guide covers', summary: title },
-        { heading: 'Who it is for', summary: audience },
-        { heading: 'Main takeaway', summary: uniqueAngle },
-        { heading: 'Next step', summary: actionStep },
+        { heading: copy.factLabels[0], summary: title },
+        { heading: copy.factLabels[1], summary: audience },
+        { heading: copy.factLabels[2], summary: uniqueAngle },
+        { heading: copy.factLabels[3], summary: actionStep },
       ]).map((item) => [item.heading, item.summary]),
-      note: 'Use the detailed sections below for context, examples, and exceptions that may affect your situation.',
+      note: copy.tableNote,
     },
-    faqTitle: 'Frequently asked questions',
+    faqTitle: copy.faqTitle,
     faq: [
-      { question: 'What is this guide about?', answer: description || intro },
+      { question: copy.faqAbout, answer: description || intro },
       ...(sectionFacts.slice(0, 2).map((section) => ({
-        question: 'What should I know about ' + section.heading.toLowerCase() + '?',
+        question: copy.faqSectionQuestion(section.heading),
         answer: section.summary,
       }))),
-      { question: 'What should I check before using this advice?', answer: 'Requirements can vary by platform, employer, country, or use case. Review the specific instructions that apply to your final submission.' },
+      { question: copy.faqCheck, answer: copy.faqCheckAnswer },
     ].slice(0, 4),
     cta: {
-      heading: photoTopic ? 'Continue with your photo workflow' : 'Continue exploring the topic',
-      description: photoTopic ? 'Use a focused photo tool or create a professional image after reviewing the guidance above.' : 'Use the related guides and examples to turn this article into a practical next step.',
+      heading: photoTopic ? copy.ctaPhotoHeading : copy.ctaGenericHeading,
+      description: photoTopic ? copy.ctaPhotoDescription : copy.ctaGenericDescription,
       label: nextLabel,
       href: nextHref,
     },
@@ -282,13 +504,27 @@ function buildGenericEnhancement(source: BlogAiIndexSource): BlogAiIndexEnhancem
   }
 }
 
+function localizeInternalHref(href: string, locale: BlogAiIndexLocale) {
+  if (locale === 'en' || new RegExp(`^/(?:es|fr|de|ja|zh)(?:/|$)`).test(href)) {
+    return href
+  }
+  return `/${locale}${href}`
+}
+
 function shortenFact(value: string) {
   const clean = value.replace(/\s+/g, ' ').replace(/^[-*]\s*/, '').trim()
   if (clean.length <= 220) return clean
-  const sentence = clean.match(/^.{80,220}?[.!?](?:\s|$)/)?.[0]?.trim()
+  const sentence = clean.match(/^.{80,220}?[.!?。！？](?:\s|$)/)?.[0]?.trim()
   return sentence || clean.slice(0, 217).trimEnd() + '...'
 }
 
-export function getBlogAiIndexEnhancement(slug: string, source?: BlogAiIndexSource) {
-  return englishEnhancements[slug] || (source ? buildGenericEnhancement(source) : undefined)
+export function getBlogAiIndexEnhancement(
+  slug: string,
+  source?: BlogAiIndexSource,
+  locale: BlogAiIndexLocale = 'en',
+) {
+  if (locale === 'en') {
+    return englishEnhancements[slug] || (source ? buildGenericEnhancement(source, locale) : undefined)
+  }
+  return source ? buildGenericEnhancement(source, locale) : undefined
 }

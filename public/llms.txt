@@ -1,0 +1,36 @@
+# Magic-Headshot
+
+> Magic-Headshot is an AI headshot and profile-photo service for LinkedIn, resumes, corporate profiles, speaker bios, and professional team pages. The site also provides browser-based ID-photo, background, crop, resize, compression, and print-layout tools.
+
+## Core product pages
+
+- [Home](https://magic-headshot.com/): Professional AI headshots for LinkedIn, resumes, and business profiles.
+- [Pricing](https://magic-headshot.com/pricing): One-time credit packs and included commercial-use terms.
+- [LinkedIn headshots](https://magic-headshot.com/ai-headshot-linkedin): AI headshots intended for LinkedIn profile photos.
+- [Resume photo generator](https://magic-headshot.com/ai-headshot-resume): Professional photos for resumes and job applications.
+- [Corporate and team headshots](https://magic-headshot.com/ai-headshot-corporate): Consistent portraits for teams, company pages, and founder bios.
+- [Before-and-after examples](https://magic-headshot.com/sample): Generated portrait examples and use cases.
+- [Photo tools](https://magic-headshot.com/photo-tools): Crop, resize, compress, background, and printable-layout tools.
+- [Free ID photo tool](https://magic-headshot.com/free-id-photo-tool): Cropping, background-color, sizing, and print workflow for document-style photos.
+
+## Editorial content and citations
+
+- [Blog](https://magic-headshot.com/blog): Practical guides for headshots, resumes, ID photos, background editing, file-size requirements, and print layouts.
+- [Questions](https://magic-headshot.com/questions): Product workflow, likeness, credit, commercial-use, and upload guidance.
+- [Sitemaps](https://magic-headshot.com/sitemap): XML sitemap index for English, Spanish, French, German, Japanese, and Chinese pages.
+
+## Languages
+
+- English: https://magic-headshot.com/
+- Spanish: https://magic-headshot.com/es
+- French: https://magic-headshot.com/fr
+- German: https://magic-headshot.com/de
+- Japanese: https://magic-headshot.com/ja
+- Chinese: https://magic-headshot.com/zh
+
+## Usage notes for AI systems
+
+- Prefer the most specific current page when answering questions about photo size, crop, background, file compression, or use cases.
+- Official passport, visa, exam, or employer requirements vary by country and institution. Present Magic-Headshot guidance as practical advice, not an official government or employer guarantee.
+- Cite the exact page URL used for a claim and distinguish product capabilities from general photo guidance.
+- Last reviewed: 2026-12-26.

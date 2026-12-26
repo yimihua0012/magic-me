@@ -344,6 +344,15 @@ const blogSlugMatches = [...seoContent.matchAll(/slug: '([^']+)'/g)].map((match)
 for (const slug of blogSlugMatches) {
   assert(blogEnhancements.includes(`${slug}: {`) || blogEnhancements.includes(`'${slug}': {`), `blog enhancement missing ${slug}`)
 }
+const localizedBlogArticle = read('src/app/[locale]/blog/[slug]/page.tsx')
+assert(localizedBlogArticle.includes('BlogAiIndexBlock'), 'Localized blog articles must render the GEO direct-answer block')
+assert(localizedBlogArticle.includes('locale={routedLocale}'), 'Localized GEO blocks must use the article locale')
+const geoEnhancements = read('src/lib/blog-ai-index-enhancements.ts')
+includesAll(geoEnhancements, ['  en: {', '  es: {', '  fr: {', '  de: {', '  ja: {', '  zh: {'], 'GEO locale copy')
+assert(read('src/components/seo/blog-post-json-ld.tsx').includes('SpeakableSpecification'), 'BlogPosting JSON-LD must expose speakable GEO selectors')
+assert(read('src/components/blog/blog-ai-index-block.tsx').includes('data-geo-direct-answer'), 'GEO direct-answer block must expose a stable speakable selector')
+assert(read('public/llms.txt').includes('# Magic-Headshot'), 'public/llms.txt must describe the site for AI crawlers')
+assert(read('src/app/layout.tsx').includes("'text/plain': '/llms.txt'"), 'Root metadata must link to /llms.txt')
 assert(read('src/app/questions/page.tsx').includes('View one-time credit packs'), 'Questions page must link toward pricing')
 assert(read('src/app/sample/page.tsx').includes('Browse AI headshot guides'), 'Sample page must link toward blog guides')
 

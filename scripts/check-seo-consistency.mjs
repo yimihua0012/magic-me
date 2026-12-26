@@ -1452,8 +1452,9 @@ function validateSitemapHreflangSource(issues) {
   const source = read('src/lib/sitemap.ts')
   const requiredSignals = [
     'languageAlternates',
-    'getBlogLanguageAlternates',
-    'getBlogIndexLanguageAlternates',
+    'postLanguageAlternates',
+    'categoryLanguageAlternates',
+    'blogIndexLanguageAlternates',
     'xhtml:link',
     'hreflang=',
     'xmlns:xhtml',

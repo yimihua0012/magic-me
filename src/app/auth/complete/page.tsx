@@ -4,6 +4,7 @@ import { Suspense, useEffect, useState } from 'react'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { loginPathForReturn, safeReturnTo } from '@/lib/auth-return'
 import { supabase } from '@/lib/supabase/client'
+import { getSessionSafely } from '@/lib/supabase/auth-session'
 
 export default function AuthCompletePage() {
   return (
@@ -20,22 +21,11 @@ function AuthCompleteContent() {
 
   useEffect(() => {
     const finishSignIn = async () => {
-      const accessToken = searchParams.get('access_token')
-      const refreshToken = searchParams.get('refresh_token')
       const returnTo = safeReturnTo(searchParams.get('returnTo'))
       const loginErrorHref = `${loginPathForReturn(returnTo)}&error=session_missing`
 
-      if (!accessToken || !refreshToken) {
-        router.replace(loginErrorHref)
-        return
-      }
-
-      const { error } = await supabase.auth.setSession({
-        access_token: accessToken,
-        refresh_token: refreshToken,
-      })
-
-      if (error) {
+      const session = await getSessionSafely(supabase)
+      if (!session) {
         setMessage('Sign-in could not be saved. Redirecting...')
         router.replace(loginErrorHref)
         return

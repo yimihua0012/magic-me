@@ -35,8 +35,6 @@ export async function GET(request: Request) {
 
   const completeUrl = new URL('/auth/complete', requestUrl.origin)
   completeUrl.searchParams.set('returnTo', returnTo)
-  completeUrl.searchParams.set('access_token', data.session.access_token)
-  completeUrl.searchParams.set('refresh_token', data.session.refresh_token)
   return redirectAndClear(completeUrl)
 }
 
