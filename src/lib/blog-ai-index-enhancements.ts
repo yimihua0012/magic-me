@@ -523,8 +523,9 @@ export function getBlogAiIndexEnhancement(
   source?: BlogAiIndexSource,
   locale: BlogAiIndexLocale = 'en',
 ) {
+  void source
   if (locale === 'en') {
-    return englishEnhancements[slug] || (source ? buildGenericEnhancement(source, locale) : undefined)
+    return englishEnhancements[slug]
   }
-  return source ? buildGenericEnhancement(source, locale) : undefined
+  return undefined
 }
