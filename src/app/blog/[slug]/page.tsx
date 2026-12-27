@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { ArrowLeft, CalendarDays, CheckCircle2, Compass, TriangleAlert } from 'lucide-react'
+import { ArrowLeft, CalendarDays, CheckCircle2, Compass, TriangleAlert, UserRound } from 'lucide-react'
 import BlogSectionBody from '@/components/blog/blog-section-body'
 import BlogCoverImage from '@/components/blog/blog-cover-image'
 import BlogPhotoToolsCta from '@/components/blog/blog-photo-tools-cta'
@@ -123,10 +123,21 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
             Back to blog
           </Link>
           <h1 className="break-words text-3xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl">{post.title}</h1>
-          <div className="mt-5 flex items-center gap-2 text-sm font-semibold text-slate-500">
-            <CalendarDays className="h-4 w-4" />
-            {post.publishedAt ? new Date(post.publishedAt).toLocaleDateString('en') : getBlogPublishDate(0)}
+          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold text-slate-500">
+            <span className="inline-flex items-center gap-2">
+              <CalendarDays className="h-4 w-4" />
+              {post.publishedAt ? new Date(post.publishedAt).toLocaleDateString('en') : getBlogPublishDate(0)}
+            </span>
+            {post.author && (
+              <span className="inline-flex items-center gap-2">
+                <UserRound className="h-4 w-4" />
+                By {post.author.name}
+              </span>
+            )}
           </div>
+          {post.author?.bio && (
+            <p className="mt-2 text-sm leading-6 text-slate-500">{post.author.bio}</p>
+          )}
           <p className="mt-5 break-words text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">{post.description}</p>
           <div className="mt-7">
             <KeywordStrip keywords={post.keywords} />
@@ -182,12 +193,19 @@ export default async function BlogArticlePage({ params }: BlogArticlePageProps) 
           )}
 
           <div className="content-auto mt-10 space-y-10">
-            {post.sections.map((section) => (
-              <section key={section.heading}>
-                <h2 className="break-words text-2xl font-bold text-slate-950">{section.heading}</h2>
-                <BlogSectionBody body={section.body} />
-              </section>
-            ))}
+            {post.sections.map((section) => {
+              const Heading = section.level === 3 ? 'h3' : 'h2'
+              const headingClassName = section.level === 3
+                ? 'break-words text-xl font-bold text-slate-950'
+                : 'break-words text-2xl font-bold text-slate-950'
+
+              return (
+                <section key={section.heading}>
+                  <Heading className={headingClassName}>{section.heading}</Heading>
+                  <BlogSectionBody body={section.body} />
+                </section>
+              )
+            })}
           </div>
 
           {enhancement && (

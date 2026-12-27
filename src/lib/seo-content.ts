@@ -808,5 +808,6 @@ export type BlogPost = {
   sections: readonly {
     heading: string
     body: string
+    level?: 2 | 3
   }[]
 }

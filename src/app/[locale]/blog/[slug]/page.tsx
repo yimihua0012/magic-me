@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { ArrowLeft, CalendarDays } from 'lucide-react'
+import { ArrowLeft, CalendarDays, UserRound } from 'lucide-react'
 import BlogSectionBody from '@/components/blog/blog-section-body'
 import BlogCoverImage from '@/components/blog/blog-cover-image'
 import BlogPhotoToolsCta from '@/components/blog/blog-photo-tools-cta'
@@ -34,6 +34,7 @@ const blogArticleLabels: Record<
     pricingDescription: string
     pricingLink: string
     relatedTitle: string
+    authorLabel: string
   }
 > = {
   es: {
@@ -47,6 +48,7 @@ const blogArticleLabels: Record<
     pricingDescription: 'Compara créditos de pago único antes de producir imágenes finales para perfil, búsqueda de empleo, página de equipo o foto tipo documento.',
     pricingLink: 'Ver precios',
     relatedTitle: 'Guias relacionadas',
+    authorLabel: 'Autor',
   },
   fr: {
     fallbackTitle: 'Article sur les portraits IA',
@@ -59,6 +61,7 @@ const blogArticleLabels: Record<
     pricingDescription: 'Comparez les packs de credits avant de produire vos images finales pour un profil, une candidature, une page equipe ou une photo de document.',
     pricingLink: 'Voir les tarifs',
     relatedTitle: 'Guides lies',
+    authorLabel: 'Auteur',
   },
   de: {
     fallbackTitle: 'Artikel zu KI-Headshots',
@@ -71,6 +74,7 @@ const blogArticleLabels: Record<
     pricingDescription: 'Vergleiche Einmal-Credits, bevor du finale Bilder für Profil, Bewerbung, Teamseite oder dokumentähnliche Fotos produzierst.',
     pricingLink: 'Preise ansehen',
     relatedTitle: 'Verwandte Guides',
+    authorLabel: 'Autor',
   },
   zh: {
     fallbackTitle: 'AI职业形象照指南',
@@ -83,6 +87,7 @@ const blogArticleLabels: Record<
     pricingDescription: '比较一次性点数包，再决定生成多少职业风格照片。',
     pricingLink: '查看价格',
     relatedTitle: '相关阅读',
+    authorLabel: '作者',
   },
   ja: {
     fallbackTitle: 'AIヘッドショットの記事',
@@ -95,6 +100,7 @@ const blogArticleLabels: Record<
     pricingDescription: 'プロフィール更新、応募、チームページ、書類風写真などに使う最終画像を作る前に、必要なクレジット数を確認できます。',
     pricingLink: '料金を見る',
     relatedTitle: '関連ガイド',
+    authorLabel: '著者',
   },
 }
 
@@ -176,10 +182,21 @@ export default async function LocalizedBlogArticlePage({ params }: PageProps) {
             {labels.backToBlog}
           </Link>
           <h1 className="break-words text-3xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl">{post.title}</h1>
-          <div className="mt-5 flex items-center gap-2 text-sm font-semibold text-slate-500">
-            <CalendarDays className="h-4 w-4" />
-            {post.publishedAt ? new Date(post.publishedAt).toLocaleDateString(routedLocale) : ''}
+          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold text-slate-500">
+            <span className="inline-flex items-center gap-2">
+              <CalendarDays className="h-4 w-4" />
+              {post.publishedAt ? new Date(post.publishedAt).toLocaleDateString(routedLocale) : ''}
+            </span>
+            {post.author && (
+              <span className="inline-flex items-center gap-2">
+                <UserRound className="h-4 w-4" />
+                {labels.authorLabel}: {post.author.name}
+              </span>
+            )}
           </div>
+          {post.author?.bio && (
+            <p className="mt-2 text-sm leading-6 text-slate-500">{post.author.bio}</p>
+          )}
           <p className="mt-5 break-words text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">{post.description}</p>
           <div className="mt-7">
             <KeywordStrip keywords={post.keywords} />
@@ -216,12 +233,19 @@ export default async function LocalizedBlogArticlePage({ params }: PageProps) {
           />
 
           <div className="content-auto mt-10 space-y-10">
-            {post.sections.map((section) => (
-              <section key={section.heading}>
-                <h2 className="break-words text-2xl font-bold text-slate-950">{section.heading}</h2>
-                <BlogSectionBody body={section.body} />
-              </section>
-            ))}
+            {post.sections.map((section) => {
+              const Heading = section.level === 3 ? 'h3' : 'h2'
+              const headingClassName = section.level === 3
+                ? 'break-words text-xl font-bold text-slate-950'
+                : 'break-words text-2xl font-bold text-slate-950'
+
+              return (
+                <section key={section.heading}>
+                  <Heading className={headingClassName}>{section.heading}</Heading>
+                  <BlogSectionBody body={section.body} />
+                </section>
+              )
+            })}
           </div>
 
         </article>

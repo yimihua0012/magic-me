@@ -3,7 +3,7 @@ import 'server-only'
 import { unstable_cache } from 'next/cache'
 import { supabaseAdmin } from '@backend/config/supabase'
 import { blogPosts as staticBlogPosts, type BlogPost } from '@/lib/seo-content'
-import { blogEnhancements, type BlogEnhancement } from '@/lib/blog-enhancements'
+import { blogEnhancements, type BlogAuthor, type BlogEnhancement } from '@/lib/blog-enhancements'
 import { DEFAULT_LOCALE, LOCALES, ROUTED_LOCALES, localePath, type Locale } from '@/lib/i18n'
 
 export type BlogPostSource = 'static' | 'cms'
@@ -19,6 +19,7 @@ export type BlogPostWithMeta = BlogPost & {
     url: string
     alt: string
   }
+  author?: BlogAuthor
   enhancement?: BlogEnhancement
   publishedAt?: string
   updatedAt?: string
@@ -72,7 +73,7 @@ type BlogSitemapRow = {
 }
 
 type BlogContentJson = {
-  sections?: { heading: string; body: string }[]
+  sections?: { heading: string; body: string; level?: 2 | 3 }[]
 }
 
 const publishedColumns = [
@@ -166,6 +167,7 @@ function rowToPost(row: BlogPostRow): BlogPostWithMeta {
           alt: row.cover_image_alt || row.title,
         }
       : undefined,
+    author: mergedEnhancement?.author,
     intro: row.intro,
     sections: Array.isArray(content.sections) ? content.sections : [],
     enhancement: mergedEnhancement,

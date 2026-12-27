@@ -18,6 +18,10 @@ export default function BlogSectionBody({ body }: BlogSectionBodyProps) {
           return <BulletList key={`${index}-${block.slice(0, 24)}`} block={block} />
         }
 
+        if (isOrderedList(block)) {
+          return <OrderedList key={`${index}-${block.slice(0, 24)}`} block={block} />
+        }
+
         return (
           <p key={`${index}-${block.slice(0, 24)}`}>
             <InlineLinks text={block} />
@@ -83,12 +87,70 @@ function BulletList({ block }: { block: string }) {
   )
 }
 
+function OrderedList({ block }: { block: string }) {
+  const items = block
+    .split(/\r?\n/)
+    .map((line) => line.trim().replace(/^\d+\.\s+/, ''))
+    .filter(Boolean)
+
+  return (
+    <ol className="space-y-2 pl-5">
+      {items.map((item, index) => (
+        <li key={`${index}-${item.slice(0, 32)}`} className="list-decimal">
+          <InlineLinks text={item} />
+        </li>
+      ))}
+    </ol>
+  )
+}
+
 function InlineLinks({ text }: { text: string }) {
-  const parts = text.split(/(\/(?:[a-z0-9-]+)(?:\/[a-z0-9-]+)*)/gi)
+  const parts = text.split(
+    /(\*\*[^*\n]+\*\*|\[[^\]\n]+\]\((?:https?:\/\/|\/(?!\/))[^)\s]+\)|\/(?:[a-z0-9-]+)(?:\/[a-z0-9-]+)*)/gi,
+  )
 
   return (
     <>
       {parts.map((part, index) => {
+        if (!part) return null
+
+        const boldMatch = part.match(/^\*\*([^*\n]+)\*\*$/)
+        if (boldMatch) {
+          return (
+            <strong key={`bold-${index}-${part.slice(0, 12)}`} className="font-bold text-slate-950">
+              {boldMatch[1]}
+            </strong>
+          )
+        }
+
+        const markdownLinkMatch = part.match(
+          /^\[([^\]\n]+)\]\(((?:https?:\/\/|\/(?!\/))[^)\s]+)\)$/i,
+        )
+        if (markdownLinkMatch) {
+          const label = markdownLinkMatch[1]
+          const href = markdownLinkMatch[2]
+
+          if (/^https?:\/\//i.test(href)) {
+            return (
+              <a
+                key={`external-${index}-${href}`}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                className="font-semibold text-primary-600 underline underline-offset-2 hover:text-primary-700"
+              >
+                {label}
+              </a>
+            )
+          }
+
+          return (
+            <Link key={`internal-${index}-${href}`} href={href} className="font-semibold text-primary-600 hover:text-primary-700">
+              {label}
+            </Link>
+          )
+        }
+
         if (/^\/(?:[a-z0-9-]+)(?:\/[a-z0-9-]+)*$/i.test(part)) {
           return (
             <Link key={`${part}-${index}`} href={part} className="font-semibold text-primary-600 hover:text-primary-700">
@@ -111,4 +173,9 @@ function isMarkdownTable(block: string) {
 function isBulletList(block: string) {
   const lines = block.split(/\r?\n/).map((line) => line.trim()).filter(Boolean)
   return lines.length > 1 && lines.every((line) => line.startsWith('- '))
+}
+
+function isOrderedList(block: string) {
+  const lines = block.split(/\r?\n/).map((line) => line.trim()).filter(Boolean)
+  return lines.length > 1 && lines.every((line) => /^\d+\.\s+/.test(line))
 }

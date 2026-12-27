@@ -1,8 +1,14 @@
+export type BlogAuthor = {
+  name: string
+  bio: string
+}
+
 export type BlogEnhancement = {
   category: string
   audience: string
   searchIntent: string
   uniqueAngle: string
+  author?: BlogAuthor
   actionSteps: string[]
   qualityChecks: { label: string; detail: string }[]
   avoid: string[]

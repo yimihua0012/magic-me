@@ -48,11 +48,17 @@ export default function BlogPostJsonLd({ post, index, imagePath, locale = 'en' }
         '[data-geo-direct-answer]',
       ],
     },
-    author: {
-      '@type': 'Organization',
-      name: appConfig.name,
-      url: siteUrl,
-    },
+    author: post.author
+      ? {
+          '@type': 'Person',
+          name: post.author.name,
+          description: post.author.bio,
+        }
+      : {
+          '@type': 'Organization',
+          name: appConfig.name,
+          url: siteUrl,
+        },
     publisher: {
       '@type': 'Organization',
       '@id': `${siteUrl}/#organization`,
