@@ -19,6 +19,13 @@ export const demotedBlogPostSlugs: string[] = [
   // 'some-weak-ai-article',
 ]
 
+// Reviewed articles that have been materially improved must remain indexable
+// even if a generated performance snapshot previously placed them in the
+// demotion list. Keep entries as explicit locale:slug keys.
+export const promotedBlogPostKeys: string[] = [
+  'en:professional-headshot-in-suit-and-tie',
+]
+
 export const demotedBlogCategorySlugs: string[] = [
   'seo-blog',
   'urgent-updates',
@@ -30,6 +37,7 @@ export const demotedBlogPostKeys = [
 ] as const
 
 const demotedPostKeySet = new Set<string>(demotedBlogPostKeys)
+const promotedPostKeySet = new Set<string>(promotedBlogPostKeys)
 const demotedCategorySlugSet = new Set(demotedBlogCategorySlugs)
 
 function blogPostIndexKey(post: BlogPostWithMeta) {
@@ -38,7 +46,9 @@ function blogPostIndexKey(post: BlogPostWithMeta) {
 
 export function shouldIndexBlogPost(post: BlogPostWithMeta) {
   if (post.source === 'static') return true
-  return !demotedPostKeySet.has(blogPostIndexKey(post))
+  const key = blogPostIndexKey(post)
+  if (promotedPostKeySet.has(key)) return true
+  return !demotedPostKeySet.has(key)
 }
 
 export function shouldIndexCategory(category: BlogCategorySummary) {
