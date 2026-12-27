@@ -189,7 +189,18 @@ Codex MCP 名称：`google-search-console`
 - 只申请 `https://www.googleapis.com/auth/webmasters.readonly`。
 - Service Account 邮箱必须加入 `sc-domain:magic-headshot.com` 的 Search Console 用户权限。
 - 凭据只能保存在本机环境或密钥文件，不得写入仓库、日志或聊天。
-- 如果当前网络无法连接 `oauth2.googleapis.com`、`www.googleapis.com` 和 `searchconsole.googleapis.com`，优先修复代理/VPN，不得把网络超时判断成权限失败。
+- 当前通过受 `CRON_SECRET` 保护的 Vercel 代理访问 OAuth、Webmasters 与 URL Inspection API；本地只保存 Refresh Token，Google Access Token 仅随单次 HTTPS 请求传输。
+- Vercel 代理仅允许站点列表、Search Analytics 和 URL Inspection 三类只读 Google 请求。不得扩展为任意 URL 转发。
+- 如果请求失败，必须区分本机网络、Google 权限、API 启用状态和代理鉴权错误，不得混为一类。
+
+## 10.1 每日自动运营
+
+- 调度：每天 10:00（本机北京时间）。
+- 自动化名称：`Magic-Headshot 每日 SEO/GEO 运营`
+- 自动化 ID：`971c5b0e-b518-44df-92e9-9ee9449e1495`
+- 每次最多处理 1–3 个 URL。
+- 没有达到门槛的候选时只输出监控结果，不为了行动而修改。
+- 7/14/28 天观察窗口内不重复修改同一页面，除非修复事实或技术回归。
 
 ## 11. 当前批次之后的固定筛选顺序
 
@@ -236,5 +247,7 @@ Codex MCP 名称：`google-search-console`
 - 已移除未审核文章的通用 GEO fallback
 - 首批优化：西装领带、免费生成器、证件照背景
 - 第二批优化：男性西装、预算套餐、通用背景替换、日语圆形裁剪
+- 第三批优化：ID 照片背景教程、简历照片工具、西班牙语简历照片像素/厘米/标准格式三页
 - 已完成生产构建、HTML 验证、sitemap 验证和 Bing IndexNow 提交
-- GSC MCP 已注册，实际 API 调用待 Google 网络连通和凭据权限确认
+- GSC MCP 已注册并通过 Vercel 只读代理成功获取 `sc-domain:magic-headshot.com` 的 `siteOwner` 数据
+- 最近 90 天 GSC 基准（2026-09-28 至 2026-12-23）：37 次点击、6,179 次展示、0.60% CTR、平均排名 35.76
