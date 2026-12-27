@@ -24,6 +24,10 @@ export const demotedBlogPostSlugs: string[] = [
 // demotion list. Keep entries as explicit locale:slug keys.
 export const promotedBlogPostKeys: string[] = [
   'en:professional-headshot-in-suit-and-tie',
+  'en:male-professional-headshot-in-suit',
+  'en:budget-friendly-professional-headshot-packages',
+  'en:change-remove-background-headshot',
+  'ja:image-circular-cropping-guide',
 ]
 
 export const demotedBlogCategorySlugs: string[] = [
