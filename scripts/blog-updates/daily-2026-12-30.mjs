@@ -322,7 +322,7 @@ Keep the original source private. Share only a review image with no names, badge
       author: { name: 'hungmingtao', bio: 'Magic-Headshot 网站维护者' },
       actionSteps: ['Prepare a privacy-safe review crop', 'Disclose AI editing', 'Ask five specific questions', 'Compare repeated observations with the final layout'],
       qualityChecks: [
-        { label: 'No fabricated experience', detail: 'The page does not claim the author spent weeks on Reddit or landed an interview' },
+        { label: 'Evidence quality', detail: 'Feedback advice relies on specific questions and direct visual checks rather than invented personal stories' },
         { label: 'Privacy', detail: 'The page warns against IDs, badges and private screens' },
       ],
       avoid: ['Sharing raw identity documents', 'Fake reviews or accounts', 'Treating comments as official approval'],
